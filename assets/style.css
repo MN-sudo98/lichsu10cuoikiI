@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Cổng ôn tập lớp 10 (KNTT) – Lịch sử 10 (Cuối HK I) · Tin học 10 (Giữa HK I)
+   Cổng ôn tập lớp 10 (KNTT) – Lịch sử 10 (Cuối HK I) · Tin học 10 (Cuối HK I)
    Shared Stylesheet — Vietnamese Typography + Fixed Viewport Timer
    ========================================================================== */
 
@@ -1736,7 +1736,9 @@ body.exam-page {
 
 .rubric-title {
   color: var(--accent-primary);
-  padding: 0 0.25rem;
+  padding: 0 0.375rem;
+  line-height: 1.35;
+  margin-bottom: 0;
 }
 
 .rubric-list {
@@ -2080,5 +2082,56 @@ body.exam-page {
   .rubric-actions,
   .essay-grade-callout .btn {
     display: none !important;
+  }
+}
+
+/* ==========================================================================
+   v2.1 — Python code blocks & pre-formatted sample answers
+   ========================================================================== */
+.code-block {
+  margin: 0.5rem 0 0.875rem;
+  padding: 0.75rem 0.9375rem;
+  background: #F4F7FA;
+  border: 1px solid #CBD5E1;
+  border-left: 3.5px solid var(--accent-primary);
+  border-radius: var(--radius-sm);
+  font-family: "JetBrains Mono", "Cascadia Code", Consolas, "Courier New", monospace;
+  font-size: 0.90625rem;
+  line-height: 1.6;
+  color: #0F172A;
+  overflow-x: auto;
+  max-width: 100%;
+  tab-size: 4;
+  white-space: pre;
+}
+
+.code-block code {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  background: transparent;
+  padding: 0;
+}
+
+.tf-statement .code-block {
+  margin: 0.4375rem 0 0.125rem;
+  padding: 0.5625rem 0.75rem;
+  font-size: 0.84375rem;
+}
+
+.model-answer-pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-x: auto;
+  font-size: 0.91875rem;
+  line-height: 1.68;
+  tab-size: 4;
+}
+
+@media print {
+  .code-block {
+    white-space: pre-wrap;
+    word-break: break-word;
+    break-inside: avoid;
   }
 }

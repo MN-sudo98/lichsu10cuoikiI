@@ -2,7 +2,7 @@
   "schemaVersion": "2.0",
   "appId": "on-tap-lop-10-kntt",
   "title": "Cổng ôn tập lớp 10 – Kết nối tri thức",
-  "subtitle": "Lịch sử 10 (Cuối học kì I) · Tin học 10 (Giữa học kì I) · Thi thử có đồng hồ, chấm điểm tức thì",
+  "subtitle": "Lịch sử 10 (Cuối học kì I) · Tin học 10 (Cuối học kì I) · Thi thử có đồng hồ, chấm điểm tức thì",
   "academicYear": "2026 – 2027",
   "mode": "mock-exam-only",
   "defaultSubject": "lich-su-10",
@@ -191,10 +191,10 @@
       "name": "Tin học 10",
       "shortName": "Tin học",
       "icon": "monitor",
-      "examType": "Giữa học kì I",
-      "title": "Bộ 5 Đề Kiểm Tra Giữa Học Kì I – Tin Học 10",
-      "subtitle": "SGK Kết nối tri thức với cuộc sống · Trắc nghiệm 7,0 điểm + Tự luận 3,0 điểm (thang 10)",
-      "storageKey": "tin10_kntt_gk1_exams_v1",
+      "examType": "Cuối học kì I",
+      "title": "Bộ 5 Đề Kiểm Tra Cuối Học Kì I – Tin Học 10",
+      "subtitle": "SGK Kết nối tri thức với cuộc sống · Trắc nghiệm 7,0 điểm + Tự luận Python 3,0 điểm (thang 10)",
+      "storageKey": "tin10_kntt_ck1_exams_v1",
       "durationSeconds": 2700,
       "hasEssay": true,
       "highlights": [
@@ -205,7 +205,7 @@
         },
         {
           "icon": "file",
-          "strong": "12 MCQ (3,0đ) + 4 Đúng–Sai (4,0đ) + 3 Tự luận (3,0đ)",
+          "strong": "12 MCQ (3,0đ) + 4 Đúng–Sai (4,0đ) + 3 Tự luận Python (3,0đ)",
           "text": "· thang 10 điểm"
         },
         {
@@ -238,8 +238,8 @@
           "grading": "self-assessed-rubric"
         }
       },
-      "matrixTitle": "Ma trận đề Kiểm tra Giữa kì I Tin học 10 (10,00 điểm)",
-      "matrixNote": "Cả 5 đề bám sát Ma trận & Bản đặc tả Kiểm tra Giữa học kì I Tin học 10 (THPT Chuyên Bình Long, năm học 2026 – 2027): Phần I 12 câu (4 Biết – 4 Hiểu – 4 Vận dụng), Phần II 4 câu × 4 ý (mỗi câu 2 Biết – 1 Hiểu – 1 Vận dụng), Phần III 3 câu Tự luận × 1,0 điểm.",
+      "matrixTitle": "Ma trận đề Kiểm tra Cuối kì I Tin học 10 (10,00 điểm)",
+      "matrixNote": "Cả 5 đề bám sát Ma trận & Bản đặc tả Kiểm tra Cuối học kì I Tin học 10 (THPT Chuyên Bình Long, năm học 2026 – 2027): Phần I 12 câu (7 Biết – 3 Hiểu – 2 Vận dụng), Phần II 4 câu × 4 ý (5 Biết – 5 Hiểu – 6 Vận dụng), Phần III 3 câu Tự luận × 1,0 điểm (Bài 18 Biết, Bài 19 Hiểu, Bài 20 Vận dụng).",
       "matrix": [
         {
           "lesson": "Bài 1",
@@ -248,49 +248,28 @@
           "mcq": {
             "biet": 1,
             "hieu": 0,
-            "vd": 1
+            "vd": 0
           },
           "tf": {
-            "biet": 2,
-            "hieu": 1,
-            "vd": 1
+            "biet": 0,
+            "hieu": 0,
+            "vd": 0
           },
           "essay": {
             "biet": 0,
             "hieu": 0,
             "vd": 0
           },
-          "maxScore": 1.5
+          "maxScore": 0.25
         },
         {
           "lesson": "Bài 2",
           "title": "Vai trò của thiết bị thông minh và tin học đối với xã hội",
           "short": "Thiết bị thông minh & tin học",
           "mcq": {
-            "biet": 1,
-            "hieu": 0,
-            "vd": 1
-          },
-          "tf": {
-            "biet": 0,
-            "hieu": 0,
-            "vd": 0
-          },
-          "essay": {
             "biet": 0,
             "hieu": 1,
             "vd": 0
-          },
-          "maxScore": 1.5
-        },
-        {
-          "lesson": "Bài 7",
-          "title": "Thực hành sử dụng thiết bị số thông dụng",
-          "short": "Thiết bị số thông dụng",
-          "mcq": {
-            "biet": 1,
-            "hieu": 1,
-            "vd": 1
           },
           "tf": {
             "biet": 0,
@@ -302,7 +281,7 @@
             "hieu": 0,
             "vd": 0
           },
-          "maxScore": 0.75
+          "maxScore": 0.25
         },
         {
           "lesson": "Bài 8",
@@ -310,54 +289,75 @@
           "short": "Mạng máy tính",
           "mcq": {
             "biet": 0,
-            "hieu": 1,
+            "hieu": 0,
             "vd": 0
           },
           "tf": {
-            "biet": 2,
-            "hieu": 1,
-            "vd": 1
-          },
-          "essay": {
             "biet": 1,
             "hieu": 0,
             "vd": 0
           },
-          "maxScore": 2.25
+          "essay": {
+            "biet": 0,
+            "hieu": 0,
+            "vd": 0
+          },
+          "maxScore": 0.25
         },
         {
           "lesson": "Bài 9",
           "title": "An toàn trên không gian mạng",
           "short": "An toàn trên không gian mạng",
           "mcq": {
-            "biet": 1,
-            "hieu": 1,
+            "biet": 0,
+            "hieu": 0,
             "vd": 0
           },
           "tf": {
-            "biet": 2,
+            "biet": 0,
             "hieu": 1,
+            "vd": 0
+          },
+          "essay": {
+            "biet": 0,
+            "hieu": 0,
+            "vd": 0
+          },
+          "maxScore": 0.25
+        },
+        {
+          "lesson": "Bài 11",
+          "title": "Ứng xử trên môi trường số. Nghĩa vụ tôn trọng bản quyền",
+          "short": "Ứng xử số & bản quyền",
+          "mcq": {
+            "biet": 0,
+            "hieu": 0,
+            "vd": 0
+          },
+          "tf": {
+            "biet": 1,
+            "hieu": 0,
             "vd": 1
           },
           "essay": {
             "biet": 0,
             "hieu": 0,
-            "vd": 1
+            "vd": 0
           },
-          "maxScore": 2.5
+          "maxScore": 0.5
         },
         {
-          "lesson": "Bài 10",
-          "title": "Thực hành khai thác tài nguyên trên Internet",
-          "short": "Khai thác tài nguyên Internet",
+          "lesson": "Bài 16",
+          "title": "Ngôn ngữ lập trình bậc cao và Python",
+          "short": "NNLT bậc cao & Python",
           "mcq": {
-            "biet": 0,
-            "hieu": 1,
-            "vd": 1
+            "biet": 1,
+            "hieu": 0,
+            "vd": 0
           },
           "tf": {
             "biet": 0,
-            "hieu": 0,
+            "hieu": 1,
             "vd": 0
           },
           "essay": {
@@ -368,13 +368,97 @@
           "maxScore": 0.5
         },
         {
-          "lesson": "Bài 11",
-          "title": "Ứng xử trên môi trường số. Nghĩa vụ tôn trọng bản quyền",
-          "short": "Ứng xử trên môi trường số",
+          "lesson": "Bài 17",
+          "title": "Biến và lệnh gán",
+          "short": "Biến và lệnh gán",
           "mcq": {
+            "biet": 1,
+            "hieu": 0,
+            "vd": 1
+          },
+          "tf": {
+            "biet": 0,
+            "hieu": 1,
+            "vd": 0
+          },
+          "essay": {
             "biet": 0,
             "hieu": 0,
             "vd": 0
+          },
+          "maxScore": 0.75
+        },
+        {
+          "lesson": "Bài 18",
+          "title": "Các lệnh vào ra đơn giản",
+          "short": "Các lệnh vào ra đơn giản",
+          "mcq": {
+            "biet": 1,
+            "hieu": 0,
+            "vd": 0
+          },
+          "tf": {
+            "biet": 0,
+            "hieu": 0,
+            "vd": 1
+          },
+          "essay": {
+            "biet": 1,
+            "hieu": 0,
+            "vd": 0
+          },
+          "maxScore": 1.5
+        },
+        {
+          "lesson": "Bài 19",
+          "title": "Câu lệnh rẽ nhánh if",
+          "short": "Câu lệnh rẽ nhánh if",
+          "mcq": {
+            "biet": 1,
+            "hieu": 0,
+            "vd": 0
+          },
+          "tf": {
+            "biet": 0,
+            "hieu": 1,
+            "vd": 0
+          },
+          "essay": {
+            "biet": 0,
+            "hieu": 1,
+            "vd": 0
+          },
+          "maxScore": 1.5
+        },
+        {
+          "lesson": "Bài 20",
+          "title": "Câu lệnh lặp for",
+          "short": "Câu lệnh lặp for",
+          "mcq": {
+            "biet": 1,
+            "hieu": 1,
+            "vd": 0
+          },
+          "tf": {
+            "biet": 1,
+            "hieu": 0,
+            "vd": 2
+          },
+          "essay": {
+            "biet": 0,
+            "hieu": 0,
+            "vd": 1
+          },
+          "maxScore": 2.25
+        },
+        {
+          "lesson": "Bài 21",
+          "title": "Câu lệnh lặp while",
+          "short": "Câu lệnh lặp while",
+          "mcq": {
+            "biet": 0,
+            "hieu": 0,
+            "vd": 1
           },
           "tf": {
             "biet": 2,
@@ -386,7 +470,28 @@
             "hieu": 0,
             "vd": 0
           },
-          "maxScore": 1
+          "maxScore": 1.25
+        },
+        {
+          "lesson": "Bài 22",
+          "title": "Kiểu dữ liệu danh sách",
+          "short": "Kiểu dữ liệu danh sách",
+          "mcq": {
+            "biet": 1,
+            "hieu": 1,
+            "vd": 0
+          },
+          "tf": {
+            "biet": 0,
+            "hieu": 0,
+            "vd": 1
+          },
+          "essay": {
+            "biet": 0,
+            "hieu": 0,
+            "vd": 0
+          },
+          "maxScore": 0.75
         }
       ],
       "exams": [
@@ -395,7 +500,7 @@
           "number": 1,
           "title": "Đề kiểm tra số 1",
           "file": "tin-de-1.html",
-          "focus": "Đơn vị đo dữ liệu & Byte; Thiết bị thông minh & PDA; LAN vs Internet, Cloud SaaS/IaaS; An toàn mạng & Bản quyền",
+          "focus": "Thông tin & thiết bị thông minh; Python cơ bản (biến, vào/ra, rẽ nhánh if); Vòng lặp for/while & kiểu danh sách list",
           "mcqCount": 12,
           "tfCount": 4,
           "essayCount": 3,
@@ -408,7 +513,7 @@
           "number": 2,
           "title": "Đề kiểm tra số 2",
           "file": "tin-de-2.html",
-          "focus": "Quy đổi KB–MB–TB; Thiết bị thông minh & Sao lưu di động; Mô hình Cloud (SaaS/PaaS/IaaS); Phòng chống Trojan & Quyền tác giả",
+          "focus": "Dữ liệu & vai trò tin học; Quy tắc đặt tên biến & lệnh gán; Rẽ nhánh if-else; Vòng lặp for/while & thao tác xóa phần tử list",
           "mcqCount": 12,
           "tfCount": 4,
           "essayCount": 3,
@@ -421,7 +526,7 @@
           "number": 3,
           "title": "Đề kiểm tra số 3",
           "file": "tin-de-3.html",
-          "focus": "Tính toán lưu trữ MB–GB; Thiết bị thông minh & Quản lí tệp di động; Ứng dụng IoT nhà thông minh; An toàn Wi-Fi & Bản quyền",
+          "focus": "Thiết bị số & thiết bị thông minh; Biểu thức Python & kiểu dữ liệu; Rẽ nhánh kết hợp lôgic; Vòng lặp for/while & danh sách",
           "mcqCount": 12,
           "tfCount": 4,
           "essayCount": 3,
@@ -434,7 +539,7 @@
           "number": 4,
           "title": "Đề kiểm tra số 4",
           "file": "tin-de-4.html",
-          "focus": "Quy đổi TB–MB–KB; Thiết bị thông minh trong CMCN 4.0; Ứng dụng SaaS & Cloud; Chống bắt nạt mạng & Bản quyền phần mềm",
+          "focus": "Thiết bị số & CMCN 4.0; Biến, toán tử & vào ra; Rẽ nhánh if-elif; Vòng lặp for/while & duyệt danh sách list",
           "mcqCount": 12,
           "tfCount": 4,
           "essayCount": 3,
@@ -447,7 +552,7 @@
           "number": 5,
           "title": "Đề kiểm tra số 5",
           "file": "tin-de-5.html",
-          "focus": "Tính toán lưu trữ ảnh & video; Thiết bị thông minh IoT; Quản lí tệp & Google Translate; Phòng chống phần mềm lậu & Mã độc",
+          "focus": "Thông tin, thiết bị thông minh; Ngôn ngữ Python, biến & lệnh vào ra; Rẽ nhánh if-else; Vòng lặp for/while & xử lí danh sách",
           "mcqCount": 12,
           "tfCount": 4,
           "essayCount": 3,

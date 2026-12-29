@@ -22,7 +22,7 @@
       ]
     },
     "tin-hoc-10": {
-      storageKey: "tin10_kntt_gk1_exams_v1",
+      storageKey: "tin10_kntt_ck1_exams_v1",
       durationSeconds: 2700,
       name: "Tin học 10",
       exams: [
@@ -109,6 +109,7 @@
       level: q.level || "",
       maxPoints,
       prompt: String(q.prompt || q.question || ""),
+      code: q.code ? String(q.code) : "",
       sampleAnswer: String(sample || ""),
       rubric
     };
@@ -131,8 +132,14 @@
     if (lessonOrder.indexOf(row.lesson) === -1) lessonOrder.push(row.lesson);
     lessonTitles[row.lesson] = row.short || (SUBJECT_ID === "lich-su-10" && LEGACY_LESSON_SHORT[row.lesson]) || row.title || "";
   });
-  mcqList.concat(tfList).forEach((q) => {
+  mcqList.forEach((q) => {
     if (q.lesson && lessonOrder.indexOf(q.lesson) === -1) lessonOrder.push(q.lesson);
+  });
+  tfList.forEach((q) => {
+    (q.statements || []).forEach((s) => {
+      const les = s.lesson || q.lesson;
+      if (les && lessonOrder.indexOf(les) === -1) lessonOrder.push(les);
+    });
   });
 
   /* ==========================================================================
@@ -148,9 +155,16 @@
   }
 
   function formatRichText(str) {
-    return escapeHtml(str)
+    const escaped = escapeHtml(str);
+    if (SUBJECT_ID === "tin-hoc-10") return escaped;
+    return escaped
       .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
       .replace(/\*(.+?)\*/g, "<em>$1</em>");
+  }
+
+  function renderCodeBlock(code) {
+    if (!code) return "";
+    return `<pre class="code-block"><code>${escapeHtml(code)}</code></pre>`;
   }
 
   function formatMultiline(str) {
@@ -158,6 +172,9 @@
   }
 
   function formatParagraphs(str) {
+    if (SUBJECT_ID === "tin-hoc-10") {
+      return `<div class="model-answer-pre">${escapeHtml(str)}</div>`;
+    }
     return String(str)
       .split(/\r?\n/)
       .map((line) => line.trim())
@@ -326,7 +343,7 @@
           byLevel[s.level].total++;
           if (isRight) byLevel[s.level].correct++;
         }
-        bumpLesson(q.lesson, isRight);
+        bumpLesson(s.lesson || q.lesson, isRight);
       });
     });
 
@@ -741,6 +758,7 @@
             </div>
           </div>
           <div class="question-text essay-prompt">${formatMultiline(q.prompt)}</div>
+          ${renderCodeBlock(q.code)}
           <div class="essay-answer-wrap">
             <label class="essay-label" for="essay-input-${escapeHtml(q.id)}">${ICON_PEN}<span>${st.submitted ? "Bài làm của bạn (đã khóa sau khi nộp)" : "Bài làm của bạn"}</span></label>
             <textarea id="essay-input-${escapeHtml(q.id)}" class="essay-textarea" data-essay-id="${escapeHtml(q.id)}" rows="7"
@@ -755,7 +773,7 @@
                 <div class="model-answer-body">${formatParagraphs(q.sampleAnswer)}</div>
               </div>
               <fieldset class="rubric-box">
-                <legend class="rubric-title">Biểu điểm chi tiết · Tick các ý bạn đã làm đúng</legend>
+                <legend class="rubric-title">Biểu điểm tự chấm (0,25đ/ý)</legend>
                 <ul class="rubric-list">
                   ${q.rubric.map((r, rIdx) => {
                     const checked = marks[r.key] === true;
@@ -840,6 +858,7 @@
             </div>
           </div>
           <p class="question-text">${formatMultiline(q.question)}</p>
+          ${renderCodeBlock(q.code)}
           <fieldset class="mcq-options" aria-label="Phương án câu ${idx + 1}">
             ${q.options.map((opt, optIdx) => {
               const isSelected = chosen === optIdx;
@@ -923,6 +942,7 @@
               ${q.source ? `<cite class="quote-source">${formatRichText(q.source)}</cite>` : ""}
             </blockquote>
           ` : ""}
+          ${renderCodeBlock(q.code)}
           <div class="tf-list">
             ${stmts.map((s) => {
               const chosen = ansMap[s.key];
@@ -943,7 +963,8 @@
                 <div class="${itemClass}" id="tf-${q.id}-${s.key}">
                   <div class="tf-row">
                     <div class="tf-statement">
-                      <span class="tf-key">${s.key})</span> ${formatRichText(s.text)}
+                      <span class="tf-key">${s.key})</span> ${formatMultiline(s.text)}
+                      ${renderCodeBlock(s.code)}
                     </div>
                     <div class="tf-controls" role="group" aria-label="Câu ${idx + 1} ý ${s.key}">
                       <button type="button" class="${trueBtnClass}" data-tf-id="${q.id}" data-tf-key="${s.key}" data-tf-val="true" aria-pressed="${chosen === true}" ${st.submitted ? "disabled" : ""}>Đúng</button>
@@ -953,6 +974,7 @@
                   ${st.submitted ? `
                     <div class="tf-explanation">
                       <div class="tf-meta-row">
+                        ${s.lesson && s.lesson !== q.lesson ? `<span class="badge badge-topic">${escapeHtml(s.lesson)}</span>` : ""}
                         <span class="badge ${levelBadgeClass(s.level)}">${escapeHtml(s.level)}</span>
                         ${isRight
                           ? `<span class="badge badge-correct">✓ Đúng (+0,25đ)</span>`
