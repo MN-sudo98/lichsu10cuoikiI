@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đề kiểm tra số 2 – Kiểm tra Cuối kì I Lịch sử 10 (KNTT)</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238C2D19'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='16' font-weight='700' fill='%23FFFFFF' font-family='sans-serif'%3E10%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body class="exam-page">
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung đề kiểm tra</a>
+
+  <header id="fixed-topbar" class="fixed-topbar" aria-label="Thanh điều khiển và đồng hồ làm bài">
+    <div class="fixed-topbar-inner">
+      <div class="topbar-left">
+        <a href="index.html" class="home-link" aria-label="Quay về trang danh sách đề">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+          <span class="home-link-full">Danh sách đề</span>
+          <span class="home-link-short">Đề 2</span>
+        </a>
+        <nav class="exam-quick-nav" aria-label="Chuyển nhanh giữa 3 đề">
+          <a href="de-1.html" class="exam-pill-link">Đề 1</a>
+          <a href="de-2.html" class="exam-pill-link is-active" aria-current="page">Đề 2</a>
+          <a href="de-3.html" class="exam-pill-link">Đề 3</a>
+        </nav>
+      </div>
+
+      <div class="topbar-right">
+        <div id="timer-box" class="timer-pill" role="timer" aria-live="off" aria-label="Thời gian làm bài còn lại">
+          <svg class="timer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <polyline points="12 7 12 12 15.5 14"/>
+          </svg>
+          <span id="timer-display">30:00</span>
+          <button type="button" id="timer-toggle-btn" class="timer-toggle" aria-label="Tạm dừng đồng hồ">Tạm dừng</button>
+        </div>
+        <span id="topbar-progress" class="topbar-progress-pill" aria-label="Tiến độ trả lời">0/28</span>
+        <button type="button" id="btn-matrix" data-open-matrix class="btn btn-ghost btn-sm">Ma trận</button>
+        <button type="button" id="btn-submit-top" class="btn btn-primary btn-sm">Nộp bài</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-exam-strip" aria-label="Chọn đề và xem ma trận trên di động">
+    <div class="mobile-exam-strip-inner">
+      <div style="display: flex; gap: 0.375rem; flex-wrap: wrap;">
+        <a href="de-1.html" class="exam-pill-link">Đề 1</a>
+        <a href="de-2.html" class="exam-pill-link is-active" aria-current="page">Đề 2</a>
+        <a href="de-3.html" class="exam-pill-link">Đề 3</a>
+      </div>
+      <button type="button" data-open-matrix class="btn btn-ghost btn-sm">Ma trận đề</button>
+    </div>
+  </nav>
+
+  <div id="live-status" class="sr-only" aria-live="polite"></div>
+
+  <div class="page-container">
+    <main id="main-content" tabindex="-1">
+      <section class="exam-meta-card" aria-label="Thông tin đề kiểm tra">
+        <div class="exam-meta-header">
+          <h1 id="exam-heading" class="exam-meta-title">Đề kiểm tra số 2 – Lịch sử 10 (Cuối HK I)</h1>
+          <span id="exam-mode-tag" class="exam-meta-tag">Chế độ Thi thử</span>
+        </div>
+        <ul class="exam-meta-list">
+          <li style="flex-basis: 100%; color: var(--text-primary);"><strong>Trọng tâm tư liệu:</strong> Luật pháp &amp; Kiến trúc La Mã; Cách mạng thiên văn Phục hưng; Văn minh Ấn Độ cổ – trung đại</li>
+          <li><strong>Cấu trúc:</strong> 12 câu nhiều lựa chọn (3,0đ) + 4 câu Đúng–Sai ngoài SGK (4,0đ)</li>
+          <li><strong>Thang điểm:</strong> 0,25đ/câu và 0,25đ/ý đúng (Tổng 7,00 điểm)</li>
+          <li><strong>Thời gian:</strong> 30 phút · Phạm vi: Bài 3, Bài 4 và Bài 5 (KNTT)</li>
+        </ul>
+      </section>
+
+      <section id="result-panel" class="result-panel" hidden aria-label="Kết quả bài kiểm tra"></section>
+
+      <div id="questions-root"></div>
+
+      <div id="empty-filter" class="empty-filter-state" hidden>
+        <p><strong>Tuyệt vời!</strong> Không có câu hỏi nào làm sai trong bộ lọc hiện tại.</p>
+        <button type="button" class="btn btn-secondary btn-sm" id="btn-reset-filter">Xem lại toàn bộ đề</button>
+      </div>
+    </main>
+
+    <aside class="sidebar" aria-label="Phiếu theo dõi câu hỏi">
+      <h2 class="sidebar-title">Phiếu làm bài · Đề 2</h2>
+      <div id="sidebar-progress-text" class="sidebar-progress">Đã trả lời: 0 / 28 lệnh hỏi</div>
+      <div class="progress-track" aria-hidden="true">
+        <div id="progress-fill" class="progress-fill" style="width: 0%"></div>
+      </div>
+
+      <div class="nav-section-label">Phần I · Nhiều lựa chọn (12 câu)</div>
+      <div id="nav-mcq" class="nav-grid-mcq"></div>
+
+      <div class="nav-section-label">Phần II · Đúng – Sai (16 ý)</div>
+      <div id="nav-tf" class="nav-tf-list"></div>
+
+      <div class="legend-row" id="sidebar-legend">
+        <span class="legend-item"><span class="legend-swatch" style="background: var(--bg-surface);"></span>Chưa làm</span>
+        <span class="legend-item"><span class="legend-swatch" style="background: var(--accent-soft); border-color: var(--accent-primary);"></span>Đã chọn</span>
+      </div>
+
+      <div class="sidebar-actions">
+        <button type="button" id="btn-submit-side" class="btn btn-primary">Nộp bài &amp; Chấm điểm</button>
+        <button type="button" id="btn-retry-side" class="btn btn-secondary" hidden>Làm lại đề này</button>
+        <a id="btn-next-side" href="index.html" class="btn btn-ghost" hidden>Chuyển sang đề tiếp theo →</a>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Submit Confirmation Modal -->
+  <div id="confirm-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title" style="max-width: 520px;">
+      <div class="modal-header">
+        <h3 id="confirm-modal-title" class="modal-title">Xác nhận nộp bài</h3>
+        <button type="button" class="btn btn-ghost btn-sm" data-close-modal="confirm-modal" aria-label="Đóng hộp thoại">Đóng</button>
+      </div>
+      <div id="confirm-modal-body"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-secondary" data-close-modal="confirm-modal">Quay lại làm tiếp</button>
+        <button type="button" class="btn btn-primary" id="btn-confirm-submit">Chắc chắn nộp bài</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Matrix Modal -->
+  <div id="matrix-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="matrix-modal-title">
+      <div class="modal-header">
+        <h3 id="matrix-modal-title" class="modal-title">Ma trận đề kiểm tra (Phần Trắc nghiệm – 7,00 điểm)</h3>
+        <button type="button" class="btn btn-ghost btn-sm" data-close-modal="matrix-modal" aria-label="Đóng hộp thoại">Đóng</button>
+      </div>
+      <p style="margin: 0; font-size: 0.9rem; color: var(--text-secondary);">
+        Mỗi đề trong bộ 3 đề đều bám sát 100% ma trận Đề cương Cuối học kì I Lịch sử 10 (năm học 2026 – 2027), trừ Phần III Tự luận (3,0 điểm). Câu Đúng–Sai tính <strong>0,25đ/ý</strong>.
+      </p>
+      <div style="overflow-x: auto;">
+        <table class="matrix-table">
+          <thead>
+            <tr>
+              <th rowspan="2">Chủ đề / Bài</th>
+              <th colspan="3">Phần I: Nhiều lựa chọn (0,25đ/câu)</th>
+              <th colspan="3">Phần II: Đúng – Sai (0,25đ/ý)</th>
+              <th rowspan="2">Tổng điểm</th>
+            </tr>
+            <tr>
+              <th>Biết</th><th>Hiểu</th><th>VD</th>
+              <th>Biết</th><th>Hiểu</th><th>VD</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="text-left"><strong>Bài 3:</strong> Vai trò của Sử học</td>
+              <td>4</td><td>0</td><td>0</td>
+              <td>0</td><td>0</td><td>0</td>
+              <td><strong>1,00đ</strong></td>
+            </tr>
+            <tr>
+              <td class="text-left"><strong>Bài 4:</strong> Khái niệm văn minh. Một số nền văn minh phương Đông thời cổ – trung đại</td>
+              <td>2</td><td>2</td><td>0</td>
+              <td>1</td><td>1</td><td>2</td>
+              <td><strong>2,00đ</strong></td>
+            </tr>
+            <tr>
+              <td class="text-left"><strong>Bài 5:</strong> Một số nền văn minh phương Tây thời cổ – trung đại</td>
+              <td>2</td><td>2</td><td>0</td>
+              <td>3</td><td>3</td><td>6</td>
+              <td><strong>4,00đ</strong></td>
+            </tr>
+            <tr style="background: var(--bg-subtle); font-weight: 700;">
+              <td class="text-left">TỔNG CỘNG (Trắc nghiệm)</td>
+              <td>8 câu</td><td>4 câu</td><td>0</td>
+              <td>4 ý</td><td>4 ý</td><td>8 ý</td>
+              <td><strong>7,00đ</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary" data-close-modal="matrix-modal">Đã hiểu</button>
+      </div>
+    </div>
+  </div>
+
+  <script id="app-meta" type="application/json">
+{"durationSeconds":1800,"exams":[{"id":"de-1","number":1,"title":"Đề kiểm tra số 1","file":"de-1.html"},{"id":"de-2","number":2,"title":"Đề kiểm tra số 2","file":"de-2.html"},{"id":"de-3","number":3,"title":"Đề kiểm tra số 3","file":"de-3.html"}],"matrix":[{"lesson":"Bài 3","title":"Vai trò của Sử học","mcq":{"biet":4,"hieu":0,"vd":0},"tf":{"biet":0,"hieu":0,"vd":0},"maxScore":1},{"lesson":"Bài 4","title":"Khái niệm văn minh. Một số nền văn minh phương Đông thời cổ – trung đại","mcq":{"biet":2,"hieu":2,"vd":0},"tf":{"biet":1,"hieu":1,"vd":2},"maxScore":2},{"lesson":"Bài 5","title":"Một số nền văn minh phương Tây thời cổ – trung đại","mcq":{"biet":2,"hieu":2,"vd":0},"tf":{"biet":3,"hieu":3,"vd":6},"maxScore":4}]}
+  </script>
+  <script id="exam-data" type="application/json">
+{"id":"de-2","number":2,"title":"Đề kiểm tra số 2","file":"de-2.html","focus":"Luật pháp & Kiến trúc La Mã; Cách mạng thiên văn Phục hưng; Văn minh Ấn Độ cổ – trung đại","mcq":[{"id":"2-mcq-1","lesson":"Bài 3","level":"Biết","question":"Di sản văn hóa được phân chia thành hai loại hình cơ bản nào sau đây?","options":["Di sản nông nghiệp và di sản công nghiệp.","Di sản văn hóa vật thể và di sản văn hóa phi vật thể.","Di sản cổ đại và di sản thương mại đương đại.","Di sản địa phương và di sản tài chính quốc tế."],"answer":1,"explanation":"Theo Bài 3 (SGK Lịch sử 10 – Kết nối tri thức), di sản văn hóa gồm hai loại hình cơ bản là di sản văn hóa vật thể và di sản văn hóa phi vật thể."},{"id":"2-mcq-2","lesson":"Bài 3","level":"Biết","question":"Đối với các loại hình di sản văn hóa phi vật thể đang đứng trước nguy cơ mai một, biện pháp bảo tồn chủ yếu là gì?","options":["Sưu tầm, lưu giữ, phục dựng, truyền dạy và trình diễn qua các thế hệ.","Đóng cửa hoàn toàn di tích để không cho cộng đồng tiếp cận.","Chỉ lưu giữ trên sách vở và ngừng tổ chức các sinh hoạt văn hóa dân gian.","Thay đổi toàn bộ nội dung gốc theo phong cách giải trí hiện đại."],"answer":0,"explanation":"Di sản văn hóa phi vật thể tồn tại trong trí nhớ và thực hành của cộng đồng, nên cần được bảo tồn bằng cách sưu tầm, lưu giữ, phục dựng, truyền dạy và trình diễn."},{"id":"2-mcq-3","lesson":"Bài 3","level":"Biết","question":"Đối với các cơ quan quản lí và doanh nghiệp lữ hành, tri thức lịch sử có vai trò trực tiếp nào sau đây?","options":["Thay thế hoàn toàn hoạt động kế toán và quản trị nhân sự.","Tự động giải quyết mọi sự cố môi trường tại các khu du lịch.","Hạn chế lượng du khách quốc tế tìm hiểu văn hóa bản địa.","Gợi mở ý tưởng, cung cấp cơ sở xây dựng sản phẩm, tour và tuyến du lịch văn hóa."],"answer":3,"explanation":"Tri thức lịch sử là cơ sở giúp các nhà quản lí và doanh nghiệp xây dựng chiến lược, quy hoạch và thiết kế các sản phẩm, tour, tuyến du lịch lịch sử – văn hóa đặc sắc."},{"id":"2-mcq-4","lesson":"Bài 3","level":"Biết","question":"Khi công tác bảo tồn di sản được kết hợp hài hòa với phát triển du lịch bền vững sẽ mang lại lợi ích trực tiếp nào sau đây?","options":["Tách rời hoàn toàn nghiên cứu lịch sử khỏi đời sống xã hội.","Khiến các công trình di tích cổ nhanh chóng bị biến dạng.","Thúc đẩy phát triển kinh tế – xã hội địa phương và nâng cao đời sống cộng đồng.","Làm giảm sức hấp dẫn của các danh lam thắng cảnh tự nhiên."],"answer":2,"explanation":"Kết hợp hài hòa giữa bảo tồn di sản và khai thác du lịch bền vững vừa giữ gìn lâu dài di sản, vừa tạo việc làm, thu nhập và thúc đẩy kinh tế – xã hội địa phương phát triển."},{"id":"2-mcq-5","lesson":"Bài 4","level":"Biết","question":"Hai tôn giáo lớn nào sau đây ra đời tại Ấn Độ thời cổ đại và có sức ảnh hưởng sâu rộng ra nhiều khu vực ở châu Á?","options":["Phật giáo và Hin-đu giáo (Ấn Độ giáo).","Cơ Đốc giáo và Hồi giáo.","Đạo giáo và Thần đạo.","Nho giáo và Tin Lành."],"answer":0,"explanation":"Ấn Độ là quê hương của nhiều tôn giáo lớn, tiêu biểu nhất là Phật giáo và Hin-đu giáo (Ấn Độ giáo), lan tỏa sâu rộng tới Đông Nam Á và Đông Á."},{"id":"2-mcq-6","lesson":"Bài 4","level":"Biết","question":"Hệ tư tưởng nào sau đây do Khổng Tử sáng lập vào thời Xuân Thu và trở thành hệ tư tưởng chính thống của nhiều triều đại phong kiến Trung Hoa?","options":["Pháp gia.","Mặc gia.","Đạo gia.","Nho gia (Nho giáo)."],"answer":3,"explanation":"Nho gia do Khổng Tử sáng lập vào thời Xuân Thu, về sau được các triều đại phong kiến Trung Hoa (từ thời Hán Vũ Đế) tôn làm hệ tư tưởng chính thống."},{"id":"2-mcq-7","lesson":"Bài 4","level":"Hiểu","question":"Điểm chung nổi bật về điều kiện tự nhiên khi hình thành của các nền văn minh Ai Cập, Ấn Độ và Trung Hoa thời cổ đại là gì?","options":["Đều hình thành trên các quần đảo nhỏ có nhiều vũng vịnh sâu ven đại dương.","Đều gắn liền với lưu vực các con sông lớn giàu phù sa, thuận lợi cho nông nghiệp.","Đều xuất phát từ những cao nguyên băng giá nằm xa hoàn toàn các dòng sông.","Đều nằm hoàn toàn trên địa hình đồi núi chia cắt, chỉ phát triển thương mại biển."],"answer":1,"explanation":"Các nền văn minh phương Đông cổ đại đều hình thành ở lưu vực các dòng sông lớn: sông Nin (Ai Cập), sông Ấn – sông Hằng (Ấn Độ), sông Hoàng Hà – sông Trường Giang (Trung Hoa)."},{"id":"2-mcq-8","lesson":"Bài 4","level":"Hiểu","question":"Nhu cầu thực tiễn nào sau đây đã trực tiếp thúc đẩy ngành hình học của người Ai Cập cổ đại sớm phát triển?","options":["Quy hoạch các hải cảng lớn để tổ chức các cuộc phát kiến vượt đại dương.","Tính toán quỹ đạo chuyển động của các hành tinh vòng ngoài hệ Mặt Trời.","Đo đạc lại ruộng đất sau mỗi mùa lũ sông Nin và xây dựng các công trình kiến trúc.","Chế tạo máy móc cơ khí phục vụ sản xuất công nghiệp quy mô lớn."],"answer":2,"explanation":"Hằng năm nước lũ sông Nin dâng lên rồi rút đi làm xóa mờ ranh giới ruộng đất, cộng với yêu cầu xây dựng kim tự tháp và đền đài đã trực tiếp thúc đẩy hình học Ai Cập cổ đại phát triển."},{"id":"2-mcq-9","lesson":"Bài 5","level":"Biết","question":"Công trình kiến trúc hình tròn nhiều tầng nổi tiếng của nền văn minh La Mã cổ đại được dùng làm nơi tổ chức các cuộc đấu võ sĩ là","options":["Đấu trường Cô-li-dê.","Đền Pác-tê-nông.","Tháp nghiêng Pi-da.","Lăng Ta-giơ Ma-han."],"answer":0,"explanation":"Đấu trường Cô-li-dê (Colosseum) ở Rô-ma là công trình kiến trúc kỳ vĩ tiêu biểu nhất của nền văn minh La Mã cổ đại."},{"id":"2-mcq-10","lesson":"Bài 5","level":"Biết","question":"Nhà khoa học người I-ta-li-a nào thời Phục hưng đã chế tạo và cải tiến kính thiên văn, cung cấp bằng chứng quan sát thực nghiệm củng cố thuyết Nhật tâm?","options":["Clô-đi-út Ptô-lê-mê.","Ga-li-lê-ô Ga-li-lê.","Mác-tin Lu-thơ.","Ơ-clít."],"answer":1,"explanation":"Ga-li-lê-ô Ga-li-lê (Galileo Galilei) đã chế tạo kính thiên văn, phát hiện các vệ tinh của Sao Mộc và bề mặt lồi lõm của Mặt Trăng, củng cố mạnh mẽ thuyết Nhật tâm của Cô-péc-ních."},{"id":"2-mcq-11","lesson":"Bài 5","level":"Hiểu","question":"Vì sao phong trào Văn hóa Phục hưng (thế kỉ XIV – XVII) lại khởi phát sớm nhất tại I-ta-li-a?","options":["Vì I-ta-li-a là quốc gia duy nhất không chịu ảnh hưởng của Giáo hội Cơ Đốc giáo.","Vì I-ta-li-a không có bất kì thành thị trung đại nào nên yên bình để sáng tác.","Vì quan hệ sản xuất tư bản chủ nghĩa xuất hiện sớm và nơi đây lưu giữ nhiều di sản văn minh La Mã cổ đại.","Vì các nước Tây Âu khác lúc đó chưa có chữ viết và chưa hình thành trường học."],"answer":2,"explanation":"I-ta-li-a có vị trí giao thương Địa Trung Hải thuận lợi, sớm hình thành các thành thị tự trị giàu có với mầm mống tư bản chủ nghĩa, đồng thời là quê hương cũ của văn minh La Mã nên lưu giữ nhiều di sản cổ đại."},{"id":"2-mcq-12","lesson":"Bài 5","level":"Hiểu","question":"Điểm giống nhau nổi bật giữa các nhà thiên văn học Cô-péc-ních, Bru-nô và Ga-li-lê thời Phục hưng là gì?","options":["Đều bảo vệ quan điểm Trái Đất đứng yên ở trung tâm vũ trụ của Giáo hội.","Đều chỉ nghiên cứu văn học kịch nghệ mà không quan tâm đến khoa học tự nhiên.","Đều được Giáo hội trung cổ phong thưởng cao nhất vì ủng hộ giáo điều thần học.","Đều dũng cảm đấu tranh bảo vệ chân lí khoa học, góp phần phá bỏ thế giới quan duy tâm thần học."],"answer":3,"explanation":"Cả ba nhà bác học đều đấu tranh bảo vệ và phát triển thuyết Nhật tâm dựa trên tư duy khoa học, góp phần đẩy lùi thế giới quan duy tâm, giáo điều của Giáo hội trung cổ."}],"tf":[{"id":"2-tf-1","lesson":"Bài 5","quote":"“Vào khoảng năm 450 TCN, trước sức ép đấu tranh bền bỉ của tầng lớp bình dân nhằm chấm dứt tình trạng quý tộc tùy tiện giải thích luật tục, nhà nước Cộng hòa La Mã đã ban hành Bộ luật Mười hai bảng, khắc công khai trên 12 bảng đồng đặt tại quảng trường Rô-ma. Về sau, luật pháp La Mã tiếp tục phát triển thành một hệ thống chặt chẽ về quyền sở hữu, hợp đồng và tố tụng, đạt đỉnh cao ở Bộ luật Dân sự thời Hoàng đế Giu-xti-ni-an.”","source":"(Lược trích theo Lương Ninh [Chủ biên], Lịch sử thế giới cổ đại và Vũ Dương Ninh [Chủ biên], Lịch sử văn minh thế giới, NXB Giáo dục)","statements":[{"key":"a","level":"Biết","text":"Bộ luật Mười hai bảng là bộ luật thành văn sớm của La Mã cổ đại, được khắc công khai trên 12 bảng đồng vào khoảng năm 450 TCN.","answer":true,"explanation":"Đúng. Tư liệu nêu rõ Bộ luật Mười hai bảng ra đời khoảng năm 450 TCN và được khắc công khai trên 12 bảng đồng đặt tại quảng trường Rô-ma."},{"key":"b","level":"Hiểu","text":"Việc công khai hóa luật thành văn ở La Mã cổ đại nhằm hạn chế sự tùy tiện của tầng lớp quý tộc trong xét xử và giải thích luật lệ.","answer":true,"explanation":"Đúng. Tư liệu chỉ rõ Bộ luật Mười hai bảng ra đời dưới sức ép của bình dân để chấm dứt tình trạng quý tộc độc quyền, tùy tiện giải thích luật tục."},{"key":"c","level":"Vận dụng","text":"Bộ luật Mười hai bảng đã xóa bỏ hoàn toàn chế độ chiếm hữu nô lệ và thiết lập quyền bình đẳng tuyệt đối giữa chủ nô với nô lệ ở La Mã cổ đại.","answer":false,"explanation":"Sai. Luật pháp La Mã vẫn là luật của nhà nước chiếm hữu nô lệ, bảo vệ quyền lợi của tầng lớp hữu sản và chủ nô; nô lệ không có quyền công dân."},{"key":"d","level":"Vận dụng","text":"Nhiều khái niệm nền tảng của Luật La Mã như hợp đồng dân sự, quyền sở hữu và nguyên tắc xét xử công khai vẫn giữ ảnh hưởng sâu rộng đến hệ thống pháp luật phương Tây hiện đại.","answer":true,"explanation":"Đúng. Hệ thống Luật La Mã là di sản pháp lí rực rỡ nhất của thế giới cổ đại, đặt nền móng trực tiếp cho hệ thống dân luật (Civil Law) ở nhiều quốc gia hiện nay."}]},{"id":"2-tf-2","lesson":"Bài 5","quote":"“Mọi công trình kiến trúc đều phải được xây dựng sao cho đảm bảo ba yêu cầu cốt lõi: tính vững chắc (Firmitas), tính tiện dụng (Utilitas) và vẻ đẹp hài hòa (Venustas)... Không một ngôi đền nào có thể đạt tới bố cục hợp lí nếu thiếu sự cân xứng và tỉ lệ chuẩn xác như các bộ phận trên cơ thể một con người cân đối.”","source":"(Trích Mác-cút Vi-tru-vi-út Pô-li-ô [Vitruvius], Mười cuốn sách về kiến trúc [De Architectura], Quyển I & III, thế kỉ I TCN)","statements":[{"key":"a","level":"Biết","text":"Trong tác phẩm Mười cuốn sách về kiến trúc, kiến trúc sư La Mã Vi-tru-vi-út đề ra ba yêu cầu cốt lõi của kiến trúc là vững chắc, tiện dụng và đẹp hài hòa.","answer":true,"explanation":"Đúng. Ba nguyên tắc kinh điển “tam giác Vi-tru-vi-út” được nêu trực tiếp trong đoạn trích: vững chắc (Firmitas), tiện dụng (Utilitas) và vẻ đẹp hài hòa (Venustas)."},{"key":"b","level":"Hiểu","text":"Quan điểm kiến trúc trong đoạn tư liệu chỉ chú trọng trang trí bề ngoài cầu kì mà coi nhẹ độ bền vững và công năng sử dụng.","answer":false,"explanation":"Sai. Vi-tru-vi-út đặt cả ba yếu tố vững chắc (kĩ thuật), tiện dụng (công năng) và thẩm mĩ (tỉ lệ hài hòa) ngang hàng nhau như nền tảng của mọi công trình."},{"key":"c","level":"Vận dụng","text":"Tư tưởng lấy tỉ lệ cân đối của cơ thể con người làm chuẩn mực hài hòa trong tác phẩm của Vi-tru-vi-út đã truyền cảm hứng trực tiếp cho các nghệ sĩ Phục hưng, tiêu biểu là bức vẽ Người Vitruvius của Lê-ô-na đờ Vanh-xi.","answer":true,"explanation":"Đúng. Thời Phục hưng, các học giả và nghệ sĩ đã nghiên cứu lại De Architectura; Lê-ô-na đờ Vanh-xi vẽ kiệt tác Người Vitruvius (khoảng năm 1490) minh họa trực tiếp học thuyết tỉ lệ của Vi-tru-vi-út."},{"key":"d","level":"Vận dụng","text":"Nhờ kết hợp nguyên lí kĩ thuật vững chắc với việc phát minh ra bê tông và kết cấu mái vòm, người La Mã cổ đại chỉ xây được các lăng mộ nhỏ chứ không xây được cầu dẫn nước hay đấu trường lớn.","answer":false,"explanation":"Sai. Chính nhờ bê tông và kết cấu vòm cuốn, người La Mã đã xây dựng hàng loạt công trình dân dụng và công cộng vĩ đại như Đấu trường Cô-li-dê, đền Pan-tê-ông, hệ thống cầu dẫn nước và đường lát đá khắp đế chế."}]},{"id":"2-tf-3","lesson":"Bài 5","quote":"“Tôi đã trăn trở rất lâu trước khi công bố những cuốn sách mình viết để chứng minh sự chuyển động của Trái Đất... Thay vì coi Trái Đất đứng yên bất động ở tâm vũ trụ như thuyết cũ vốn đầy mâu thuẫn khi tính toán, nếu đặt Mặt Trời ở vị trí trung tâm và để Trái Đất cùng các hành tinh khác quay quanh nó, trật tự vận hành của các thiên thể sẽ trở nên hài hòa và nhất quán.”","source":"(Lược trích Lời tựa tác phẩm Bàn về sự vận hành của các thiên thể [De revolutionibus orbium coelestium], Ni-cô-lai Cô-péc-ních, xuất bản năm 1543)","statements":[{"key":"a","level":"Biết","text":"Tác phẩm Bàn về sự vận hành của các thiên thể của Ni-cô-lai Cô-péc-ních được xuất bản vào năm 1543, trình bày thuyết Địa tâm đặt Trái Đất ở trung tâm vũ trụ.","answer":false,"explanation":"Sai. Tác phẩm năm 1543 của Cô-péc-ních trình bày thuyết Nhật tâm (đặt Mặt Trời ở trung tâm, Trái Đất và các hành tinh quay quanh Mặt Trời), bác bỏ thuyết Địa tâm cũ."},{"key":"b","level":"Hiểu","text":"Việc Cô-péc-ních “trăn trở rất lâu” trước khi công bố công trình phản ánh sức ép nặng nề từ quan niệm giáo điều của Giáo hội trung cổ đương thời.","answer":true,"explanation":"Đúng. Suốt thời trung cổ, Giáo hội bảo vệ tuyệt đối thuyết Địa tâm; việc đưa ra thuyết Nhật tâm đi ngược giáo lí cũ tiềm ẩn nguy cơ bị kết tội dị giáo nên Cô-péc-ních phải cân nhắc rất lâu trước khi in sách."},{"key":"c","level":"Vận dụng","text":"Công trình của Cô-péc-ních được coi là cột mốc mở đầu cuộc Cách mạng khoa học thời Phục hưng, đặt nền tảng cho các nghiên cứu tiếp nối của Ga-li-lê và Kê-ple.","answer":true,"explanation":"Đúng. Năm 1543 với tác phẩm De revolutionibus đánh dấu bước ngoặt lật đổ vũ trụ quan cổ hủ, mở đường cho các phát hiện thực nghiệm của Ga-li-lê, Kê-ple và sau này là Niu-tơn."},{"key":"d","level":"Vận dụng","text":"Nghiên cứu của Cô-péc-ních chỉ có ý nghĩa thuần túy trong việc lập lịch nông nghiệp chứ không tác động gì đến thế giới quan và tư tưởng con người châu Âu.","answer":false,"explanation":"Sai. Thuyết Nhật tâm đã tạo ra chấn động sâu sắc về thế giới quan, giáng đòn mạnh vào uy quyền độc tôn của thần học trung cổ và khẳng định năng lực nhận thức thế giới khách quan bằng khoa học."}]},{"id":"2-tf-4","lesson":"Bài 4","quote":"“Trong số những phát minh vĩ đại nhất của trí tuệ nhân loại, hệ thống đếm thập phân theo vị trí hàng và việc sử dụng kí hiệu số không (0) có cội nguồn từ các nhà toán học Ấn Độ cổ đại. Qua các học giả A-rập vào thời trung đại, hệ thống 10 chữ số gọn nhẹ này đã du nhập vào châu Âu, dần thay thế chữ số La Mã cồng kềnh trong tính toán thương mại và khoa học.”","source":"(Lược trích theo Will Durant, Lịch sử văn minh Ấn Độ [Nguyễn Hiến Lê dịch] và Vũ Dương Ninh [Chủ biên], Lịch sử văn minh thế giới)","statements":[{"key":"a","level":"Biết","text":"Hệ thống đếm thập phân và kí hiệu số 0 bắt nguồn từ các nhà toán học Ấn Độ cổ đại.","answer":true,"explanation":"Đúng. Tư liệu khẳng định rõ hệ thống thập phân theo giá trị vị trí và con số 0 là phát minh kiệt xuất của cư dân Ấn Độ cổ đại."},{"key":"b","level":"Hiểu","text":"Hệ thống chữ số hiện đại thường bị gọi quen là “chữ số A-rập” vì người A-rập đã trực tiếp sáng tạo ra nó trước khi truyền sang Ấn Độ.","answer":false,"explanation":"Sai. Người Ấn Độ cổ đại mới là chủ nhân sáng tạo ra hệ thống 10 chữ số; người A-rập đóng vai trò tiếp thu, hoàn thiện và truyền bá sang châu Âu nên người châu Âu quen gọi là “chữ số A-rập”."},{"key":"c","level":"Vận dụng","text":"Sự phát minh ra số 0 và nguyên tắc giá trị theo vị trí hàng đã làm cho các phép tính phức tạp trở nên thuận tiện, đặt nền tảng thiết yếu cho toán học, thương mại và khoa học máy tính sau này.","answer":true,"explanation":"Đúng. Nhờ có số 0 và hệ ghi số theo vị trí hàng, nhân loại dễ dàng thực hiện mọi phép tính lớn nhỏ thay cho hệ chữ số La Mã cồng kềnh, thúc đẩy toán học và khoa học – công nghệ hiện đại."},{"key":"d","level":"Vận dụng","text":"Quá trình hệ thống chữ số Ấn Độ lan tỏa qua thế giới A-rập tới châu Âu là minh chứng sinh động cho vai trò của giao lưu, tiếp biến văn hóa giữa phương Đông và phương Tây trong lịch sử.","answer":true,"explanation":"Đúng. Hành trình Ấn Độ → A-rập → châu Âu cho thấy các nền văn minh không phát triển biệt lập mà luôn giao lưu, kế thừa thành tựu của nhau để thúc đẩy tiến bộ chung của nhân loại."}]}]}
+  </script>
+  <script src="assets/exam.js" defer></script>
+</body>
+</html>
