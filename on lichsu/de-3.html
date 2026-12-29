@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đề kiểm tra số 3 – Kiểm tra Cuối kì I Lịch sử 10 (KNTT)</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238C2D19'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='16' font-weight='700' fill='%23FFFFFF' font-family='sans-serif'%3E10%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body class="exam-page">
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung đề kiểm tra</a>
+
+  <header id="fixed-topbar" class="fixed-topbar" aria-label="Thanh điều khiển và đồng hồ làm bài">
+    <div class="fixed-topbar-inner">
+      <div class="topbar-left">
+        <a href="index.html" class="home-link" aria-label="Quay về trang danh sách đề">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+          <span class="home-link-full">Danh sách đề</span>
+          <span class="home-link-short">Đề 3</span>
+        </a>
+        <nav class="exam-quick-nav" aria-label="Chuyển nhanh giữa 3 đề">
+          <a href="de-1.html" class="exam-pill-link">Đề 1</a>
+          <a href="de-2.html" class="exam-pill-link">Đề 2</a>
+          <a href="de-3.html" class="exam-pill-link is-active" aria-current="page">Đề 3</a>
+        </nav>
+      </div>
+
+      <div class="topbar-right">
+        <div id="timer-box" class="timer-pill" role="timer" aria-live="off" aria-label="Thời gian làm bài còn lại">
+          <svg class="timer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <polyline points="12 7 12 12 15.5 14"/>
+          </svg>
+          <span id="timer-display">30:00</span>
+          <button type="button" id="timer-toggle-btn" class="timer-toggle" aria-label="Tạm dừng đồng hồ">Tạm dừng</button>
+        </div>
+        <span id="topbar-progress" class="topbar-progress-pill" aria-label="Tiến độ trả lời">0/28</span>
+        <button type="button" id="btn-matrix" data-open-matrix class="btn btn-ghost btn-sm">Ma trận</button>
+        <button type="button" id="btn-submit-top" class="btn btn-primary btn-sm">Nộp bài</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-exam-strip" aria-label="Chọn đề và xem ma trận trên di động">
+    <div class="mobile-exam-strip-inner">
+      <div style="display: flex; gap: 0.375rem; flex-wrap: wrap;">
+        <a href="de-1.html" class="exam-pill-link">Đề 1</a>
+        <a href="de-2.html" class="exam-pill-link">Đề 2</a>
+        <a href="de-3.html" class="exam-pill-link is-active" aria-current="page">Đề 3</a>
+      </div>
+      <button type="button" data-open-matrix class="btn btn-ghost btn-sm">Ma trận đề</button>
+    </div>
+  </nav>
+
+  <div id="live-status" class="sr-only" aria-live="polite"></div>
+
+  <div class="page-container">
+    <main id="main-content" tabindex="-1">
+      <section class="exam-meta-card" aria-label="Thông tin đề kiểm tra">
+        <div class="exam-meta-header">
+          <h1 id="exam-heading" class="exam-meta-title">Đề kiểm tra số 3 – Lịch sử 10 (Cuối HK I)</h1>
+          <span id="exam-mode-tag" class="exam-meta-tag">Chế độ Thi thử</span>
+        </div>
+        <ul class="exam-meta-list">
+          <li style="flex-basis: 100%; color: var(--text-primary);"><strong>Trọng tâm tư liệu:</strong> Sử học duy lí &amp; Đại hội Ô-lim-píc Hy Lạp; Nghệ thuật Phục hưng; Tứ đại phát minh Trung Hoa</li>
+          <li><strong>Cấu trúc:</strong> 12 câu nhiều lựa chọn (3,0đ) + 4 câu Đúng–Sai ngoài SGK (4,0đ)</li>
+          <li><strong>Thang điểm:</strong> 0,25đ/câu và 0,25đ/ý đúng (Tổng 7,00 điểm)</li>
+          <li><strong>Thời gian:</strong> 30 phút · Phạm vi: Bài 3, Bài 4 và Bài 5 (KNTT)</li>
+        </ul>
+      </section>
+
+      <section id="result-panel" class="result-panel" hidden aria-label="Kết quả bài kiểm tra"></section>
+
+      <div id="questions-root"></div>
+
+      <div id="empty-filter" class="empty-filter-state" hidden>
+        <p><strong>Tuyệt vời!</strong> Không có câu hỏi nào làm sai trong bộ lọc hiện tại.</p>
+        <button type="button" class="btn btn-secondary btn-sm" id="btn-reset-filter">Xem lại toàn bộ đề</button>
+      </div>
+    </main>
+
+    <aside class="sidebar" aria-label="Phiếu theo dõi câu hỏi">
+      <h2 class="sidebar-title">Phiếu làm bài · Đề 3</h2>
+      <div id="sidebar-progress-text" class="sidebar-progress">Đã trả lời: 0 / 28 lệnh hỏi</div>
+      <div class="progress-track" aria-hidden="true">
+        <div id="progress-fill" class="progress-fill" style="width: 0%"></div>
+      </div>
+
+      <div class="nav-section-label">Phần I · Nhiều lựa chọn (12 câu)</div>
+      <div id="nav-mcq" class="nav-grid-mcq"></div>
+
+      <div class="nav-section-label">Phần II · Đúng – Sai (16 ý)</div>
+      <div id="nav-tf" class="nav-tf-list"></div>
+
+      <div class="legend-row" id="sidebar-legend">
+        <span class="legend-item"><span class="legend-swatch" style="background: var(--bg-surface);"></span>Chưa làm</span>
+        <span class="legend-item"><span class="legend-swatch" style="background: var(--accent-soft); border-color: var(--accent-primary);"></span>Đã chọn</span>
+      </div>
+
+      <div class="sidebar-actions">
+        <button type="button" id="btn-submit-side" class="btn btn-primary">Nộp bài &amp; Chấm điểm</button>
+        <button type="button" id="btn-retry-side" class="btn btn-secondary" hidden>Làm lại đề này</button>
+        <a id="btn-next-side" href="index.html" class="btn btn-ghost" hidden>Chuyển sang đề tiếp theo →</a>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Submit Confirmation Modal -->
+  <div id="confirm-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title" style="max-width: 520px;">
+      <div class="modal-header">
+        <h3 id="confirm-modal-title" class="modal-title">Xác nhận nộp bài</h3>
+        <button type="button" class="btn btn-ghost btn-sm" data-close-modal="confirm-modal" aria-label="Đóng hộp thoại">Đóng</button>
+      </div>
+      <div id="confirm-modal-body"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-secondary" data-close-modal="confirm-modal">Quay lại làm tiếp</button>
+        <button type="button" class="btn btn-primary" id="btn-confirm-submit">Chắc chắn nộp bài</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Matrix Modal -->
+  <div id="matrix-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="matrix-modal-title">
+      <div class="modal-header">
+        <h3 id="matrix-modal-title" class="modal-title">Ma trận đề kiểm tra (Phần Trắc nghiệm – 7,00 điểm)</h3>
+        <button type="button" class="btn btn-ghost btn-sm" data-close-modal="matrix-modal" aria-label="Đóng hộp thoại">Đóng</button>
+      </div>
+      <p style="margin: 0; font-size: 0.9rem; color: var(--text-secondary);">
+        Mỗi đề trong bộ 3 đề đều bám sát 100% ma trận Đề cương Cuối học kì I Lịch sử 10 (năm học 2026 – 2027), trừ Phần III Tự luận (3,0 điểm). Câu Đúng–Sai tính <strong>0,25đ/ý</strong>.
+      </p>
+      <div style="overflow-x: auto;">
+        <table class="matrix-table">
+          <thead>
+            <tr>
+              <th rowspan="2">Chủ đề / Bài</th>
+              <th colspan="3">Phần I: Nhiều lựa chọn (0,25đ/câu)</th>
+              <th colspan="3">Phần II: Đúng – Sai (0,25đ/ý)</th>
+              <th rowspan="2">Tổng điểm</th>
+            </tr>
+            <tr>
+              <th>Biết</th><th>Hiểu</th><th>VD</th>
+              <th>Biết</th><th>Hiểu</th><th>VD</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="text-left"><strong>Bài 3:</strong> Vai trò của Sử học</td>
+              <td>4</td><td>0</td><td>0</td>
+              <td>0</td><td>0</td><td>0</td>
+              <td><strong>1,00đ</strong></td>
+            </tr>
+            <tr>
+              <td class="text-left"><strong>Bài 4:</strong> Khái niệm văn minh. Một số nền văn minh phương Đông thời cổ – trung đại</td>
+              <td>2</td><td>2</td><td>0</td>
+              <td>1</td><td>1</td><td>2</td>
+              <td><strong>2,00đ</strong></td>
+            </tr>
+            <tr>
+              <td class="text-left"><strong>Bài 5:</strong> Một số nền văn minh phương Tây thời cổ – trung đại</td>
+              <td>2</td><td>2</td><td>0</td>
+              <td>3</td><td>3</td><td>6</td>
+              <td><strong>4,00đ</strong></td>
+            </tr>
+            <tr style="background: var(--bg-subtle); font-weight: 700;">
+              <td class="text-left">TỔNG CỘNG (Trắc nghiệm)</td>
+              <td>8 câu</td><td>4 câu</td><td>0</td>
+              <td>4 ý</td><td>4 ý</td><td>8 ý</td>
+              <td><strong>7,00đ</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary" data-close-modal="matrix-modal">Đã hiểu</button>
+      </div>
+    </div>
+  </div>
+
+  <script id="app-meta" type="application/json">
+{"durationSeconds":1800,"exams":[{"id":"de-1","number":1,"title":"Đề kiểm tra số 1","file":"de-1.html"},{"id":"de-2","number":2,"title":"Đề kiểm tra số 2","file":"de-2.html"},{"id":"de-3","number":3,"title":"Đề kiểm tra số 3","file":"de-3.html"}],"matrix":[{"lesson":"Bài 3","title":"Vai trò của Sử học","mcq":{"biet":4,"hieu":0,"vd":0},"tf":{"biet":0,"hieu":0,"vd":0},"maxScore":1},{"lesson":"Bài 4","title":"Khái niệm văn minh. Một số nền văn minh phương Đông thời cổ – trung đại","mcq":{"biet":2,"hieu":2,"vd":0},"tf":{"biet":1,"hieu":1,"vd":2},"maxScore":2},{"lesson":"Bài 5","title":"Một số nền văn minh phương Tây thời cổ – trung đại","mcq":{"biet":2,"hieu":2,"vd":0},"tf":{"biet":3,"hieu":3,"vd":6},"maxScore":4}]}
+  </script>
+  <script id="exam-data" type="application/json">
+{"id":"de-3","number":3,"title":"Đề kiểm tra số 3","file":"de-3.html","focus":"Sử học duy lí & Đại hội Ô-lim-píc Hy Lạp; Nghệ thuật Phục hưng; Tứ đại phát minh Trung Hoa","mcq":[{"id":"3-mcq-1","lesson":"Bài 3","level":"Biết","question":"Di sản văn hóa vật thể gồm các công trình kiến trúc như thành quách, cung điện, đình chùa thường chịu nguy cơ nào sau đây nếu không được bảo tồn kịp thời?","options":["Tự động chuyển hóa thành di sản thiên nhiên theo thời gian.","Xuống cấp, hư hỏng do tác động của thời gian, tự nhiên và con người.","Không còn giữ bất kì ý nghĩa lịch sử hay văn hóa nào đối với xã hội.","Tự mở rộng quy mô diện tích vượt khỏi ranh giới quy hoạch."],"answer":1,"explanation":"Theo Bài 3 (SGK Lịch sử 10 – Kết nối tri thức), các công trình kiến trúc vật thể được xây bằng nhiều loại vật liệu nên dễ xuống cấp, hư hỏng bởi thời gian, khí hậu và tác động của con người."},{"id":"3-mcq-2","lesson":"Bài 3","level":"Biết","question":"Công tác bảo tồn và phát huy giá trị di sản văn hóa có ý nghĩa nào sau đây đối với kí ức và bản sắc của mỗi dân tộc?","options":["Xóa bỏ mọi phong tục truyền thống để đồng nhất hóa văn hóa toàn cầu.","Chỉ phục vụ nhu cầu nghiên cứu riêng lẻ của một nhóm nhỏ học giả.","Thay thế hoàn toàn vai trò của giáo dục lịch sử trong nhà trường.","Lưu truyền các giá trị văn hóa truyền thống, duy trì kí ức và bản sắc cộng đồng."],"answer":3,"explanation":"Bảo tồn và phát huy giá trị di sản giúp lưu truyền các giá trị truyền thống tốt đẹp cho thế hệ mai sau, củng cố kí ức lịch sử và giữ gìn bản sắc cộng đồng, dân tộc."},{"id":"3-mcq-3","lesson":"Bài 3","level":"Biết","question":"Trong nền kinh tế hiện đại, ngành du lịch thường được mệnh danh là gì do khả năng đóng góp lớn cho tăng trưởng gắn với khai thác giá trị văn hóa – thiên nhiên?","options":["Ngành “công nghiệp không khói”.","Ngành công nghiệp khai khoáng nặng.","Ngành nông nghiệp tự cung tự cấp.","Ngành tiểu thủ công nghiệp khép kín."],"answer":0,"explanation":"Du lịch được gọi là ngành “công nghiệp không khói”, giữ vai trò quan trọng trong cơ cấu kinh tế nhiều quốc gia và gắn bó mật thiết với di sản lịch sử – văn hóa."},{"id":"3-mcq-4","lesson":"Bài 3","level":"Biết","question":"Sự quan tâm của đông đảo du khách đối với các di tích lịch sử – văn hóa đem lại tác động tích cực nào cho cộng đồng địa phương?","options":["Khuyến khích người dân phá bỏ các công trình cổ để xây khu vui chơi mới.","Làm suy giảm nhu cầu nghiên cứu của ngành Sử học tại địa phương.","Nâng cao niềm tự hào và trách nhiệm của chính quyền, người dân trong việc giữ gìn di sản.","Chấm dứt hoàn toàn mọi hoạt động lễ hội văn hóa truyền thống."],"answer":2,"explanation":"Sự yêu mến và quan tâm của du khách góp phần khơi dậy niềm tự hào, nâng cao ý thức trách nhiệm của chính quyền và người dân trong công tác bảo vệ di sản."},{"id":"3-mcq-5","lesson":"Bài 4","level":"Biết","question":"Loại chữ viết cổ xưa nhất của cư dân Trung Hoa thời nhà Thương được khắc trên mai rùa và xương thú có tên gọi là gì?","options":["Chữ Phạn.","Chữ Giáp cốt.","Chữ La-tinh.","Chữ hình nêm."],"answer":1,"explanation":"Chữ Giáp cốt (khắc trên mai rùa, xương thú từ thời nhà Thương) là hình thái chữ viết cổ xưa nhất được tìm thấy của nền văn minh Trung Hoa."},{"id":"3-mcq-6","lesson":"Bài 4","level":"Biết","question":"Tác giả của bộ Sử kí – công trình sử học kinh điển đầu tiên của nền văn minh Trung Hoa thời cổ đại – là ai?","options":["Lý Bạch.","Đỗ Phủ.","Tư Mã Thiên.","La Quán Trung."],"answer":2,"explanation":"Tư Mã Thiên (thời Tây Hán) là nhà sử học kiệt xuất của Trung Hoa cổ đại, tác giả bộ Sử kí đồ sộ đặt nền móng cho truyền thống biên soạn chính sử phương Đông."},{"id":"3-mcq-7","lesson":"Bài 4","level":"Hiểu","question":"Vì sao khái niệm “văn hóa” có phạm vi rộng hơn khái niệm “văn minh”?","options":["Vì văn hóa tồn tại xuyên suốt từ khi con người xuất hiện, còn văn minh chỉ gắn với giai đoạn phát triển cao của xã hội.","Vì văn hóa chỉ tồn tại ở phương Đông cổ đại còn văn minh chỉ có ở phương Tây hiện đại.","Vì văn hóa chỉ bao gồm kĩ thuật sản xuất còn văn minh chỉ bao gồm tôn giáo và nghệ thuật.","Vì văn hóa không có yếu tố vật chất còn văn minh không có yếu tố tinh thần."],"answer":0,"explanation":"Văn hóa xuất hiện đồng thời với sự ra đời của loài người và hiện diện ở mọi giai đoạn lịch sử; trong khi văn minh chỉ hình thành khi xã hội đạt tới trình độ phát triển cao (có nhà nước, đô thị, chữ viết)."},{"id":"3-mcq-8","lesson":"Bài 4","level":"Hiểu","question":"Thành tựu văn minh Trung Hoa thời cổ – trung đại đã ảnh hưởng trực tiếp và sâu sắc đến lĩnh vực nào sau đây trong lịch sử phong kiến Việt Nam?","options":["Xây dựng thể chế cộng hòa quý tộc và sử dụng hệ chữ số La Mã trong hành chính.","Phát triển hệ thống giáo dục khoa cử, chữ viết (chữ Hán – cơ sở sáng tạo chữ Nôm) và tư tưởng Nho giáo.","Tổ chức các kì Đại hội thể thao Ô-lim-píc định kì bốn năm một lần tại kinh đô.","Áp dụng chế độ đẳng cấp Vác-na khắt khe trong phân chia các tầng lớp cư dân."],"answer":1,"explanation":"Văn minh Trung Hoa ảnh hưởng sâu đậm đến Việt Nam thời quân chủ trên nhiều phương diện như chữ Hán (cơ sở sáng tạo chữ Nôm), tư tưởng Nho giáo, chế độ khoa cử, văn học và kiến trúc cung đình."},{"id":"3-mcq-9","lesson":"Bài 5","level":"Biết","question":"Hai trường phái tư tưởng lớn đối lập nhau làm nên diện mạo đặc sắc của triết học Hy Lạp – La Mã cổ đại là","options":["Nho gia và Đạo gia.","Pháp gia và Mặc gia.","Phật giáo và Hin-đu giáo.","Chủ nghĩa duy vật và chủ nghĩa duy tâm."],"answer":3,"explanation":"Hy Lạp – La Mã cổ đại là quê hương của triết học phương Tây, gắn liền với cuộc đấu tranh giữa chủ nghĩa duy vật (Ta-lét, Đê-mô-crít...) và chủ nghĩa duy tâm (Xô-crát, Pla-tôn...)."},{"id":"3-mcq-10","lesson":"Bài 5","level":"Biết","question":"Nhà soạn kịch thiên tài người Anh thời Văn hóa Phục hưng, tác giả của các vở kịch nổi tiếng Rô-mê-ô và Giu-li-ét, Hăm-lét là","options":["Uy-li-am Sếch-xpia.","Mi-ghen đơ Xéc-van-tét.","Đan-tê A-li-ghi-ê-ri.","Phăng-xoa Ra-bơ-le."],"answer":0,"explanation":"Uy-li-am Sếch-xpia (William Shakespeare) là đại văn hào, nhà soạn kịch vĩ đại người Anh thời Phục hưng với các kiệt tác như Rô-mê-ô và Giu-li-ét, Hăm-lét, Ô-ten-lô."},{"id":"3-mcq-11","lesson":"Bài 5","level":"Hiểu","question":"Nội dung nào sau đây phản ánh đúng quá trình phát triển của Cơ Đốc giáo ở Đế quốc La Mã từ thế kỉ I đến thế kỉ IV?","options":["Ngay từ đầu đã do hoàng đế La Mã sáng lập và buộc toàn bộ các tỉnh phải theo.","Chỉ tồn tại ở thành bang A-ten rồi nhanh chóng biến mất vào cuối thế kỉ II.","Từ chỗ bị chính quyền La Mã đàn áp ban đầu đã dần lan rộng và được công nhận là quốc giáo vào thế kỉ IV.","Hoàn toàn không tiếp nhận những người nô lệ và dân nghèo trong đế quốc."],"answer":2,"explanation":"Ra đời vào thế kỉ I ở miền đông đế quốc La Mã, Cơ Đốc giáo ban đầu thu hút đông đảo nô lệ, người nghèo và bị chính quyền La Mã đàn áp; đến thế kỉ IV (sau Sắc lệnh Mi-lan 313 và thời Thê-ô-đô-xi-út) đã được công nhận và trở thành quốc giáo."},{"id":"3-mcq-12","lesson":"Bài 5","level":"Hiểu","question":"Nghệ thuật hội họa và điêu khắc thời Văn hóa Phục hưng thể hiện bước tiến vượt bậc so với nghệ thuật thời trung đại ở điểm nào sau đây?","options":["Loại bỏ hoàn toàn đề tài tôn giáo và cấm vẽ chân dung con người đời thực.","Chỉ sử dụng một màu đơn sắc và không áp dụng nguyên tắc hình học không gian.","Sao chép nguyên bản các bức phù điêu Ai Cập cổ đại mà không có sáng tạo mới.","Kết hợp tinh thần nhân văn với tri thức giải phẫu học và luật phối cảnh để khắc họa con người sống động, chân thực."],"answer":3,"explanation":"Nghệ sĩ Phục hưng vẫn khai thác cả đề tài tôn giáo lẫn đời thường nhưng thể hiện bằng tinh thần nhân văn hiện thực, vận dụng giải phẫu học, ánh sáng và luật phối cảnh để tôn vinh vẻ đẹp và cảm xúc chân thực của con người."}],"tf":[{"id":"3-tf-1","lesson":"Bài 5","quote":"“Đây là kết quả cuộc khảo cứu của Hê-rô-đốt xứ Ha-li-các-nát, nhằm mục đích để những việc làm của con người không bị thời gian xóa nhòa và những chiến công vĩ đại, kì diệu của cả người Hy Lạp lẫn các dân tộc khác không rơi vào quên lãng... Còn Tuy-xi-đít khi viết Lịch sử chiến tranh Pê-lô-pô-nê-dơ đã kiên quyết kiểm chứng lời kể của nhiều nhân chứng thay vì tin theo những truyền thuyết tô vẽ.”","source":"(Lược trích Lời mở đầu bộ Lịch sử [Histories] của Hê-rô-đốt và phương pháp sử học của Tuy-xi-đít [Thucydides], thế kỉ V TCN)","statements":[{"key":"a","level":"Biết","text":"Hê-rô-đốt và Tuy-xi-đít là hai nhà sử học tiêu biểu của nền văn minh Hy Lạp cổ đại vào thế kỉ V TCN.","answer":true,"explanation":"Đúng. Đoạn tư liệu dẫn lời mở đầu tác phẩm của Hê-rô-đốt và phương pháp viết sử của Tuy-xi-đít — hai sử gia kiệt xuất của Hy Lạp cổ đại."},{"key":"b","level":"Hiểu","text":"Đoạn tư liệu cho thấy sử học Hy Lạp cổ đại đã chú trọng ghi chép hành động của con người và kiểm chứng tư liệu khách quan thay vì chỉ kể lại thần thoại.","answer":true,"explanation":"Đúng. Hê-rô-đốt tập trung vào “những việc làm của con người” và Tuy-xi-đít nhấn mạnh kiểm chứng lời nhân chứng, tách sử học khỏi truyền thuyết tô vẽ."},{"key":"c","level":"Vận dụng","text":"Mục đích ghi chép sử học mà Hê-rô-đốt nêu ra hoàn toàn mâu thuẫn với chức năng khoa học và xã hội của Sử học hiện đại ngày nay.","answer":false,"explanation":"Sai. Mục đích lưu giữ kí ức lịch sử, khôi phục hiện thực quá khứ khách quan tránh bị quên lãng của Hê-rô-đốt hoàn toàn thống nhất với chức năng cốt lõi của Sử học hiện đại (liên hệ Bài 3)."},{"key":"d","level":"Vận dụng","text":"Tinh thần kiểm chứng đa nguồn của Tuy-xi-đít gợi ra bài học phương pháp luận thiết thực cho học sinh khi tiếp cận thông tin lịch sử trong thời đại bùng nổ mạng xã hội hiện nay.","answer":true,"explanation":"Đúng. Đối chiếu, kiểm chứng nhiều nguồn tin đáng tin cậy trước khi kết luận là nguyên tắc khoa học cốt lõi từ Tuy-xi-đít đến phương pháp học tập và tư duy phản biện ngày nay."}]},{"id":"3-tf-2","lesson":"Bài 5","quote":"“Mỗi khi sắp đến kì Đại hội ở thánh địa Ô-lim-pi-a, các sứ giả được cử đi khắp các thành bang Hy Lạp để tuyên bố lệnh hưu chiến thiêng liêng (Ekecheiria), yêu cầu mọi cuộc xung đột vũ trang phải tạm dừng nhằm bảo đảm đường đi an toàn cho vận động viên và khách hành hương. Người chiến thắng trong các môn thi đấu không nhận tiền bạc mà chỉ được trao chiếc vòng kết từ cành lá ô-liu thiêng như biểu tượng cao quý nhất của vinh quang.”","source":"(Lược trích theo Pô-da-ni-át [Pausanias], Mô tả đất nước Hy Lạp [Description of Greece], Quyển V, thế kỉ II)","statements":[{"key":"a","level":"Biết","text":"Trong thời gian diễn ra Đại hội Ô-lim-píc cổ đại, các thành bang Hy Lạp thực thi lệnh “hưu chiến thiêng liêng” để bảo đảm an toàn cho người tham dự.","answer":true,"explanation":"Đúng. Đoạn tư liệu của Pô-da-ni-át mô tả rõ sứ giả đi tuyên bố lệnh Ekecheiria (hưu chiến thiêng liêng) yêu cầu tạm ngừng xung đột vũ trang trong dịp Đại hội."},{"key":"b","level":"Hiểu","text":"Mục đích chủ yếu khiến các vận động viên cổ đại tranh tài tại Ô-lim-pi-a là để giành những khoản tiền thưởng vật chất khổng lồ do ban tổ chức trao trực tiếp.","answer":false,"explanation":"Sai. Tư liệu chỉ rõ người chiến thắng không nhận tiền bạc mà nhận vòng lá ô-liu thiêng — biểu tượng của danh dự, vinh quang và tinh thần thượng võ."},{"key":"c","level":"Vận dụng","text":"Truyền thống “hưu chiến thiêng liêng” của Đại hội Ô-lim-píc cổ đại đã được kế thừa thành tinh thần hòa bình, đoàn kết hữu nghị giữa các quốc gia tại Thế vận hội Olympic hiện đại.","answer":true,"explanation":"Đúng. Liên Hợp Quốc và Ủy ban Olympic Quốc tế (IOC) ngày nay vẫn duy trì nghị quyết “Thỏa thuận đình chiến Olympic” nhằm tôn vinh giá trị hòa bình và đoàn kết nhân loại."},{"key":"d","level":"Vận dụng","text":"Vì chỉ gắn với tín ngưỡng đa thần thời cổ đại nên khu di tích thánh địa Ô-lim-pi-a ngày nay không còn giá trị khảo cổ hay ý nghĩa đối với phát triển du lịch văn hóa.","answer":false,"explanation":"Sai. Khu khảo cổ Ô-lim-pi-a được UNESCO ghi danh Di sản thế giới (năm 1989), vừa mang giá trị sử học – khảo cổ đặc biệt vừa là điểm đến du lịch văn hóa nổi tiếng và là nơi thắp ngọn đuốc cho mỗi kì Thế vận hội hiện đại."}]},{"id":"3-tf-3","lesson":"Bài 5","quote":"“Bầu trời đôi khi ban tặng cho một con người duy nhất vẻ đẹp, duyên dáng và tài năng phi thường đến mức mọi việc ông làm đều vượt xa người thường... Lê-ô-na đờ Vanh-xi không ngừng nghiên cứu giải phẫu cơ thể người, quan sát ánh sáng và tự nhiên để từng đường nét trên tranh vẽ dường như có hơi thở thực sự; còn khi Mi-ken-lăng-giơ tạc pho tượng Đa-vít từ khối cẩm thạch khổng lồ, ông đã thổi vào đá sức sống và vẻ đẹp kiêu hãnh của con người.”","source":"(Lược trích Giô-rơ-giô Va-da-ri [Giorgio Vasari], Tiểu sử các nghệ sĩ kiệt xuất [Le Vite], xuất bản tại Phlo-ren-xơ năm 1550)","statements":[{"key":"a","level":"Biết","text":"Theo đoạn tư liệu trích từ tác phẩm Tiểu sử các nghệ sĩ kiệt xuất (1550), pho tượng Đa-vít nổi tiếng bằng đá cẩm thạch là tác phẩm do Lê-ô-na đờ Vanh-xi điêu khắc.","answer":false,"explanation":"Sai. Theo đoạn tư liệu của Va-da-ri và lịch sử nghệ thuật Phục hưng, pho tượng Đa-vít từ khối cẩm thạch khổng lồ là kiệt tác điêu khắc của Mi-ken-lăng-giơ, không phải Lê-ô-na đờ Vanh-xi."},{"key":"b","level":"Hiểu","text":"Đoạn tư liệu cho thấy các nghệ sĩ Phục hưng đã kết hợp quan sát tự nhiên và tri thức giải phẫu cơ thể người để làm cho tác phẩm nghệ thuật trở nên sống động.","answer":true,"explanation":"Đúng. Va-da-ri mô tả rõ Lê-ô-na đờ Vanh-xi không ngừng nghiên cứu giải phẫu cơ thể người, quan sát ánh sáng và tự nhiên để từng đường nét trên tranh có hơi thở thực sự."},{"key":"c","level":"Vận dụng","text":"Hình tượng pho tượng Đa-vít mang “sức sống và vẻ đẹp kiêu hãnh của con người” phản ánh sự chuyển biến từ nghệ thuật thần học khắc khổ trung đại sang tinh thần nhân văn Phục hưng.","answer":true,"explanation":"Đúng. Tuy mang tên nhân vật Kinh Thánh, tượng Đa-vít tôn vinh trọn vẹn vẻ đẹp hình thể, trí tuệ và khí phách tự tin của con người trần thế — biểu tượng điển hình của chủ nghĩa nhân văn."},{"key":"d","level":"Vận dụng","text":"Các kiệt tác hội họa và điêu khắc thời Phục hưng ngày nay chỉ mang ý nghĩa tôn giáo thuần túy chứ không có giá trị đối với phát triển du lịch văn hóa ở châu Âu.","answer":false,"explanation":"Sai. Những kiệt tác Phục hưng tại Phlo-ren-xơ, Rô-ma, Pa-ri... là di sản văn hóa nhân loại vô giá và là nguồn tài nguyên hàng đầu thu hút hàng chục triệu lượt khách du lịch văn hóa mỗi năm."}]},{"id":"3-tf-4","lesson":"Bài 4","quote":"“Cần phải thấy rõ sức mạnh, hiệu quả và tầm ảnh hưởng của các phát minh; điều đó thể hiện rõ rệt nhất ở ba phát minh vốn chưa được người cổ đại phương Tây biết đến, đó là nghề in, thuốc súng và la bàn. Ba phát minh này đã làm thay đổi toàn bộ diện mạo và trạng thái của sự vật trên khắp thế giới: thứ nhất trên lĩnh vực văn chương tri thức, thứ hai trong chiến tranh, và thứ ba trong hàng hải. Không một đế chế nào, không một giáo phái nào gây ra ảnh hưởng sâu rộng đối với đời sống nhân loại hơn ba phát minh ấy.”","source":"(Trích Phran-xít Bê-cơn [Francis Bacon], Công cụ mới [Novum Organum], xuất bản năm 1620)","statements":[{"key":"a","level":"Biết","text":"Ba phát minh kĩ thuật được Phran-xít Bê-cơn nhắc tới trong tác phẩm Công cụ mới (1620) là nghề in, thuốc súng và la bàn.","answer":true,"explanation":"Đúng. Đoạn tư liệu liệt kê chính xác ba phát minh: nghề in, thuốc súng và la bàn — đều nằm trong “Tứ đại phát minh” (cùng với kĩ thuật làm giấy) của văn minh Trung Hoa cổ – trung đại."},{"key":"b","level":"Hiểu","text":"Theo nhận định của Bê-cơn, nghề in tác động mạnh mẽ nhất đến lĩnh vực hàng hải còn la bàn làm thay đổi diện mạo văn chương tri thức.","answer":false,"explanation":"Sai. Đoạn tư liệu nêu rõ: nghề in (thứ nhất) làm thay đổi lĩnh vực văn chương – tri thức; thuốc súng (thứ hai) thay đổi chiến tranh; la bàn (thứ ba) làm thay đổi ngành hàng hải."},{"key":"c","level":"Vận dụng","text":"Khi truyền sang châu Âu, la bàn đã hỗ trợ đắc lực cho các cuộc phát kiến địa lí vượt đại dương, còn kĩ thuật làm giấy và nghề in góp phần lan tỏa nhanh chóng tư tưởng Văn hóa Phục hưng.","answer":true,"explanation":"Đúng. La bàn giúp thủy thủ định hướng ngoài khơi xa mở ra thời đại phát kiến địa lí, còn giấy và nghề in chấm dứt tình trạng chép tay tốn kém, thúc đẩy tri thức Phục hưng lan rộng khắp châu Âu."},{"key":"d","level":"Vận dụng","text":"Đánh giá của học giả phương Tây Phran-xít Bê-cơn khẳng định rằng văn minh Trung Hoa cổ – trung đại đã đóng góp những thành tựu kĩ thuật mang tầm vóc làm biến đổi lịch sử toàn thế giới.","answer":true,"explanation":"Đúng. Nhận định kinh điển của Bê-cơn thừa nhận sức ảnh hưởng toàn cầu của các phát minh kĩ thuật khởi nguồn từ Trung Hoa, vượt xa cả quyền lực của các đế chế hay giáo phái đương thời."}]}]}
+  </script>
+  <script src="assets/exam.js" defer></script>
+</body>
+</html>
