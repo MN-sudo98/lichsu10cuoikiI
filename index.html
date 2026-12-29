@@ -3,40 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bộ 3 Đề Kiểm Tra Cuối Học Kì I – Lịch Sử 10 (Kết nối tri thức)</title>
+  <title>Cổng ôn tập lớp 10 – Lịch sử 10 &amp; Tin học 10 (Kết nối tri thức)</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238C2D19'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='16' font-weight='700' fill='%23FFFFFF' font-family='sans-serif'%3E10%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/style.css" />
 </head>
-<body>
+<body data-subject="lich-su-10">
   <a href="#main-content" class="skip-link">Bỏ qua đến danh sách đề kiểm tra</a>
 
   <header class="hub-header">
     <div class="hub-header-inner">
       <div class="hub-kicker" id="hub-kicker">Năm học 2026 – 2027 · Chế độ Thi thử</div>
-      <h1 class="hub-title" id="hub-title">Bộ 3 Đề Kiểm Tra Cuối Học Kì I – Lịch Sử 10</h1>
-      <p class="hub-subtitle" id="hub-subtitle">SGK Kết nối tri thức với cuộc sống · Phần Trắc nghiệm (7,0 điểm – không gồm tự luận)</p>
-      <ul class="hub-highlights">
-        <li>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-          <span><strong>30 phút</strong> / đề · Đồng hồ luôn bám màn hình khi cuộn</span>
-        </li>
-        <li>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-          <span><strong>12 câu MCQ</strong> (3,0đ) + <strong>4 câu Đúng–Sai</strong> ngoài SGK (4,0đ)</span>
-        </li>
-        <li>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-          <span>Chấm điểm tức thì <strong>0,25đ/ý</strong> · Đáp án &amp; giải thích chi tiết</span>
-        </li>
-      </ul>
+      <h1 class="hub-title" id="hub-title">Cổng ôn tập lớp 10 – Kết nối tri thức</h1>
+      <p class="hub-subtitle" id="hub-subtitle">Lịch sử 10 (Cuối học kì I) · Tin học 10 (Giữa học kì I) · Thi thử có đồng hồ, chấm điểm tức thì</p>
+      <ul class="hub-highlights" id="hub-highlights"></ul>
     </div>
   </header>
 
   <main id="main-content" class="hub-main" tabindex="-1">
-    <section aria-labelledby="exams-section-title">
+    <div class="subject-tabs" id="subject-tabs" role="tablist" aria-label="Chọn môn ôn tập"></div>
+
+    <section id="subject-panel" role="tabpanel" aria-labelledby="tab-lich-su-10" tabindex="-1">
       <div class="hub-section-top">
         <div>
           <h2 id="exams-section-title" class="hub-section-title">Chọn đề kiểm tra để bắt đầu</h2>
@@ -44,41 +33,28 @@
             Mỗi đề là một trang độc lập gọn nhẹ, tự động lưu tiến độ làm bài trên trình duyệt.
           </div>
         </div>
-        <button type="button" id="btn-reset-all" class="btn btn-danger-ghost btn-sm" hidden>Xóa tiến độ đã lưu</button>
+        <button type="button" id="btn-reset-all" class="btn btn-danger-ghost btn-sm" hidden>Xóa tiến độ môn này</button>
       </div>
 
       <div id="exam-cards-root" class="exam-cards-grid"></div>
-    </section>
 
-    <section class="hub-matrix-card" aria-labelledby="matrix-section-title">
-      <div class="hub-section-top" style="margin-bottom: 0.5rem;">
-        <h2 id="matrix-section-title" class="hub-section-title">Ma trận đề kiểm tra chuẩn (Phần Trắc nghiệm – 7,00 điểm)</h2>
-        <span class="badge badge-topic">Bài 3 · Bài 4 · Bài 5</span>
-      </div>
-      <p style="margin: 0 0 0.75rem; font-size: 0.9rem; color: var(--text-secondary);">
-        Cả 3 đề đều bám sát ma trận Đề cương Cuối học kì I Lịch sử 10 (trừ Phần III Tự luận 3,0đ). Toàn bộ 12 đoạn tư liệu Phần II Đúng – Sai sử dụng sử liệu, chuyên khảo và văn kiện lịch sử ngoài SGK; mỗi ý đúng tính <strong>0,25 điểm</strong>.
-      </p>
-      <div style="overflow-x: auto;">
-        <table class="matrix-table">
-          <thead>
-            <tr>
-              <th rowspan="2">Chủ đề / Bài học</th>
-              <th colspan="3">Phần I: Nhiều lựa chọn (0,25đ/câu)</th>
-              <th colspan="3">Phần II: Đúng – Sai (0,25đ/ý)</th>
-              <th rowspan="2">Tổng điểm</th>
-            </tr>
-            <tr>
-              <th>Biết</th><th>Hiểu</th><th>VD</th>
-              <th>Biết</th><th>Hiểu</th><th>VD</th>
-            </tr>
-          </thead>
-          <tbody id="hub-matrix-body"></tbody>
-        </table>
-      </div>
+      <section class="hub-matrix-card" aria-labelledby="matrix-section-title">
+        <div class="hub-section-top" style="margin-bottom: 0.5rem;">
+          <h2 id="matrix-section-title" class="hub-section-title">Ma trận đề kiểm tra</h2>
+          <span class="badge badge-topic" id="matrix-lessons-badge"></span>
+        </div>
+        <p class="hub-panel-note" id="matrix-note"></p>
+        <div style="overflow-x: auto;">
+          <table class="matrix-table">
+            <thead id="hub-matrix-head"></thead>
+            <tbody id="hub-matrix-body"></tbody>
+          </table>
+        </div>
+      </section>
     </section>
 
     <footer class="hub-footer">
-      <span>Cấu hình bộ đề: <code>app.json</code> · 3 đề độc lập (<code>de-1.html</code>, <code>de-2.html</code>, <code>de-3.html</code>)</span>
+      <span id="hub-footer-files">Cấu hình bộ đề: <code>app.json</code></span>
       <span id="hub-source-mode">Đang tải cấu hình...</span>
     </footer>
   </main>
@@ -86,84 +62,499 @@
   <div id="reset-modal" class="modal-backdrop" hidden>
     <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="reset-modal-title" style="max-width: 480px;">
       <div class="modal-header">
-        <h3 id="reset-modal-title" class="modal-title">Xóa toàn bộ tiến độ đã lưu?</h3>
+        <h3 id="reset-modal-title" class="modal-title">Xóa tiến độ đã lưu?</h3>
         <button type="button" class="btn btn-ghost btn-sm" data-close-modal="reset-modal">Đóng</button>
       </div>
-      <p style="margin: 0; color: var(--text-secondary);">
-        Thao tác này sẽ đặt lại toàn bộ đáp án, thời gian và điểm số đã lưu của cả 3 đề trên trình duyệt này. Bạn có chắc chắn muốn tiếp tục?
+      <p style="margin: 0; color: var(--text-secondary);" id="reset-modal-body">
+        Thao tác này sẽ đặt lại toàn bộ đáp án, thời gian và điểm số đã lưu của môn đang chọn trên trình duyệt này.
       </p>
       <div class="modal-actions">
         <button type="button" class="btn btn-secondary" data-close-modal="reset-modal">Hủy</button>
-        <button type="button" class="btn btn-primary" id="btn-confirm-reset">Xóa toàn bộ</button>
+        <button type="button" class="btn btn-primary" id="btn-confirm-reset">Xóa tiến độ</button>
       </div>
     </div>
   </div>
 
   <script>
-    window.APP_CONFIG_FALLBACK = {
-      "schemaVersion": "1.0",
-      "appId": "ls10-kntt-hk1",
-      "title": "Bộ 3 Đề Kiểm Tra Cuối Học Kì I – Lịch Sử 10",
-      "subtitle": "SGK Kết nối tri thức với cuộc sống · Phần Trắc nghiệm (7,0 điểm – không gồm tự luận)",
+    /* APP_CONFIG_FALLBACK: tự động đồng bộ 100% với app.json (sinh bởi công cụ build) */
+    window.APP_CONFIG_FALLBACK = /*APP_CONFIG_FALLBACK_START*/{
+      "schemaVersion": "2.0",
+      "appId": "on-tap-lop-10-kntt",
+      "title": "Cổng ôn tập lớp 10 – Kết nối tri thức",
+      "subtitle": "Lịch sử 10 (Cuối học kì I) · Tin học 10 (Giữa học kì I) · Thi thử có đồng hồ, chấm điểm tức thì",
       "academicYear": "2026 – 2027",
       "mode": "mock-exam-only",
-      "durationSeconds": 1800,
-      "scoring": {
-        "maxScore": 7.0,
-        "referenceScale": 10.0,
-        "part1": { "count": 12, "pointsPerQuestion": 0.25, "maxScore": 3.0 },
-        "part2": { "count": 4, "statementsPerQuestion": 4, "pointsPerStatement": 0.25, "maxScore": 4.0 }
-      },
-      "matrix": [
-        { "lesson": "Bài 3", "title": "Vai trò của Sử học", "mcq": { "biet": 4, "hieu": 0, "vd": 0 }, "tf": { "biet": 0, "hieu": 0, "vd": 0 }, "maxScore": 1.0 },
-        { "lesson": "Bài 4", "title": "Khái niệm văn minh. Một số nền văn minh phương Đông thời cổ – trung đại", "mcq": { "biet": 2, "hieu": 2, "vd": 0 }, "tf": { "biet": 1, "hieu": 1, "vd": 2 }, "maxScore": 2.0 },
-        { "lesson": "Bài 5", "title": "Một số nền văn minh phương Tây thời cổ – trung đại", "mcq": { "biet": 2, "hieu": 2, "vd": 0 }, "tf": { "biet": 3, "hieu": 3, "vd": 6 }, "maxScore": 4.0 }
-      ],
-      "exams": [
+      "defaultSubject": "lich-su-10",
+      "subjects": [
         {
-          "id": "de-1",
-          "number": 1,
-          "title": "Đề kiểm tra số 1",
-          "file": "de-1.html",
-          "focus": "Chữ viết & Lịch pháp, Y học Hy Lạp – La Mã; Tư tưởng Phục hưng; Văn minh Ai Cập cổ đại",
-          "mcqCount": 12,
-          "tfCount": 4,
-          "statementCount": 28,
-          "maxScore": 7.0,
-          "outsideTextbookSources": true
+          "id": "lich-su-10",
+          "name": "Lịch sử 10",
+          "shortName": "Lịch sử",
+          "icon": "landmark",
+          "examType": "Cuối học kì I",
+          "title": "Bộ 5 Đề Kiểm Tra Cuối Học Kì I – Lịch Sử 10",
+          "subtitle": "SGK Kết nối tri thức với cuộc sống · Phần Trắc nghiệm (7,0 điểm – không gồm tự luận)",
+          "storageKey": "ls10_kntt_hk1_exams_v2",
+          "durationSeconds": 1800,
+          "hasEssay": false,
+          "highlights": [
+            {
+              "icon": "clock",
+              "strong": "30 phút",
+              "text": "/ đề · Đồng hồ luôn bám màn hình khi cuộn"
+            },
+            {
+              "icon": "file",
+              "strong": "12 câu MCQ (3,0đ) + 4 câu Đúng–Sai",
+              "text": "tư liệu ngoài SGK (4,0đ)"
+            },
+            {
+              "icon": "check",
+              "strong": "Chấm điểm tức thì 0,25đ/ý",
+              "text": "· Đáp án & giải thích chi tiết"
+            }
+          ],
+          "scoring": {
+            "maxScore": 7,
+            "objectiveMaxScore": 7,
+            "referenceScale": 10,
+            "part1": {
+              "count": 12,
+              "pointsPerQuestion": 0.25,
+              "maxScore": 3
+            },
+            "part2": {
+              "count": 4,
+              "statementsPerQuestion": 4,
+              "pointsPerStatement": 0.25,
+              "maxScore": 4
+            }
+          },
+          "matrixTitle": "Ma trận đề kiểm tra chuẩn (Phần Trắc nghiệm – 7,00 điểm)",
+          "matrixNote": "Cả 5 đề đều bám sát ma trận Đề cương Cuối học kì I Lịch sử 10 (trừ Phần III Tự luận 3,0đ). Toàn bộ 20 đoạn tư liệu Phần II Đúng – Sai sử dụng sử liệu, chuyên khảo và văn kiện lịch sử ngoài SGK; mỗi ý đúng tính 0,25 điểm.",
+          "matrix": [
+            {
+              "lesson": "Bài 3",
+              "title": "Vai trò của Sử học",
+              "short": "Vai trò của Sử học",
+              "mcq": {
+                "biet": 4,
+                "hieu": 0,
+                "vd": 0
+              },
+              "tf": {
+                "biet": 0,
+                "hieu": 0,
+                "vd": 0
+              },
+              "essay": {
+                "biet": 0,
+                "hieu": 0,
+                "vd": 0
+              },
+              "maxScore": 1
+            },
+            {
+              "lesson": "Bài 4",
+              "title": "Khái niệm văn minh. Một số nền văn minh phương Đông thời cổ – trung đại",
+              "short": "Văn minh phương Đông",
+              "mcq": {
+                "biet": 2,
+                "hieu": 2,
+                "vd": 0
+              },
+              "tf": {
+                "biet": 1,
+                "hieu": 1,
+                "vd": 2
+              },
+              "essay": {
+                "biet": 0,
+                "hieu": 0,
+                "vd": 0
+              },
+              "maxScore": 2
+            },
+            {
+              "lesson": "Bài 5",
+              "title": "Một số nền văn minh phương Tây thời cổ – trung đại",
+              "short": "Văn minh phương Tây",
+              "mcq": {
+                "biet": 2,
+                "hieu": 2,
+                "vd": 0
+              },
+              "tf": {
+                "biet": 3,
+                "hieu": 3,
+                "vd": 6
+              },
+              "essay": {
+                "biet": 0,
+                "hieu": 0,
+                "vd": 0
+              },
+              "maxScore": 4
+            }
+          ],
+          "exams": [
+            {
+              "id": "de-1",
+              "number": 1,
+              "title": "Đề kiểm tra số 1",
+              "file": "de-1.html",
+              "focus": "Chữ viết & Lịch pháp, Y học Hy Lạp – La Mã; Tư tưởng Phục hưng; Văn minh Ai Cập cổ đại",
+              "mcqCount": 12,
+              "tfCount": 4,
+              "essayCount": 0,
+              "statementCount": 28,
+              "maxScore": 7,
+              "outsideTextbookSources": true
+            },
+            {
+              "id": "de-2",
+              "number": 2,
+              "title": "Đề kiểm tra số 2",
+              "file": "de-2.html",
+              "focus": "Luật pháp & Kiến trúc La Mã; Cách mạng thiên văn Phục hưng; Văn minh Ấn Độ cổ – trung đại",
+              "mcqCount": 12,
+              "tfCount": 4,
+              "essayCount": 0,
+              "statementCount": 28,
+              "maxScore": 7,
+              "outsideTextbookSources": true
+            },
+            {
+              "id": "de-3",
+              "number": 3,
+              "title": "Đề kiểm tra số 3",
+              "file": "de-3.html",
+              "focus": "Sử học duy lí & Đại hội Ô-lim-píc Hy Lạp; Nghệ thuật Phục hưng; Tứ đại phát minh Trung Hoa",
+              "mcqCount": 12,
+              "tfCount": 4,
+              "essayCount": 0,
+              "statementCount": 28,
+              "maxScore": 7,
+              "outsideTextbookSources": true
+            },
+            {
+              "id": "de-4",
+              "number": 4,
+              "title": "Đề kiểm tra số 4",
+              "file": "de-4.html",
+              "focus": "Triết học duy lí & Kịch nghệ Hy Lạp; Văn học nhân văn Phục hưng; Giao lưu văn minh Ấn Độ – Đông Nam Á",
+              "mcqCount": 12,
+              "tfCount": 4,
+              "essayCount": 0,
+              "statementCount": 28,
+              "maxScore": 7,
+              "outsideTextbookSources": true
+            },
+            {
+              "id": "de-5",
+              "number": 5,
+              "title": "Đề kiểm tra số 5",
+              "file": "de-5.html",
+              "focus": "Toán học & Vật lí ứng dụng Hy Lạp; Hạ tầng đô thị La Mã; Khoa học thực nghiệm Ga-li-lê; Tư tưởng giáo dục Nho gia",
+              "mcqCount": 12,
+              "tfCount": 4,
+              "essayCount": 0,
+              "statementCount": 28,
+              "maxScore": 7,
+              "outsideTextbookSources": true
+            }
+          ]
         },
         {
-          "id": "de-2",
-          "number": 2,
-          "title": "Đề kiểm tra số 2",
-          "file": "de-2.html",
-          "focus": "Luật pháp & Kiến trúc La Mã; Cách mạng thiên văn Phục hưng; Văn minh Ấn Độ cổ – trung đại",
-          "mcqCount": 12,
-          "tfCount": 4,
-          "statementCount": 28,
-          "maxScore": 7.0,
-          "outsideTextbookSources": true
-        },
-        {
-          "id": "de-3",
-          "number": 3,
-          "title": "Đề kiểm tra số 3",
-          "file": "de-3.html",
-          "focus": "Sử học duy lí & Đại hội Ô-lim-píc Hy Lạp; Nghệ thuật Phục hưng; Tứ đại phát minh Trung Hoa",
-          "mcqCount": 12,
-          "tfCount": 4,
-          "statementCount": 28,
-          "maxScore": 7.0,
-          "outsideTextbookSources": true
+          "id": "tin-hoc-10",
+          "name": "Tin học 10",
+          "shortName": "Tin học",
+          "icon": "monitor",
+          "examType": "Giữa học kì I",
+          "title": "Bộ 5 Đề Kiểm Tra Giữa Học Kì I – Tin Học 10",
+          "subtitle": "SGK Kết nối tri thức với cuộc sống · Trắc nghiệm 7,0 điểm + Tự luận 3,0 điểm (thang 10)",
+          "storageKey": "tin10_kntt_gk1_exams_v1",
+          "durationSeconds": 2700,
+          "hasEssay": true,
+          "highlights": [
+            {
+              "icon": "clock",
+              "strong": "45 phút",
+              "text": "/ đề · Đồng hồ luôn bám màn hình khi cuộn"
+            },
+            {
+              "icon": "file",
+              "strong": "12 MCQ (3,0đ) + 4 Đúng–Sai (4,0đ) + 3 Tự luận (3,0đ)",
+              "text": "· thang 10 điểm"
+            },
+            {
+              "icon": "pen",
+              "strong": "Tự luận có khung làm bài",
+              "text": "· Đáp án mẫu & biểu điểm 4 ý × 0,25đ để tự chấm"
+            }
+          ],
+          "scoring": {
+            "maxScore": 10,
+            "objectiveMaxScore": 7,
+            "referenceScale": 10,
+            "part1": {
+              "count": 12,
+              "pointsPerQuestion": 0.25,
+              "maxScore": 3
+            },
+            "part2": {
+              "count": 4,
+              "statementsPerQuestion": 4,
+              "pointsPerStatement": 0.25,
+              "maxScore": 4
+            },
+            "part3": {
+              "count": 3,
+              "pointsPerQuestion": 1,
+              "rubricItemsPerQuestion": 4,
+              "pointsPerRubricItem": 0.25,
+              "maxScore": 3,
+              "grading": "self-assessed-rubric"
+            }
+          },
+          "matrixTitle": "Ma trận đề Kiểm tra Giữa kì I Tin học 10 (10,00 điểm)",
+          "matrixNote": "Cả 5 đề bám sát Ma trận & Bản đặc tả Kiểm tra Giữa học kì I Tin học 10 (THPT Chuyên Bình Long, năm học 2026 – 2027): Phần I 12 câu (4 Biết – 4 Hiểu – 4 Vận dụng), Phần II 4 câu × 4 ý (mỗi câu 2 Biết – 1 Hiểu – 1 Vận dụng), Phần III 3 câu Tự luận × 1,0 điểm.",
+          "matrix": [
+            {
+              "lesson": "Bài 1",
+              "title": "Thông tin và xử lí thông tin",
+              "short": "Thông tin và xử lí thông tin",
+              "mcq": {
+                "biet": 1,
+                "hieu": 0,
+                "vd": 1
+              },
+              "tf": {
+                "biet": 2,
+                "hieu": 1,
+                "vd": 1
+              },
+              "essay": {
+                "biet": 0,
+                "hieu": 0,
+                "vd": 0
+              },
+              "maxScore": 1.5
+            },
+            {
+              "lesson": "Bài 2",
+              "title": "Vai trò của thiết bị thông minh và tin học đối với xã hội",
+              "short": "Thiết bị thông minh & tin học",
+              "mcq": {
+                "biet": 1,
+                "hieu": 0,
+                "vd": 1
+              },
+              "tf": {
+                "biet": 0,
+                "hieu": 0,
+                "vd": 0
+              },
+              "essay": {
+                "biet": 0,
+                "hieu": 1,
+                "vd": 0
+              },
+              "maxScore": 1.5
+            },
+            {
+              "lesson": "Bài 7",
+              "title": "Thực hành sử dụng thiết bị số thông dụng",
+              "short": "Thiết bị số thông dụng",
+              "mcq": {
+                "biet": 1,
+                "hieu": 1,
+                "vd": 1
+              },
+              "tf": {
+                "biet": 0,
+                "hieu": 0,
+                "vd": 0
+              },
+              "essay": {
+                "biet": 0,
+                "hieu": 0,
+                "vd": 0
+              },
+              "maxScore": 0.75
+            },
+            {
+              "lesson": "Bài 8",
+              "title": "Mạng máy tính trong cuộc sống hiện đại",
+              "short": "Mạng máy tính",
+              "mcq": {
+                "biet": 0,
+                "hieu": 1,
+                "vd": 0
+              },
+              "tf": {
+                "biet": 2,
+                "hieu": 1,
+                "vd": 1
+              },
+              "essay": {
+                "biet": 1,
+                "hieu": 0,
+                "vd": 0
+              },
+              "maxScore": 2.25
+            },
+            {
+              "lesson": "Bài 9",
+              "title": "An toàn trên không gian mạng",
+              "short": "An toàn trên không gian mạng",
+              "mcq": {
+                "biet": 1,
+                "hieu": 1,
+                "vd": 0
+              },
+              "tf": {
+                "biet": 2,
+                "hieu": 1,
+                "vd": 1
+              },
+              "essay": {
+                "biet": 0,
+                "hieu": 0,
+                "vd": 1
+              },
+              "maxScore": 2.5
+            },
+            {
+              "lesson": "Bài 10",
+              "title": "Thực hành khai thác tài nguyên trên Internet",
+              "short": "Khai thác tài nguyên Internet",
+              "mcq": {
+                "biet": 0,
+                "hieu": 1,
+                "vd": 1
+              },
+              "tf": {
+                "biet": 0,
+                "hieu": 0,
+                "vd": 0
+              },
+              "essay": {
+                "biet": 0,
+                "hieu": 0,
+                "vd": 0
+              },
+              "maxScore": 0.5
+            },
+            {
+              "lesson": "Bài 11",
+              "title": "Ứng xử trên môi trường số. Nghĩa vụ tôn trọng bản quyền",
+              "short": "Ứng xử trên môi trường số",
+              "mcq": {
+                "biet": 0,
+                "hieu": 0,
+                "vd": 0
+              },
+              "tf": {
+                "biet": 2,
+                "hieu": 1,
+                "vd": 1
+              },
+              "essay": {
+                "biet": 0,
+                "hieu": 0,
+                "vd": 0
+              },
+              "maxScore": 1
+            }
+          ],
+          "exams": [
+            {
+              "id": "tin-de-1",
+              "number": 1,
+              "title": "Đề kiểm tra số 1",
+              "file": "tin-de-1.html",
+              "focus": "Đơn vị đo dữ liệu & Byte; Thiết bị thông minh & PDA; LAN vs Internet, Cloud SaaS/IaaS; An toàn mạng & Bản quyền",
+              "mcqCount": 12,
+              "tfCount": 4,
+              "essayCount": 3,
+              "statementCount": 31,
+              "maxScore": 10,
+              "outsideTextbookSources": false
+            },
+            {
+              "id": "tin-de-2",
+              "number": 2,
+              "title": "Đề kiểm tra số 2",
+              "file": "tin-de-2.html",
+              "focus": "Quy đổi KB–MB–TB; Thiết bị thông minh & Sao lưu di động; Mô hình Cloud (SaaS/PaaS/IaaS); Phòng chống Trojan & Quyền tác giả",
+              "mcqCount": 12,
+              "tfCount": 4,
+              "essayCount": 3,
+              "statementCount": 31,
+              "maxScore": 10,
+              "outsideTextbookSources": false
+            },
+            {
+              "id": "tin-de-3",
+              "number": 3,
+              "title": "Đề kiểm tra số 3",
+              "file": "tin-de-3.html",
+              "focus": "Tính toán lưu trữ MB–GB; Thiết bị thông minh & Quản lí tệp di động; Ứng dụng IoT nhà thông minh; An toàn Wi-Fi & Bản quyền",
+              "mcqCount": 12,
+              "tfCount": 4,
+              "essayCount": 3,
+              "statementCount": 31,
+              "maxScore": 10,
+              "outsideTextbookSources": false
+            },
+            {
+              "id": "tin-de-4",
+              "number": 4,
+              "title": "Đề kiểm tra số 4",
+              "file": "tin-de-4.html",
+              "focus": "Quy đổi TB–MB–KB; Thiết bị thông minh trong CMCN 4.0; Ứng dụng SaaS & Cloud; Chống bắt nạt mạng & Bản quyền phần mềm",
+              "mcqCount": 12,
+              "tfCount": 4,
+              "essayCount": 3,
+              "statementCount": 31,
+              "maxScore": 10,
+              "outsideTextbookSources": false
+            },
+            {
+              "id": "tin-de-5",
+              "number": 5,
+              "title": "Đề kiểm tra số 5",
+              "file": "tin-de-5.html",
+              "focus": "Tính toán lưu trữ ảnh & video; Thiết bị thông minh IoT; Quản lí tệp & Google Translate; Phòng chống phần mềm lậu & Mã độc",
+              "mcqCount": 12,
+              "tfCount": 4,
+              "essayCount": 3,
+              "statementCount": 31,
+              "maxScore": 10,
+              "outsideTextbookSources": false
+            }
+          ]
         }
       ]
-    };
+    }/*APP_CONFIG_FALLBACK_END*/;
 
     (function () {
       "use strict";
 
-      const STORAGE_KEY = "ls10_kntt_hk1_exams_v2";
-      let loadedConfig = window.APP_CONFIG_FALLBACK;
+      const HUB_SUBJECT_KEY = "on10_kntt_hub_subject";
+      const ICONS = {
+        clock: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>',
+        file: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>',
+        check: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>',
+        pen: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>',
+        landmark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V10"/><path d="M9.5 21V10"/><path d="M14.5 21V10"/><path d="M19 21V10"/><path d="M2 10 12 3l10 7z"/></svg>',
+        monitor: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/><path d="m9 8-2 2 2 2"/><path d="m15 8 2 2-2 2"/></svg>'
+      };
+
+      let config = window.APP_CONFIG_FALLBACK;
+      let sourceLabel = "";
+      let currentSubjectId = null;
 
       function escapeHtml(str) {
         return String(str)
@@ -178,6 +569,10 @@
         return Number(num).toFixed(2).replace(".", ",");
       }
 
+      function formatPoint(num) {
+        return Number(num).toFixed(1).replace(".", ",");
+      }
+
       function formatTime(sec) {
         const s = Math.max(0, Math.floor(sec));
         const m = Math.floor(s / 60);
@@ -185,9 +580,9 @@
         return String(m).padStart(2, "0") + ":" + String(r).padStart(2, "0");
       }
 
-      function loadSavedStates() {
+      function loadSavedStates(storageKey) {
         try {
-          const raw = localStorage.getItem(STORAGE_KEY);
+          const raw = localStorage.getItem(storageKey);
           if (raw) {
             const parsed = JSON.parse(raw);
             if (parsed && typeof parsed === "object") return parsed;
@@ -198,39 +593,128 @@
         return {};
       }
 
-      function renderApp(cfg, sourceLabel) {
-        loadedConfig = cfg;
+      function getSubject(id) {
+        return (config.subjects || []).find((s) => s.id === id) || null;
+      }
 
-        document.getElementById("hub-title").textContent = cfg.title;
-        document.getElementById("hub-subtitle").textContent = cfg.subtitle;
-        document.getElementById("hub-kicker").textContent = "Năm học " + cfg.academicYear + " · Chế độ Thi thử";
-        document.getElementById("hub-source-mode").textContent = sourceLabel;
-
-        const saved = loadSavedStates();
-        const cardsRoot = document.getElementById("exam-cards-root");
-        let completedCount = 0;
-        let inProgressCount = 0;
+      function summarizeSubject(subject) {
+        const saved = loadSavedStates(subject.storageKey);
+        let completed = 0;
+        let inProgress = 0;
         let scoreSum = 0;
-
-        cardsRoot.innerHTML = cfg.exams.map((ex) => {
+        subject.exams.forEach((ex) => {
           const st = saved[ex.id];
+          if (st && st.submitted && typeof st.lastScore === "number") {
+            completed++;
+            scoreSum += st.lastScore;
+          } else if (st && ((st.answeredCount || 0) > 0 || (typeof st.remainingSec === "number" && st.remainingSec < subject.durationSeconds))) {
+            inProgress++;
+          }
+        });
+        return { saved, completed, inProgress, scoreSum };
+      }
+
+      function pickInitialSubject() {
+        const ids = (config.subjects || []).map((s) => s.id);
+        const fromHash = decodeURIComponent((window.location.hash || "").replace(/^#/, ""));
+        if (ids.indexOf(fromHash) !== -1) return fromHash;
+        try {
+          const stored = localStorage.getItem(HUB_SUBJECT_KEY);
+          if (stored && ids.indexOf(stored) !== -1) return stored;
+        } catch (_e) {
+          // Ignore
+        }
+        return ids.indexOf(config.defaultSubject) !== -1 ? config.defaultSubject : ids[0];
+      }
+
+      function renderTabs() {
+        const root = document.getElementById("subject-tabs");
+        root.innerHTML = config.subjects.map((s) => {
+          const sum = summarizeSubject(s);
+          const selected = s.id === currentSubjectId;
+          const progress = sum.completed > 0
+            ? `<span class="badge badge-correct subject-tab-progress">${sum.completed}/${s.exams.length} đã nộp</span>`
+            : (sum.inProgress > 0 ? `<span class="badge badge-warn subject-tab-progress">${sum.inProgress} đề làm dở</span>` : "");
+          return `
+            <button type="button" role="tab" class="subject-tab ${s.id === "tin-hoc-10" ? "theme-tin" : "theme-ls"}" id="tab-${escapeHtml(s.id)}"
+              data-subject-tab="${escapeHtml(s.id)}" aria-controls="subject-panel" aria-selected="${selected}" tabindex="${selected ? "0" : "-1"}">
+              <span class="subject-tab-icon">${ICONS[s.icon] || ICONS.file}</span>
+              <span class="subject-tab-body">
+                <span class="subject-tab-name">${escapeHtml(s.name)} (${s.exams.length} đề)</span>
+                <span class="subject-tab-meta">${escapeHtml(s.examType)} · ${Math.round(s.durationSeconds / 60)} phút · ${formatPoint(s.scoring.maxScore)} điểm</span>
+              </span>
+              ${progress}
+            </button>
+          `;
+        }).join("");
+
+        const tabs = Array.from(root.querySelectorAll("[data-subject-tab]"));
+        tabs.forEach((btn, idx) => {
+          btn.addEventListener("click", () => selectSubject(btn.getAttribute("data-subject-tab"), true));
+          btn.addEventListener("keydown", (e) => {
+            let next = -1;
+            if (e.key === "ArrowRight" || e.key === "ArrowDown") next = (idx + 1) % tabs.length;
+            else if (e.key === "ArrowLeft" || e.key === "ArrowUp") next = (idx - 1 + tabs.length) % tabs.length;
+            else if (e.key === "Home") next = 0;
+            else if (e.key === "End") next = tabs.length - 1;
+            if (next === -1) return;
+            e.preventDefault();
+            selectSubject(tabs[next].getAttribute("data-subject-tab"), true);
+            const focusEl = document.getElementById("tab-" + tabs[next].getAttribute("data-subject-tab"));
+            if (focusEl) focusEl.focus();
+          });
+        });
+      }
+
+      function renderHighlights(subject) {
+        const ul = document.getElementById("hub-highlights");
+        ul.innerHTML = (subject.highlights || []).map((h) => `
+          <li>
+            ${ICONS[h.icon] || ICONS.check}
+            <span><strong>${escapeHtml(h.strong || "")}</strong> ${escapeHtml(h.text || "")}</span>
+          </li>
+        `).join("");
+      }
+
+      function renderCards(subject, sum) {
+        const cardsRoot = document.getElementById("exam-cards-root");
+        const maxLabel = formatScore(subject.scoring.maxScore);
+        const hasEssay = Boolean(subject.hasEssay);
+
+        cardsRoot.innerHTML = subject.exams.map((ex) => {
+          const st = sum.saved[ex.id];
+          const totalItems = ex.statementCount;
           let statusBadge = `<span class="badge badge-topic">Chưa làm</span>`;
-          let statusLine = "Chưa có dữ liệu làm bài · 30 phút";
+          let statusLine = `Chưa có dữ liệu làm bài · ${Math.round(subject.durationSeconds / 60)} phút`;
           let ctaLabel = "Bắt đầu làm bài →";
 
           if (st && st.submitted && typeof st.lastScore === "number") {
-            completedCount++;
-            scoreSum += st.lastScore;
-            const pct = Math.round((st.lastScore / ex.maxScore) * 100);
-            statusBadge = `<span class="badge badge-correct">Đã nộp · ${formatScore(st.lastScore)}/7,00đ</span>`;
-            statusLine = `Đạt ${pct}% · Thời gian làm: ${formatTime(st.elapsedSec || 0)}`;
-            ctaLabel = "Xem lại đáp án & giải thích →";
-          } else if (st && ((st.answeredCount || 0) > 0 || (typeof st.remainingSec === "number" && st.remainingSec < cfg.durationSeconds))) {
-            inProgressCount++;
+            const elapsed = formatTime(st.elapsedSec || 0);
+            if (hasEssay) {
+              const obj = typeof st.objectiveScore === "number" ? st.objectiveScore : st.lastScore;
+              const ess = typeof st.essayScore === "number" ? st.essayScore : 0;
+              const objMax = formatScore(subject.scoring.objectiveMaxScore);
+              const essMax = formatScore(subject.scoring.part3.maxScore);
+              if (st.essayGraded) {
+                statusBadge = `<span class="badge badge-correct">Đã nộp · ${formatScore(st.lastScore)}/${maxLabel}đ</span>`;
+                statusLine = `Trắc nghiệm ${formatScore(obj)}/${objMax} · Tự luận ${formatScore(ess)}/${essMax} · ${elapsed}`;
+                ctaLabel = "Xem lại đáp án & biểu điểm →";
+              } else {
+                statusBadge = `<span class="badge badge-warn">Đã nộp · Chờ tự chấm TL</span>`;
+                statusLine = `Trắc nghiệm ${formatScore(obj)}/${objMax}đ · Tự luận chưa tự chấm · ${elapsed}`;
+                ctaLabel = "Tự chấm Tự luận & xem đáp án →";
+              }
+            } else {
+              const pct = Math.round((st.lastScore / ex.maxScore) * 100);
+              statusBadge = `<span class="badge badge-correct">Đã nộp · ${formatScore(st.lastScore)}/${maxLabel}đ</span>`;
+              statusLine = `Đạt ${pct}% · Thời gian làm: ${elapsed}`;
+              ctaLabel = "Xem lại đáp án & giải thích →";
+            }
+          } else if (st && ((st.answeredCount || 0) > 0 || (typeof st.remainingSec === "number" && st.remainingSec < subject.durationSeconds))) {
             const ans = st.answeredCount || 0;
-            const rem = typeof st.remainingSec === "number" ? st.remainingSec : cfg.durationSeconds;
-            statusBadge = `<span class="badge badge-warn">Đang làm (${ans}/${ex.statementCount})</span>`;
-            statusLine = `Còn lại: ${formatTime(rem)} · Đã chọn ${ans}/${ex.statementCount} lệnh hỏi`;
+            const rem = typeof st.remainingSec === "number" ? st.remainingSec : subject.durationSeconds;
+            statusBadge = `<span class="badge badge-warn">Đang làm (${ans}/${totalItems})</span>`;
+            statusLine = `Còn lại: ${formatTime(rem)} · Đã làm ${ans}/${totalItems} ${hasEssay ? "mục" : "lệnh hỏi"}`;
             ctaLabel = "Tiếp tục làm bài →";
           }
 
@@ -242,11 +726,12 @@
                   ${statusBadge}
                 </div>
                 <h3 class="exam-card-title">${escapeHtml(ex.title)}</h3>
-                <p class="exam-card-focus"><strong>Trọng tâm tư liệu:</strong> ${escapeHtml(ex.focus)}</p>
+                <p class="exam-card-focus"><strong>${hasEssay ? "Trọng tâm:" : "Trọng tâm tư liệu:"}</strong> ${escapeHtml(ex.focus)}</p>
                 <div class="exam-card-meta">
                   <span class="badge badge-topic">${ex.mcqCount} câu MCQ</span>
                   <span class="badge badge-topic">${ex.tfCount} câu Đúng–Sai</span>
-                  <span class="badge badge-level-hieu">Tư liệu ngoài SGK</span>
+                  ${ex.essayCount ? `<span class="badge badge-level-vd">${ex.essayCount} câu Tự luận</span>` : ""}
+                  ${ex.outsideTextbookSources ? `<span class="badge badge-level-hieu">Tư liệu ngoài SGK</span>` : ""}
                 </div>
               </div>
               <div class="exam-card-footer">
@@ -256,67 +741,128 @@
             </article>
           `;
         }).join("");
+      }
 
-        const summaryEl = document.getElementById("hub-summary-line");
-        const resetBtn = document.getElementById("btn-reset-all");
-        const hasAnySaved = completedCount > 0 || inProgressCount > 0;
-        resetBtn.hidden = !hasAnySaved;
+      function renderMatrix(subject) {
+        const hasEssay = Boolean(subject.hasEssay);
+        const sc = subject.scoring;
+        document.getElementById("matrix-section-title").textContent = subject.matrixTitle || "Ma trận đề kiểm tra";
+        document.getElementById("matrix-note").textContent = subject.matrixNote || "";
+        document.getElementById("matrix-lessons-badge").textContent = subject.matrix.map((r) => r.lesson).join(" · ");
 
-        if (completedCount > 0) {
-          const avg = scoreSum / completedCount;
-          summaryEl.textContent = `Đã hoàn thành ${completedCount}/${cfg.exams.length} đề · Điểm trung bình: ${formatScore(avg)} / 7,00 điểm.`;
-        } else if (inProgressCount > 0) {
-          summaryEl.textContent = `Đang có ${inProgressCount} đề làm dở — tiến độ và đồng hồ được lưu tự động trên trình duyệt.`;
-        } else {
-          summaryEl.textContent = "Mỗi đề là một trang HTML độc lập gọn nhẹ, tự động lưu tiến độ làm bài trên trình duyệt.";
-        }
+        document.getElementById("hub-matrix-head").innerHTML = `
+          <tr>
+            <th rowspan="2">Chủ đề / Bài học</th>
+            <th colspan="3">Phần I: Nhiều lựa chọn (${formatScore(sc.part1.pointsPerQuestion)}đ/câu)</th>
+            <th colspan="3">Phần II: Đúng – Sai (${formatScore(sc.part2.pointsPerStatement)}đ/ý)</th>
+            ${hasEssay ? `<th colspan="3" class="col-essay">Phần III: Tự luận (${formatScore(sc.part3.pointsPerQuestion)}đ/câu)</th>` : ""}
+            <th rowspan="2">Tổng điểm</th>
+          </tr>
+          <tr>
+            <th>Biết</th><th>Hiểu</th><th>VD</th>
+            <th>Biết</th><th>Hiểu</th><th>VD</th>
+            ${hasEssay ? `<th class="col-essay">Biết</th><th class="col-essay">Hiểu</th><th class="col-essay">VD</th>` : ""}
+          </tr>
+        `;
 
-        // Render Matrix table
-        const tbody = document.getElementById("hub-matrix-body");
-        let sumMcqB = 0, sumMcqH = 0, sumMcqV = 0;
-        let sumTfB = 0, sumTfH = 0, sumTfV = 0;
-        let sumMax = 0;
-
-        const rowsHtml = cfg.matrix.map((row) => {
-          sumMcqB += row.mcq.biet;
-          sumMcqH += row.mcq.hieu;
-          sumMcqV += row.mcq.vd;
-          sumTfB += row.tf.biet;
-          sumTfH += row.tf.hieu;
-          sumTfV += row.tf.vd;
-          sumMax += row.maxScore;
-
+        const sums = { mb: 0, mh: 0, mv: 0, tb: 0, th: 0, tv: 0, eb: 0, eh: 0, ev: 0, max: 0 };
+        const rows = subject.matrix.map((row) => {
+          const e = row.essay || { biet: 0, hieu: 0, vd: 0 };
+          sums.mb += row.mcq.biet; sums.mh += row.mcq.hieu; sums.mv += row.mcq.vd;
+          sums.tb += row.tf.biet; sums.th += row.tf.hieu; sums.tv += row.tf.vd;
+          sums.eb += e.biet; sums.eh += e.hieu; sums.ev += e.vd;
+          sums.max += row.maxScore;
           return `
             <tr>
               <td class="text-left"><strong>${escapeHtml(row.lesson)}:</strong> ${escapeHtml(row.title)}</td>
-              <td>${row.mcq.biet}</td>
-              <td>${row.mcq.hieu}</td>
-              <td>${row.mcq.vd}</td>
-              <td>${row.tf.biet}</td>
-              <td>${row.tf.hieu}</td>
-              <td>${row.tf.vd}</td>
+              <td>${row.mcq.biet}</td><td>${row.mcq.hieu}</td><td>${row.mcq.vd}</td>
+              <td>${row.tf.biet}</td><td>${row.tf.hieu}</td><td>${row.tf.vd}</td>
+              ${hasEssay ? `<td class="col-essay">${e.biet}</td><td class="col-essay">${e.hieu}</td><td class="col-essay">${e.vd}</td>` : ""}
               <td><strong>${formatScore(row.maxScore)}đ</strong></td>
             </tr>
           `;
         }).join("");
 
-        tbody.innerHTML = rowsHtml + `
+        document.getElementById("hub-matrix-body").innerHTML = rows + `
           <tr style="background: var(--bg-subtle); font-weight: 700;">
-            <td class="text-left">TỔNG CỘNG (Phần Trắc nghiệm)</td>
-            <td>${sumMcqB} câu</td>
-            <td>${sumMcqH} câu</td>
-            <td>${sumMcqV} câu</td>
-            <td>${sumTfB} ý</td>
-            <td>${sumTfH} ý</td>
-            <td>${sumTfV} ý</td>
-            <td><strong>${formatScore(sumMax)}đ</strong></td>
+            <td class="text-left">TỔNG CỘNG${hasEssay ? "" : " (Phần Trắc nghiệm)"}</td>
+            <td>${sums.mb} câu</td><td>${sums.mh} câu</td><td>${sums.mv} câu</td>
+            <td>${sums.tb} ý</td><td>${sums.th} ý</td><td>${sums.tv} ý</td>
+            ${hasEssay ? `<td class="col-essay">${sums.eb} câu</td><td class="col-essay">${sums.eh} câu</td><td class="col-essay">${sums.ev} câu</td>` : ""}
+            <td><strong>${formatScore(sums.max)}đ</strong></td>
           </tr>
         `;
       }
 
-      // Modal wiring
+      function renderPanel() {
+        const subject = getSubject(currentSubjectId);
+        if (!subject) return;
+        const sum = summarizeSubject(subject);
+
+        document.body.setAttribute("data-subject", subject.id);
+        document.getElementById("hub-title").textContent = config.title;
+        document.getElementById("hub-subtitle").textContent = config.subtitle;
+        document.getElementById("hub-kicker").textContent = "Năm học " + config.academicYear + " · Chế độ Thi thử";
+        document.getElementById("hub-source-mode").textContent = sourceLabel;
+        document.getElementById("subject-panel").setAttribute("aria-labelledby", "tab-" + subject.id);
+        document.getElementById("exams-section-title").textContent = `${subject.title}`;
+        document.getElementById("hub-footer-files").innerHTML =
+          `Cấu hình bộ đề: <code>app.json</code> · ${config.subjects.length} môn · ${config.subjects.reduce((n, s) => n + s.exams.length, 0)} đề độc lập · Đang xem: <strong>${escapeHtml(subject.name)}</strong> (${subject.exams.map((e) => `<code>${escapeHtml(e.file)}</code>`).join(", ")})`;
+
+        renderHighlights(subject);
+        renderCards(subject, sum);
+        renderMatrix(subject);
+
+        const summaryEl = document.getElementById("hub-summary-line");
+        const resetBtn = document.getElementById("btn-reset-all");
+        resetBtn.hidden = !(sum.completed > 0 || sum.inProgress > 0);
+        resetBtn.textContent = "Xóa tiến độ " + subject.name;
+        const maxLabel = formatScore(subject.scoring.maxScore);
+
+        if (sum.completed > 0) {
+          const avg = sum.scoreSum / sum.completed;
+          summaryEl.textContent = `${subject.subtitle} · Đã hoàn thành ${sum.completed}/${subject.exams.length} đề · Điểm trung bình: ${formatScore(avg)} / ${maxLabel} điểm.`;
+        } else if (sum.inProgress > 0) {
+          summaryEl.textContent = `${subject.subtitle} · Đang có ${sum.inProgress} đề làm dở — tiến độ và đồng hồ được lưu tự động trên trình duyệt.`;
+        } else {
+          summaryEl.textContent = `${subject.subtitle} · Mỗi đề là một trang HTML độc lập, tự động lưu tiến độ làm bài trên trình duyệt.`;
+        }
+      }
+
+      function selectSubject(id, userAction) {
+        if (!getSubject(id)) return;
+        currentSubjectId = id;
+        if (userAction) {
+          try {
+            localStorage.setItem(HUB_SUBJECT_KEY, id);
+          } catch (_e) {
+            // Ignore
+          }
+          if (window.location.hash !== "#" + id) {
+            try {
+              history.replaceState(null, "", "#" + id);
+            } catch (_e) {
+              window.location.hash = id;
+            }
+          }
+        }
+        renderTabs();
+        renderPanel();
+      }
+
+      function boot(cfg, label) {
+        config = cfg;
+        sourceLabel = label;
+        selectSubject(pickInitialSubject(), false);
+      }
+
+      // Modal wiring (reset progress of current subject only)
       const resetModal = document.getElementById("reset-modal");
       document.getElementById("btn-reset-all").addEventListener("click", () => {
+        const subject = getSubject(currentSubjectId);
+        document.getElementById("reset-modal-title").textContent = "Xóa tiến độ " + subject.name + "?";
+        document.getElementById("reset-modal-body").textContent =
+          `Thao tác này sẽ đặt lại toàn bộ đáp án, bài làm, thời gian và điểm số đã lưu của ${subject.exams.length} đề ${subject.name} trên trình duyệt này. Tiến độ môn còn lại được giữ nguyên.`;
         resetModal.hidden = false;
       });
       document.querySelectorAll("[data-close-modal='reset-modal']").forEach((btn) => {
@@ -331,13 +877,28 @@
         if (e.key === "Escape" && !resetModal.hidden) resetModal.hidden = true;
       });
       document.getElementById("btn-confirm-reset").addEventListener("click", () => {
+        const subject = getSubject(currentSubjectId);
         try {
-          localStorage.removeItem(STORAGE_KEY);
+          localStorage.removeItem(subject.storageKey);
         } catch (_e) {
           // Ignore
         }
         resetModal.hidden = true;
-        renderApp(loadedConfig, document.getElementById("hub-source-mode").textContent);
+        renderTabs();
+        renderPanel();
+      });
+
+      window.addEventListener("hashchange", () => {
+        const id = decodeURIComponent((window.location.hash || "").replace(/^#/, ""));
+        if (getSubject(id) && id !== currentSubjectId) selectSubject(id, true);
+      });
+
+      // Re-sync progress when returning via back/forward cache
+      window.addEventListener("pageshow", (e) => {
+        if (e.persisted && currentSubjectId) {
+          renderTabs();
+          renderPanel();
+        }
       });
 
       // Load app.json dynamically over HTTP/HTTPS; use synced fallback cleanly over file:// (zero CORS errors)
@@ -348,10 +909,13 @@
             if (!res.ok) throw new Error("HTTP " + res.status);
             return res.json();
           })
-          .then((cfg) => renderApp(cfg, "Đã nạp từ app.json (HTTP)"))
-          .catch(() => renderApp(window.APP_CONFIG_FALLBACK, "Chế độ ngoại tuyến đồng bộ"));
+          .then((cfg) => {
+            if (!cfg || !Array.isArray(cfg.subjects)) throw new Error("Invalid app.json");
+            boot(cfg, "Đã nạp từ app.json (HTTP)");
+          })
+          .catch(() => boot(window.APP_CONFIG_FALLBACK, "Chế độ ngoại tuyến đồng bộ"));
       } else {
-        renderApp(window.APP_CONFIG_FALLBACK, "Chế độ mở trực tiếp ngoại tuyến (file://)");
+        boot(window.APP_CONFIG_FALLBACK, "Chế độ mở trực tiếp ngoại tuyến (file://)");
       }
     })();
   </script>

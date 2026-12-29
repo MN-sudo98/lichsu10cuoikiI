@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đề kiểm tra số 3 – Kiểm tra Giữa kì I Tin học 10 (KNTT)</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231D4E89'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='16' font-weight='700' fill='%23FFFFFF' font-family='sans-serif'%3E10%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body class="exam-page" data-subject="tin-hoc-10">
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung đề kiểm tra</a>
+
+  <header id="fixed-topbar" class="fixed-topbar" aria-label="Thanh điều khiển và đồng hồ làm bài">
+    <div class="fixed-topbar-inner">
+      <div class="topbar-left">
+        <a href="index.html#tin-hoc-10" class="home-link" aria-label="Quay về danh sách đề Tin học 10">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+          <span class="home-link-full">Đề Tin học</span>
+          <span class="home-link-short">Đề 3</span>
+        </a>
+        <nav class="exam-quick-nav" aria-label="Chuyển nhanh giữa 5 đề Tin học 10">
+          <a href="tin-de-1.html" class="exam-pill-link">Đề 1</a>
+          <a href="tin-de-2.html" class="exam-pill-link">Đề 2</a>
+          <a href="tin-de-3.html" class="exam-pill-link is-active" aria-current="page">Đề 3</a>
+          <a href="tin-de-4.html" class="exam-pill-link">Đề 4</a>
+          <a href="tin-de-5.html" class="exam-pill-link">Đề 5</a>
+        </nav>
+      </div>
+
+      <div class="topbar-right">
+        <div id="timer-box" class="timer-pill" role="timer" aria-live="off" aria-label="Thời gian làm bài còn lại">
+          <svg class="timer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <polyline points="12 7 12 12 15.5 14"/>
+          </svg>
+          <span id="timer-display">45:00</span>
+          <button type="button" id="timer-toggle-btn" class="timer-toggle" aria-label="Tạm dừng đồng hồ">Tạm dừng</button>
+        </div>
+        <span id="topbar-progress" class="topbar-progress-pill" aria-label="Tiến độ trả lời">0/31</span>
+        <button type="button" id="btn-matrix" data-open-matrix class="btn btn-ghost btn-sm">Ma trận</button>
+        <button type="button" id="btn-submit-top" class="btn btn-primary btn-sm">Nộp bài</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-exam-strip" aria-label="Chọn đề và xem ma trận trên di động">
+    <div class="mobile-exam-strip-inner">
+      <div style="display: flex; gap: 0.375rem; flex-wrap: wrap;">
+        <a href="tin-de-1.html" class="exam-pill-link">Đề 1</a>
+        <a href="tin-de-2.html" class="exam-pill-link">Đề 2</a>
+        <a href="tin-de-3.html" class="exam-pill-link is-active" aria-current="page">Đề 3</a>
+        <a href="tin-de-4.html" class="exam-pill-link">Đề 4</a>
+        <a href="tin-de-5.html" class="exam-pill-link">Đề 5</a>
+      </div>
+      <button type="button" data-open-matrix class="btn btn-ghost btn-sm">Ma trận đề</button>
+    </div>
+  </nav>
+
+  <div id="live-status" class="sr-only" aria-live="polite"></div>
+
+  <div class="page-container">
+    <main id="main-content" tabindex="-1">
+      <section class="exam-meta-card" aria-label="Thông tin đề kiểm tra">
+        <div class="exam-meta-header">
+          <h1 id="exam-heading" class="exam-meta-title">Đề kiểm tra số 3 – Tin học 10 (Giữa HK I)</h1>
+          <span id="exam-mode-tag" class="exam-meta-tag">Chế độ Thi thử</span>
+        </div>
+        <ul class="exam-meta-list">
+          <li style="flex-basis: 100%; color: var(--text-primary);"><strong>Trọng tâm:</strong> Tính toán lưu trữ MB–GB; Thiết bị thông minh &amp; Quản lí tệp di động; Ứng dụng IoT nhà thông minh; An toàn Wi-Fi &amp; Bản quyền</li>
+          <li><strong>Cấu trúc:</strong> 12 câu nhiều lựa chọn (3,0đ) + 4 câu Đúng–Sai (4,0đ) + 3 câu Tự luận (3,0đ)</li>
+          <li><strong>Thang điểm:</strong> 0,25đ/câu · 0,25đ/ý đúng · Tự luận 1,0đ/câu (Tổng 10,00 điểm)</li>
+          <li><strong>Thời gian:</strong> 45 phút · Phạm vi: Bài 1, Bài 2, Bài 7, Bài 8, Bài 9, Bài 10 và Bài 11 (KNTT)</li>
+        </ul>
+      </section>
+
+      <section id="result-panel" class="result-panel" hidden aria-label="Kết quả bài kiểm tra"></section>
+
+      <div id="questions-root"></div>
+
+      <div id="empty-filter" class="empty-filter-state" hidden>
+        <p><strong>Tuyệt vời!</strong> Không có câu hỏi nào làm sai trong bộ lọc hiện tại.</p>
+        <button type="button" class="btn btn-secondary btn-sm" id="btn-reset-filter">Xem lại toàn bộ đề</button>
+      </div>
+    </main>
+
+    <aside class="sidebar" aria-label="Phiếu theo dõi câu hỏi">
+      <h2 class="sidebar-title">Phiếu làm bài · Đề 3 Tin học</h2>
+      <div id="sidebar-progress-text" class="sidebar-progress">Đã trả lời: 0 / 31 mục</div>
+      <div class="progress-track" aria-hidden="true">
+        <div id="progress-fill" class="progress-fill" style="width: 0%"></div>
+      </div>
+
+      <div class="nav-section-label">Phần I · Nhiều lựa chọn (12 câu)</div>
+      <div id="nav-mcq" class="nav-grid-mcq"></div>
+
+      <div class="nav-section-label">Phần II · Đúng – Sai (16 ý)</div>
+      <div id="nav-tf" class="nav-tf-list"></div>
+
+      <div class="nav-section-label">Phần III · Tự luận (3 câu)</div>
+      <div id="nav-essay" class="nav-essay-list"></div>
+
+      <div class="legend-row" id="sidebar-legend">
+        <span class="legend-item"><span class="legend-swatch" style="background: var(--bg-surface);"></span>Chưa làm</span>
+        <span class="legend-item"><span class="legend-swatch" style="background: var(--accent-soft); border-color: var(--accent-primary);"></span>Đã chọn</span>
+      </div>
+
+      <div class="sidebar-actions">
+        <button type="button" id="btn-submit-side" class="btn btn-primary">Nộp bài &amp; Chấm điểm</button>
+        <button type="button" id="btn-retry-side" class="btn btn-secondary" hidden>Làm lại đề này</button>
+        <a id="btn-next-side" href="index.html#tin-hoc-10" class="btn btn-ghost" hidden>Chuyển sang đề tiếp theo →</a>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Submit Confirmation Modal -->
+  <div id="confirm-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title" style="max-width: 520px;">
+      <div class="modal-header">
+        <h3 id="confirm-modal-title" class="modal-title">Xác nhận nộp bài</h3>
+        <button type="button" class="btn btn-ghost btn-sm" data-close-modal="confirm-modal" aria-label="Đóng hộp thoại">Đóng</button>
+      </div>
+      <div id="confirm-modal-body"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-secondary" data-close-modal="confirm-modal">Quay lại làm tiếp</button>
+        <button type="button" class="btn btn-primary" id="btn-confirm-submit">Chắc chắn nộp bài</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Matrix Modal -->
+  <div id="matrix-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="matrix-modal-title" style="max-width: 860px;">
+      <div class="modal-header">
+        <h3 id="matrix-modal-title" class="modal-title">Ma trận đề kiểm tra (Tổng 10,00 điểm)</h3>
+        <button type="button" class="btn btn-ghost btn-sm" data-close-modal="matrix-modal" aria-label="Đóng hộp thoại">Đóng</button>
+      </div>
+      <p style="margin: 0; font-size: 0.9rem; color: var(--text-secondary);">
+        Mỗi đề trong bộ 5 đề Tin học 10 bám sát 100% Ma trận &amp; Bản đặc tả Kiểm tra Giữa học kì I (THPT Chuyên Bình Long, năm học 2026 – 2027). Trắc nghiệm <strong>0,25đ/câu, 0,25đ/ý</strong>; Tự luận <strong>1,0đ/câu</strong> chấm theo biểu điểm 4 ý × 0,25đ.
+      </p>
+      <div style="overflow-x: auto;">
+        <table class="matrix-table">
+          <thead>
+            <tr>
+              <th rowspan="2">Chủ đề / Bài</th>
+              <th colspan="3">Phần I: Nhiều lựa chọn (0,25đ/câu)</th>
+              <th colspan="3">Phần II: Đúng – Sai (0,25đ/ý)</th>
+              <th colspan="3" class="col-essay">Phần III: Tự luận (1,0đ/câu)</th>
+              <th rowspan="2">Tổng điểm</th>
+            </tr>
+            <tr>
+              <th>Biết</th><th>Hiểu</th><th>VD</th>
+              <th>Biết</th><th>Hiểu</th><th>VD</th>
+              <th class="col-essay">Biết</th><th class="col-essay">Hiểu</th><th class="col-essay">VD</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="text-left"><strong>Bài 1:</strong> Thông tin và xử lí thông tin</td>
+              <td>1</td><td>0</td><td>1</td>
+              <td>2</td><td>1</td><td>1</td>
+              <td class="col-essay">0</td><td class="col-essay">0</td><td class="col-essay">0</td>
+              <td><strong>1,50đ</strong></td>
+            </tr>
+            <tr>
+              <td class="text-left"><strong>Bài 2:</strong> Vai trò của thiết bị thông minh và tin học đối với xã hội</td>
+              <td>1</td><td>0</td><td>1</td>
+              <td>0</td><td>0</td><td>0</td>
+              <td class="col-essay">0</td><td class="col-essay">1</td><td class="col-essay">0</td>
+              <td><strong>1,50đ</strong></td>
+            </tr>
+            <tr>
+              <td class="text-left"><strong>Bài 7:</strong> Thực hành sử dụng thiết bị số thông dụng</td>
+              <td>1</td><td>1</td><td>1</td>
+              <td>0</td><td>0</td><td>0</td>
+              <td class="col-essay">0</td><td class="col-essay">0</td><td class="col-essay">0</td>
+              <td><strong>0,75đ</strong></td>
+            </tr>
+            <tr>
+              <td class="text-left"><strong>Bài 8:</strong> Mạng máy tính trong cuộc sống hiện đại</td>
+              <td>0</td><td>1</td><td>0</td>
+              <td>2</td><td>1</td><td>1</td>
+              <td class="col-essay">1</td><td class="col-essay">0</td><td class="col-essay">0</td>
+              <td><strong>2,25đ</strong></td>
+            </tr>
+            <tr>
+              <td class="text-left"><strong>Bài 9:</strong> An toàn trên không gian mạng</td>
+              <td>1</td><td>1</td><td>0</td>
+              <td>2</td><td>1</td><td>1</td>
+              <td class="col-essay">0</td><td class="col-essay">0</td><td class="col-essay">1</td>
+              <td><strong>2,50đ</strong></td>
+            </tr>
+            <tr>
+              <td class="text-left"><strong>Bài 10:</strong> Thực hành khai thác tài nguyên trên Internet</td>
+              <td>0</td><td>1</td><td>1</td>
+              <td>0</td><td>0</td><td>0</td>
+              <td class="col-essay">0</td><td class="col-essay">0</td><td class="col-essay">0</td>
+              <td><strong>0,50đ</strong></td>
+            </tr>
+            <tr>
+              <td class="text-left"><strong>Bài 11:</strong> Ứng xử trên môi trường số. Nghĩa vụ tôn trọng bản quyền</td>
+              <td>0</td><td>0</td><td>0</td>
+              <td>2</td><td>1</td><td>1</td>
+              <td class="col-essay">0</td><td class="col-essay">0</td><td class="col-essay">0</td>
+              <td><strong>1,00đ</strong></td>
+            </tr>
+            <tr style="background: var(--bg-subtle); font-weight: 700;">
+              <td class="text-left">TỔNG CỘNG</td>
+              <td>4 câu</td><td>4 câu</td><td>4 câu</td>
+              <td>8 ý</td><td>4 ý</td><td>4 ý</td>
+              <td class="col-essay">1 câu</td><td class="col-essay">1 câu</td><td class="col-essay">1 câu</td>
+              <td><strong>10,00đ</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary" data-close-modal="matrix-modal">Đã hiểu</button>
+      </div>
+    </div>
+  </div>
+
+  <script id="app-meta" type="application/json">
+{"subjectId":"tin-hoc-10","subjectName":"Tin học 10","storageKey":"tin10_kntt_gk1_exams_v1","durationSeconds":2700,"exams":[{"id":"tin-de-1","number":1,"title":"Đề kiểm tra số 1","file":"tin-de-1.html"},{"id":"tin-de-2","number":2,"title":"Đề kiểm tra số 2","file":"tin-de-2.html"},{"id":"tin-de-3","number":3,"title":"Đề kiểm tra số 3","file":"tin-de-3.html"},{"id":"tin-de-4","number":4,"title":"Đề kiểm tra số 4","file":"tin-de-4.html"},{"id":"tin-de-5","number":5,"title":"Đề kiểm tra số 5","file":"tin-de-5.html"}],"matrix":[{"lesson":"Bài 1","title":"Thông tin và xử lí thông tin","short":"Thông tin và xử lí thông tin","mcq":{"biet":1,"hieu":0,"vd":1},"tf":{"biet":2,"hieu":1,"vd":1},"essay":{"biet":0,"hieu":0,"vd":0},"maxScore":1.5},{"lesson":"Bài 2","title":"Vai trò của thiết bị thông minh và tin học đối với xã hội","short":"Thiết bị thông minh & tin học","mcq":{"biet":1,"hieu":0,"vd":1},"tf":{"biet":0,"hieu":0,"vd":0},"essay":{"biet":0,"hieu":1,"vd":0},"maxScore":1.5},{"lesson":"Bài 7","title":"Thực hành sử dụng thiết bị số thông dụng","short":"Thiết bị số thông dụng","mcq":{"biet":1,"hieu":1,"vd":1},"tf":{"biet":0,"hieu":0,"vd":0},"essay":{"biet":0,"hieu":0,"vd":0},"maxScore":0.75},{"lesson":"Bài 8","title":"Mạng máy tính trong cuộc sống hiện đại","short":"Mạng máy tính","mcq":{"biet":0,"hieu":1,"vd":0},"tf":{"biet":2,"hieu":1,"vd":1},"essay":{"biet":1,"hieu":0,"vd":0},"maxScore":2.25},{"lesson":"Bài 9","title":"An toàn trên không gian mạng","short":"An toàn trên không gian mạng","mcq":{"biet":1,"hieu":1,"vd":0},"tf":{"biet":2,"hieu":1,"vd":1},"essay":{"biet":0,"hieu":0,"vd":1},"maxScore":2.5},{"lesson":"Bài 10","title":"Thực hành khai thác tài nguyên trên Internet","short":"Khai thác tài nguyên Internet","mcq":{"biet":0,"hieu":1,"vd":1},"tf":{"biet":0,"hieu":0,"vd":0},"essay":{"biet":0,"hieu":0,"vd":0},"maxScore":0.5},{"lesson":"Bài 11","title":"Ứng xử trên môi trường số. Nghĩa vụ tôn trọng bản quyền","short":"Ứng xử trên môi trường số","mcq":{"biet":0,"hieu":0,"vd":0},"tf":{"biet":2,"hieu":1,"vd":1},"essay":{"biet":0,"hieu":0,"vd":0},"maxScore":1}]}
+  </script>
+  <script id="exam-data" type="application/json">
+{"id":"tin-de-3","subjectId":"tin-hoc-10","number":3,"title":"Đề kiểm tra số 3","file":"tin-de-3.html","focus":"Tính toán lưu trữ MB–GB; Thiết bị thông minh & Quản lí tệp di động; Ứng dụng IoT nhà thông minh; An toàn Wi-Fi & Bản quyền","mcq":[{"id":"tin3-mcq-1","lesson":"Bài 1","level":"Biết","question":"Trong tin học, phát biểu nào sau đây mô tả đúng về dữ liệu trong máy tính?","options":["Dữ liệu chỉ gồm các con số tự nhiên từ 1 đến 9, không chứa văn bản hay hình ảnh.","Dữ liệu chỉ xuất hiện khi máy tính được kết nối với máy in màu.","Dữ liệu là cảm xúc của con người không thể lưu trữ trên bất kì vật mang tin nào.","Dữ liệu trong máy tính là thông tin được biểu diễn dưới dạng các dãy bit (0 và 1) để máy tính lưu trữ và xử lí."],"answer":3,"explanation":"Trong máy tính, dữ liệu là thông tin dưới dạng được số hóa thành các dãy bit (0 và 1) để máy tính có thể lưu trữ, truyền tải và xử lí."},{"id":"tin3-mcq-2","lesson":"Bài 1","level":"Vận dụng","question":"Một chiếc thẻ nhớ dung lượng 8 GB hiện đã sử dụng một nửa (còn trống 4 GB). Nếu mỗi tệp nhạc MP3 có dung lượng 4 MB thì phần dung lượng trống đó lưu được tối đa bao nhiêu tệp nhạc? (Biết 1 GB = 1024 MB)","options":["512 tệp nhạc.","1024 tệp nhạc.","1000 tệp nhạc.","2048 tệp nhạc."],"answer":1,"explanation":"Phần dung lượng còn trống là 4 GB = 4 × 1024 MB = 4096 MB. Số tệp nhạc lưu được tối đa là 4096 : 4 = 1024 tệp nhạc."},{"id":"tin3-mcq-3","lesson":"Bài 2","level":"Biết","question":"Thành phần nào giúp một thiết bị điện tử thông minh có thể hoạt động tự chủ ở một mức độ nhất định và tương tác linh hoạt với người dùng?","options":["Vỏ nhựa bảo vệ bên ngoài thiết bị.","Dây dẫn nguồn điện xoay chiều.","Phần mềm điều khiển (hệ điều hành hoặc phần mềm nhúng) cài đặt bên trong.","Nhãn dán thông tin nhà sản xuất."],"answer":2,"explanation":"Phần mềm điều khiển kết hợp với bộ xử lí và cảm biến giúp thiết bị thông minh hoạt động tự chủ và tương tác linh hoạt với người dùng cũng như mạng máy tính."},{"id":"tin3-mcq-4","lesson":"Bài 2","level":"Vận dụng","question":"Trong nông trại công nghệ cao, hệ thống tưới nước được gắn cảm biến đo độ ẩm đất, tự động bật máy bơm khi đất khô và gửi báo cáo tình trạng độ ẩm qua Internet về điện thoại chủ vườn. Vì sao hệ thống này thể hiện rõ đặc trưng của thiết bị thông minh?","options":["Vì có khả năng hoạt động tự chủ theo phần mềm điều khiển và kết nối trao đổi dữ liệu qua mạng.","Vì hoàn toàn không cần nguồn điện để vận hành máy bơm.","Vì chỉ hoạt động khi người nông dân trực tiếp ra vườn mở van tay.","Vì sử dụng ống dẫn nước bằng nhựa có kích thước lớn."],"answer":0,"explanation":"Hệ thống tự động đo độ ẩm, tự quyết định bật/tắt bơm nhờ phần mềm điều khiển và trao đổi dữ liệu qua Internet với điện thoại, đúng hai đặc trưng cốt lõi của thiết bị thông minh."},{"id":"tin3-mcq-5","lesson":"Bài 7","level":"Biết","question":"Chữ cái “A” trong tên viết tắt của thiết bị PDA (Personal Digital Assistant) đại diện cho từ tiếng Anh nào sau đây?","options":["Algorithm.","Account.","Assistant.","Archive."],"answer":2,"explanation":"PDA là viết tắt của Personal Digital Assistant, trong đó chữ A là Assistant (trợ lí / trợ giúp)."},{"id":"tin3-mcq-6","lesson":"Bài 7","level":"Hiểu","question":"Phát biểu nào sau đây giải thích đúng nhất vì sao điện thoại thông minh ngày nay đã thay thế hầu hết các thiết bị PDA chuyên dụng đời cũ?","options":["Vì điện thoại thông minh vừa nhỏ gọn, tích hợp đầy đủ tính năng trợ giúp cá nhân như PDA, vừa có chức năng liên lạc và kết nối mạng tốc độ cao.","Vì điện thoại thông minh không cần kết nối mạng vẫn truy cập được mọi trang web.","Vì điện thoại thông minh không có màn hình cảm ứng nên tiết kiệm pin hơn.","Vì điện thoại thông minh chỉ dùng riêng cho việc ghi chú văn bản thuần túy."],"answer":0,"explanation":"Điện thoại thông minh hội tụ đủ mọi chức năng của PDA (nhỏ gọn, lịch, danh bạ, ghi chú, ứng dụng đa dạng) đồng thời tích hợp nghe gọi và kết nối mạng không dây tiện lợi."},{"id":"tin3-mcq-7","lesson":"Bài 7","level":"Vận dụng","question":"Ngọc có nhiều tệp ghi âm bài giảng và ảnh chụp bài tập trên điện thoại, muốn sắp xếp gọn gàng và có thể mở lại được ngay cả khi đổi sang điện thoại mới. Cách làm nào sau đây phù hợp nhất?","options":["Lưu lẫn lộn tất cả tệp trong mục Thùng rác để tránh nhầm lẫn.","Tạo các thư mục theo từng môn học và đồng bộ sao lưu lên Google Drive hoặc OneDrive.","Đổi tên tất cả tệp giống hệt nhau rồi chỉ lưu trên bộ nhớ trong của máy cũ.","Chụp ảnh màn hình danh sách tên tệp rồi xóa toàn bộ tệp gốc đi."],"answer":1,"explanation":"Phân loại tệp theo thư mục môn học và sao lưu đồng bộ lên Google Drive/OneDrive vừa giúp quản lí khoa học vừa dễ dàng khôi phục khi đổi thiết bị mới."},{"id":"tin3-mcq-8","lesson":"Bài 8","level":"Hiểu","question":"Hệ thống nhà thông minh cho phép chủ nhà dùng điện thoại bật điều hòa trước khi về tới nhà, khóa cửa từ xa và nhận cảnh báo khi có chuyển động bất thường là ứng dụng của công nghệ nào?","options":["Kĩ thuật nén tệp ngoại tuyến.","Hệ thống soạn thảo văn bản cục bộ.","Mạng truyền hình cáp một chiều.","Internet vạn vật (IoT)."],"answer":3,"explanation":"Nhà thông minh (Smart Home) kết nối các thiết bị gia dụng, cảm biến và khóa cửa qua Internet để giám sát, điều khiển tự động từ xa là ứng dụng phổ biến của IoT."},{"id":"tin3-mcq-9","lesson":"Bài 9","level":"Biết","question":"Biện pháp nào sau đây giúp tăng cường đáng kể độ an toàn cho tài khoản cá nhân trên không gian mạng?","options":["Đặt mật khẩu trùng với ngày tháng năm sinh để dễ nhớ.","Đặt mật khẩu mạnh (đủ dài, kết hợp chữ hoa, chữ thường, số, kí tự đặc biệt) và bật xác thực hai yếu tố.","Chia sẻ mật khẩu tài khoản cho nhiều bạn bè cùng quản lí chung.","Lưu sẵn mật khẩu trên máy tính công cộng ở tiệm Internet."],"answer":1,"explanation":"Sử dụng mật khẩu mạnh, không trùng lặp và kích hoạt xác thực hai yếu tố (2FA) là biện pháp cơ bản, hiệu quả giúp bảo vệ tài khoản khỏi nguy cơ bị đánh cắp."},{"id":"tin3-mcq-10","lesson":"Bài 9","level":"Hiểu","question":"Dấu hiệu nào sau đây cảnh báo một trang web hoặc tin nhắn có nguy cơ cao là hành vi lừa đảo trực tuyến (phishing)?","options":["Trang web sử dụng tên miền chính thức của nhà trường để công bố thời khóa biểu.","Trang web học liệu mở cho phép tải tài liệu học tập miễn phí không đòi thông tin ngân hàng.","Email thông báo lịch họp phụ huynh từ giáo viên chủ nhiệm có xác nhận tại lớp.","Tin nhắn tạo tâm lí khẩn cấp hoặc hứa hẹn trúng thưởng lớn, kèm đường dẫn lạ yêu cầu nhập mật khẩu và mã OTP."],"answer":3,"explanation":"Kẻ lừa đảo thường dùng chiêu thức thúc giục khẩn cấp hoặc dụ dỗ trúng thưởng kèm liên kết giả mạo để đánh cắp mật khẩu, mã OTP và thông tin tài chính."},{"id":"tin3-mcq-11","lesson":"Bài 10","level":"Hiểu","question":"Lợi ích lớn nhất mà các kho học liệu mở trên Internet mang lại cho học sinh ở mọi vùng miền là gì?","options":["Mở rộng cơ hội tiếp cận tri thức bình đẳng, đa dạng nguồn học tập miễn phí và thúc đẩy tự học.","Chỉ cho phép truy cập vào ban đêm với số lượt xem rất hạn chế.","Thay thế hoàn toàn việc tự suy nghĩ và rèn luyện của học sinh.","Bắt buộc học sinh phải mua bản quyền từng trang sách điện tử trước khi xem."],"answer":0,"explanation":"Kho học liệu mở xóa nhòa rào cản địa lí và chi phí, giúp học sinh ở khắp nơi dễ dàng tiếp cận nguồn học liệu phong phú, miễn phí để phát triển năng lực tự học."},{"id":"tin3-mcq-12","lesson":"Bài 10","level":"Vận dụng","question":"Khi dùng Google Translate để dịch một tệp bài thuyết trình PowerPoint (.pptx) từ tiếng Anh sang tiếng Việt, bước nào sau đây là bắt buộc phải thực hiện?","options":["Chuyển toàn bộ tệp PowerPoint sang định dạng tệp âm thanh MP3.","Xóa bỏ toàn bộ nội dung chữ trong trang chiếu trước khi dịch.","Chọn thẻ Tài liệu, chọn ngôn ngữ nguồn – ngôn ngữ đích phù hợp và tải tệp .pptx từ máy tính lên.","Đặt cả ngôn ngữ nguồn và ngôn ngữ đích đều là tiếng Anh."],"answer":2,"explanation":"Để dịch tệp .pptx trên Google Translate, cần vào thẻ Tài liệu, chọn đúng ngôn ngữ nguồn (Anh) và ngôn ngữ đích (Việt), tải tệp lên rồi nhấn Dịch."}],"tf":[{"id":"tin3-tf-1","lesson":"Bài 1","quote":"Khoa sử dụng tài khoản Google Drive miễn phí có tổng dung lượng 15 GB để lưu tài liệu học tập. Hiện tài khoản đã dùng hết 3 GB cho ảnh và văn bản cũ, còn trống 12 GB. Khoa dự định tải lên kho tài liệu gồm các tệp bài giảng định dạng PDF, mỗi tệp có dung lượng 12 MB.","source":"(Tình huống thực tế – Bài 1: Thông tin và xử lí thông tin)","statements":[{"key":"a","level":"Biết","text":"Đơn vị Byte (B) là đơn vị nhỏ nhất mà máy tính có thể truy cập được và 1 KB = 1024 B.","answer":true,"explanation":"Đúng. Byte là đơn vị truy cập nhỏ nhất trong máy tính và 1 KB = 2¹⁰ B = 1024 B."},{"key":"b","level":"Biết","text":"Đơn vị Megabyte (MB) lớn hơn Gigabyte (GB) đúng 1024 lần.","answer":false,"explanation":"Sai. Thứ tự tăng dần là B \u003c KB \u003c MB \u003c GB \u003c TB, do đó Gigabyte (GB) lớn hơn Megabyte (MB) 1024 lần (1 GB = 1024 MB)."},{"key":"c","level":"Hiểu","text":"Các tệp PDF lưu trên Google Drive là dữ liệu; kiến thức mà Khoa hiểu được sau khi đọc nội dung bài giảng trong tệp PDF là thông tin.","answer":true,"explanation":"Đúng. Tệp PDF chứa dữ liệu số hóa trên vật mang tin; còn tri thức, hiểu biết con người tiếp nhận khi đọc là thông tin."},{"key":"d","level":"Vận dụng","text":"Với 12 GB dung lượng còn trống trên Google Drive, Khoa có thể tải lên tối đa 1024 tệp bài giảng PDF (mỗi tệp nặng 12 MB).","answer":true,"explanation":"Đúng. Ta có 12 GB = 12 × 1024 MB = 12288 MB. Số tệp PDF tải lên tối đa là 12288 : 12 = 1024 tệp."}]},{"id":"tin3-tf-2","lesson":"Bài 8","quote":"Trường THPT của An có mạng kết nối 35 máy tính trong phòng thực hành Tin học để giáo viên gửi bài tập nhanh cho học sinh. Ngoài ra, câu lạc bộ truyền thông của trường sử dụng trực tiếp công cụ Zoom để họp trực tuyến và Google Docs để cả nhóm cùng soạn thảo kịch bản chương trình trên trình duyệt web.","source":"(Tình huống thực tế – Bài 8: Mạng máy tính trong cuộc sống hiện đại)","statements":[{"key":"a","level":"Biết","text":"Mạng kết nối 35 máy tính trong phòng thực hành Tin học là mạng cục bộ (LAN) do nhà trường quản lí và sở hữu.","answer":true,"explanation":"Đúng. Mạng trong phạm vi một phòng học/nhà trường với quy mô nhỏ và thuộc sở hữu của nhà trường là mạng LAN."},{"key":"b","level":"Biết","text":"Mạng cục bộ (LAN) có phạm vi địa lí rộng hơn mạng Internet vì có thể kết nối trực tiếp bằng dây cáp.","answer":false,"explanation":"Sai. Mạng LAN chỉ có phạm vi nhỏ (phòng, tòa nhà, cơ quan), còn Internet có phạm vi toàn cầu rộng hơn rất nhiều."},{"key":"c","level":"Hiểu","text":"Việc câu lạc bộ dùng Zoom và Google Docs trực tiếp qua Internet mà không phải tự quản trị máy chủ là ứng dụng của mô hình dịch vụ IaaS.","answer":false,"explanation":"Sai. Zoom và Google Docs là phần mềm ứng dụng được cung cấp trực tiếp qua Internet cho người dùng cuối, thuộc mô hình SaaS (không phải IaaS)."},{"key":"d","level":"Vận dụng","text":"Nếu câu lạc bộ muốn sử dụng thêm dịch vụ gửi email và chỉnh sửa bảng tính trực tuyến ngay trên trình duyệt cho thành viên mà không cần lập trình hay cài đặt máy chủ thì nên chọn mô hình SaaS.","answer":true,"explanation":"Đúng. Người dùng cuối chỉ cần sử dụng phần mềm ứng dụng có sẵn trên đám mây (như Gmail, Google Sheets) nên mô hình phù hợp nhất là SaaS."}]},{"id":"tin3-tf-3","lesson":"Bài 9","quote":"Trong lúc ngồi chờ xe tại nhà ga, Bình kết nối điện thoại vào mạng Wi-Fi miễn phí không đặt mật khẩu có tên “Free_Station_WiFi”. Ngay sau đó, trình duyệt bật lên một cửa sổ quảng cáo thông báo “Điện thoại bạn đã nhiễm 5 vi-rút, hãy bấm vào đường dẫn này để tải phần mềm dọn dẹp ngay lập tức!”.","source":"(Tình huống thực tế – Bài 9: An toàn trên không gian mạng)","statements":[{"key":"a","level":"Biết","text":"Kết nối vào mạng Wi-Fi công cộng không mã hóa tiềm ẩn nguy cơ bị kẻ xấu nghe lén hoặc đánh cắp dữ liệu truyền qua mạng.","answer":true,"explanation":"Đúng. Wi-Fi công cộng không mật khẩu thiếu cơ chế bảo mật nên dễ bị tấn công trung gian, nghe lén thông tin."},{"key":"b","level":"Biết","text":"Cửa sổ quảng cáo lạ trên trình duyệt báo nhiễm vi-rút là thông báo chính thức luôn đáng tin cậy từ nhà sản xuất điện thoại.","answer":false,"explanation":"Sai. Đây là chiêu trò hù dọa giả mạo (scareware) thường dùng để dụ người dùng bấm link lạ và tải phần mềm độc hại."},{"key":"c","level":"Hiểu","text":"Nếu Bình tải và cài đặt “phần mềm dọn dẹp” từ cửa sổ quảng cáo lạ đó, máy có nguy cơ cao bị nhiễm Trojan đánh cắp mật khẩu và dữ liệu cá nhân.","answer":true,"explanation":"Đúng. Phần mềm độc hại thường giả danh ứng dụng dọn dẹp/diệt vi-rút để lừa người dùng cài đặt (cơ chế ngụy trang của Trojan)."},{"key":"d","level":"Vận dụng","text":"Cách xử lí an toàn cho Bình là bấm ngay vào đường dẫn quảng cáo để tải phần mềm dọn dẹp diệt hết 5 vi-rút trên điện thoại.","answer":false,"explanation":"Sai. Bình cần đóng ngay cửa sổ quảng cáo giả mạo đó, tuyệt đối không bấm đường dẫn tải tệp lạ và ngắt kết nối khỏi mạng Wi-Fi công cộng đáng ngờ."}]},{"id":"tin3-tf-4","lesson":"Bài 11","quote":"Trên một diễn đàn trực tuyến, tài khoản của Dũng đã đăng bài viết bịa đặt thông tin sai sự thật về một cửa hàng gần trường để câu lượt xem. Đồng thời, Dũng còn tải bộ sách giáo khoa điện tử có bản quyền rồi chỉnh sửa, cắt ghép thành phiên bản khác để đăng tải công khai kiếm tiền quảng cáo mà không xin phép nhà xuất bản.","source":"(Tình huống thực tế – Bài 11: Ứng xử trên môi trường số. Nghĩa vụ tôn trọng bản quyền)","statements":[{"key":"a","level":"Biết","text":"Hành vi đưa tin sai sự thật, bịa đặt về tổ chức, cá nhân trên mạng để câu lượt xem chỉ là trò đùa vô hại và không vi phạm pháp luật trên môi trường số.","answer":false,"explanation":"Sai. Theo Luật An ninh mạng và Bài 11, đưa tin sai sự thật, bịa đặt gây ảnh hưởng đến uy tín tổ chức, cá nhân là hành vi bị nghiêm cấm trên môi trường số."},{"key":"b","level":"Biết","text":"Quyền làm tác phẩm phái sinh không nằm trong các quyền tài sản của quyền tác giả.","answer":false,"explanation":"Sai. Làm tác phẩm phái sinh là một trong những quyền tài sản cơ bản thuộc quyền tác giả theo Luật Sở hữu trí tuệ."},{"key":"c","level":"Hiểu","text":"Việc dùng phần mềm bẻ khóa (crack) hay tự ý sao chép, chỉnh sửa sản phẩm số có bản quyền để thu lợi đều là hành vi vi phạm bản quyền.","answer":true,"explanation":"Đúng. Mọi hành vi sao chép, chỉnh sửa, phân phối sản phẩm số có bản quyền hoặc dùng phần mềm lậu khi chưa được phép đều vi phạm quyền tác giả."},{"key":"d","level":"Vận dụng","text":"Khi muốn chia sẻ thông tin hoặc hình ảnh của người khác lên mạng xã hội, người dùng cần kiểm chứng tính xác thực và xin phép sự đồng ý của họ trước khi đăng tải.","answer":true,"explanation":"Đúng. Đây là nguyên tắc ứng xử văn minh, tôn trọng sự thật và quyền riêng tư của người khác trên môi trường số."}]}],"essay":[{"id":"tin3-essay-1","lesson":"Bài 8","level":"Biết","maxPoints":1,"prompt":"Trình bày khái niệm Internet vạn vật (IoT) và nêu 4 ví dụ ứng dụng thực tế của IoT trong đời sống hiện đại.","sampleAnswer":"1. Khái niệm Internet vạn vật (IoT – Internet of Things): Là mạng lưới liên kết các thiết bị thông minh, cảm biến và vật dụng được tích hợp phần mềm, có khả năng tự động thu thập, xử lí và trao đổi dữ liệu với nhau qua mạng Internet mà ít cần sự can thiệp trực tiếp của con người.\n2. Bốn ví dụ ứng dụng thực tế của IoT:\n- Giao thông thông minh: Hệ thống thu phí giao thông không dừng (ETC) tự động nhận diện phương tiện và trừ phí.\n- Nhà thông minh (Smart Home): Điều khiển hệ thống đèn, điều hòa, khóa cửa, camera an ninh từ xa qua điện thoại.\n- Quản lí năng lượng: Công tơ điện tử thông minh tự động đo và truyền chỉ số tiêu thụ điện về trung tâm.\n- Y tế / Nông nghiệp thông minh: Vòng đeo tay theo dõi nhịp tim gửi dữ liệu sức khỏe về điện thoại, hoặc hệ thống tưới tiêu tự động theo cảm biến độ ẩm đất.","rubric":[{"key":"r1","points":0.25,"text":"Trình bày đúng khái niệm IoT (mạng lưới liên kết các thiết bị thông minh/cảm biến có khả năng thu thập và trao đổi dữ liệu qua Internet)."},{"key":"r2","points":0.25,"text":"Nêu đúng 2 ví dụ ứng dụng IoT đầu tiên (ví dụ: thu phí không dừng ETC, nhà thông minh)."},{"key":"r3","points":0.25,"text":"Nêu đúng ví dụ ứng dụng IoT thứ ba (ví dụ: công tơ điện tử, giám sát môi trường/giao thông)."},{"key":"r4","points":0.25,"text":"Nêu đúng ví dụ ứng dụng IoT thứ tư (ví dụ: thiết bị đeo theo dõi sức khỏe, nông nghiệp tưới tiêu tự động)."}]},{"id":"tin3-essay-2","lesson":"Bài 2","level":"Hiểu","maxPoints":1,"prompt":"Phân tích cách tin học làm thay đổi phương thức làm việc và giao tiếp cộng đồng của con người trong xã hội hiện đại. Nêu ví dụ minh họa cho mỗi nội dung.","sampleAnswer":"1. Thay đổi phương thức làm việc:\n- Tin học cùng Internet và điện toán đám mây giúp con người không còn bị ràng buộc hoàn toàn vào không gian văn phòng cố định; nhiều công việc có thể thực hiện từ xa, cộng tác trực tuyến theo thời gian thực và nâng cao hiệu suất.\n- Ví dụ: Nhân viên họp trực tuyến qua Zoom/Microsoft Teams, nhiều người cùng chỉnh sửa một tài liệu trên Google Docs hoặc học sinh học tập trực tuyến qua các nền tảng số.\n2. Thay đổi giao tiếp cộng đồng:\n- Tin học giúp con người kết nối, trao đổi thông tin nhanh chóng với chi phí thấp, vượt qua mọi khoảng cách địa lí và múi giờ; đồng thời hình thành các cộng đồng trực tuyến đa dạng chia sẻ tri thức và hỗ trợ nhau.\n- Ví dụ: Gọi video miễn phí với người thân ở nước ngoài, gửi thư điện tử (email) tức thời, trao đổi bài học qua các nhóm lớp trên mạng xã hội.","rubric":[{"key":"r1","points":0.25,"text":"Phân tích đúng sự thay đổi trong cách thức làm việc (làm việc từ xa, cộng tác trực tuyến, linh hoạt thời gian/không gian)."},{"key":"r2","points":0.25,"text":"Nêu được ví dụ minh họa phù hợp về phương thức làm việc hiện đại (họp trực tuyến, Google Docs, học online...)."},{"key":"r3","points":0.25,"text":"Phân tích đúng sự thay đổi trong giao tiếp cộng đồng (kết nối nhanh, xuyên biên giới, chi phí thấp, hình thành cộng đồng số)."},{"key":"r4","points":0.25,"text":"Nêu được ví dụ minh họa phù hợp về giao tiếp cộng đồng (email, gọi video, nhóm học tập trên mạng xã hội...)."}]},{"id":"tin3-essay-3","lesson":"Bài 9","level":"Vận dụng","maxPoints":1,"prompt":"Tình huống: Khi ngồi học bài tại một quán cà phê có mạng Wi-Fi miễn phí không đặt mật khẩu, em cần đăng nhập vào tài khoản mạng xã hội và ứng dụng thanh toán để chuyển tiền mua sách. Đồng thời, trình duyệt web bất ngờ hiện thông báo yêu cầu tải bản cập nhật trình duyệt từ một đường dẫn lạ. Hãy nêu các nguy cơ tiềm ẩn và hướng xử lí an toàn.","sampleAnswer":"1. Nhận diện nguy cơ: Mạng Wi-Fi công cộng không mật khẩu thiếu mã hóa, dễ bị kẻ xấu nghe lén dữ liệu, đánh cắp mật khẩu đăng nhập và thông tin thanh toán; thông báo cập nhật trình duyệt từ đường dẫn lạ có nguy cơ rất cao là mã độc (Trojan) giả mạo.\n2. Xử lí đối với giao dịch nhạy cảm: Không đăng nhập ứng dụng thanh toán, ngân hàng hay tài khoản quan trọng trên mạng Wi-Fi công cộng; chuyển sang sử dụng dữ liệu di động cá nhân (4G/5G) để thực hiện giao dịch an toàn.\n3. Xử lí đối với thông báo tải bản cập nhật lạ: Tuyệt đối không bấm vào đường dẫn quảng cáo, đóng ngay cửa sổ đó; chỉ cập nhật trình duyệt hoặc ứng dụng qua tính năng cập nhật chính thức hoặc kho ứng dụng uy tín (App Store, Google Play).\n4. Biện pháp phòng ngừa lâu dài: Tắt chế độ tự động kết nối Wi-Fi công cộng, bật xác thực hai yếu tố cho các tài khoản quan trọng và thường xuyên cập nhật phần mềm diệt vi-rút.","rubric":[{"key":"r1","points":0.25,"text":"Nhận diện đúng 2 nguy cơ: bị nghe lén/đánh cắp dữ liệu qua Wi-Fi công cộng và nguy cơ mã độc/Trojan từ đường dẫn cập nhật lạ."},{"key":"r2","points":0.25,"text":"Nêu cách xử lí an toàn cho giao dịch: không đăng nhập tài khoản ngân hàng/thanh toán trên Wi-Fi công cộng, chuyển sang dùng mạng di động 4G/5G cá nhân."},{"key":"r3","points":0.25,"text":"Nêu cách xử lí thông báo lạ: không bấm đường dẫn, đóng ngay cửa sổ và chỉ cập nhật ứng dụng từ nguồn chính thống."},{"key":"r4","points":0.25,"text":"Đề xuất biện pháp phòng ngừa lâu dài (tắt tự động nối Wi-Fi công cộng, bật 2FA, dùng phần mềm bảo mật)."}]}]}
+  </script>
+  <script src="assets/exam.js" defer></script>
+</body>
+</html>

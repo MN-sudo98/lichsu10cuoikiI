@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đề kiểm tra số 5 – Kiểm tra Cuối kì I Lịch sử 10 (KNTT)</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238C2D19'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='16' font-weight='700' fill='%23FFFFFF' font-family='sans-serif'%3E10%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body class="exam-page" data-subject="lich-su-10">
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung đề kiểm tra</a>
+
+  <header id="fixed-topbar" class="fixed-topbar" aria-label="Thanh điều khiển và đồng hồ làm bài">
+    <div class="fixed-topbar-inner">
+      <div class="topbar-left">
+        <a href="index.html#lich-su-10" class="home-link" aria-label="Quay về danh sách đề Lịch sử 10">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+          <span class="home-link-full">Danh sách đề</span>
+          <span class="home-link-short">Đề 5</span>
+        </a>
+        <nav class="exam-quick-nav" aria-label="Chuyển nhanh giữa 5 đề Lịch sử 10">
+          <a href="de-1.html" class="exam-pill-link">Đề 1</a>
+          <a href="de-2.html" class="exam-pill-link">Đề 2</a>
+          <a href="de-3.html" class="exam-pill-link">Đề 3</a>
+          <a href="de-4.html" class="exam-pill-link">Đề 4</a>
+          <a href="de-5.html" class="exam-pill-link is-active" aria-current="page">Đề 5</a>
+        </nav>
+      </div>
+
+      <div class="topbar-right">
+        <div id="timer-box" class="timer-pill" role="timer" aria-live="off" aria-label="Thời gian làm bài còn lại">
+          <svg class="timer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <polyline points="12 7 12 12 15.5 14"/>
+          </svg>
+          <span id="timer-display">30:00</span>
+          <button type="button" id="timer-toggle-btn" class="timer-toggle" aria-label="Tạm dừng đồng hồ">Tạm dừng</button>
+        </div>
+        <span id="topbar-progress" class="topbar-progress-pill" aria-label="Tiến độ trả lời">0/28</span>
+        <button type="button" id="btn-matrix" data-open-matrix class="btn btn-ghost btn-sm">Ma trận</button>
+        <button type="button" id="btn-submit-top" class="btn btn-primary btn-sm">Nộp bài</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-exam-strip" aria-label="Chọn đề và xem ma trận trên di động">
+    <div class="mobile-exam-strip-inner">
+      <div style="display: flex; gap: 0.375rem; flex-wrap: wrap;">
+        <a href="de-1.html" class="exam-pill-link">Đề 1</a>
+        <a href="de-2.html" class="exam-pill-link">Đề 2</a>
+        <a href="de-3.html" class="exam-pill-link">Đề 3</a>
+        <a href="de-4.html" class="exam-pill-link">Đề 4</a>
+        <a href="de-5.html" class="exam-pill-link is-active" aria-current="page">Đề 5</a>
+      </div>
+      <button type="button" data-open-matrix class="btn btn-ghost btn-sm">Ma trận đề</button>
+    </div>
+  </nav>
+
+  <div id="live-status" class="sr-only" aria-live="polite"></div>
+
+  <div class="page-container">
+    <main id="main-content" tabindex="-1">
+      <section class="exam-meta-card" aria-label="Thông tin đề kiểm tra">
+        <div class="exam-meta-header">
+          <h1 id="exam-heading" class="exam-meta-title">Đề kiểm tra số 5 – Lịch sử 10 (Cuối HK I)</h1>
+          <span id="exam-mode-tag" class="exam-meta-tag">Chế độ Thi thử</span>
+        </div>
+        <ul class="exam-meta-list">
+          <li style="flex-basis: 100%; color: var(--text-primary);"><strong>Trọng tâm tư liệu:</strong> Toán học &amp; Vật lí ứng dụng Hy Lạp; Hạ tầng đô thị La Mã; Khoa học thực nghiệm Ga-li-lê; Tư tưởng giáo dục Nho gia</li>
+          <li><strong>Cấu trúc:</strong> 12 câu nhiều lựa chọn (3,0đ) + 4 câu Đúng–Sai ngoài SGK (4,0đ)</li>
+          <li><strong>Thang điểm:</strong> 0,25đ/câu và 0,25đ/ý đúng (Tổng 7,00 điểm)</li>
+          <li><strong>Thời gian:</strong> 30 phút · Phạm vi: Bài 3, Bài 4 và Bài 5 (KNTT)</li>
+        </ul>
+      </section>
+
+      <section id="result-panel" class="result-panel" hidden aria-label="Kết quả bài kiểm tra"></section>
+
+      <div id="questions-root"></div>
+
+      <div id="empty-filter" class="empty-filter-state" hidden>
+        <p><strong>Tuyệt vời!</strong> Không có câu hỏi nào làm sai trong bộ lọc hiện tại.</p>
+        <button type="button" class="btn btn-secondary btn-sm" id="btn-reset-filter">Xem lại toàn bộ đề</button>
+      </div>
+    </main>
+
+    <aside class="sidebar" aria-label="Phiếu theo dõi câu hỏi">
+      <h2 class="sidebar-title">Phiếu làm bài · Đề 5</h2>
+      <div id="sidebar-progress-text" class="sidebar-progress">Đã trả lời: 0 / 28 lệnh hỏi</div>
+      <div class="progress-track" aria-hidden="true">
+        <div id="progress-fill" class="progress-fill" style="width: 0%"></div>
+      </div>
+
+      <div class="nav-section-label">Phần I · Nhiều lựa chọn (12 câu)</div>
+      <div id="nav-mcq" class="nav-grid-mcq"></div>
+
+      <div class="nav-section-label">Phần II · Đúng – Sai (16 ý)</div>
+      <div id="nav-tf" class="nav-tf-list"></div>
+
+      <div class="legend-row" id="sidebar-legend">
+        <span class="legend-item"><span class="legend-swatch" style="background: var(--bg-surface);"></span>Chưa làm</span>
+        <span class="legend-item"><span class="legend-swatch" style="background: var(--accent-soft); border-color: var(--accent-primary);"></span>Đã chọn</span>
+      </div>
+
+      <div class="sidebar-actions">
+        <button type="button" id="btn-submit-side" class="btn btn-primary">Nộp bài &amp; Chấm điểm</button>
+        <button type="button" id="btn-retry-side" class="btn btn-secondary" hidden>Làm lại đề này</button>
+        <a id="btn-next-side" href="index.html#lich-su-10" class="btn btn-ghost" hidden>Chuyển sang đề tiếp theo →</a>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Submit Confirmation Modal -->
+  <div id="confirm-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title" style="max-width: 520px;">
+      <div class="modal-header">
+        <h3 id="confirm-modal-title" class="modal-title">Xác nhận nộp bài</h3>
+        <button type="button" class="btn btn-ghost btn-sm" data-close-modal="confirm-modal" aria-label="Đóng hộp thoại">Đóng</button>
+      </div>
+      <div id="confirm-modal-body"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-secondary" data-close-modal="confirm-modal">Quay lại làm tiếp</button>
+        <button type="button" class="btn btn-primary" id="btn-confirm-submit">Chắc chắn nộp bài</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Matrix Modal -->
+  <div id="matrix-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="matrix-modal-title">
+      <div class="modal-header">
+        <h3 id="matrix-modal-title" class="modal-title">Ma trận đề kiểm tra (Phần Trắc nghiệm – 7,00 điểm)</h3>
+        <button type="button" class="btn btn-ghost btn-sm" data-close-modal="matrix-modal" aria-label="Đóng hộp thoại">Đóng</button>
+      </div>
+      <p style="margin: 0; font-size: 0.9rem; color: var(--text-secondary);">
+        Mỗi đề trong bộ 5 đề đều bám sát 100% ma trận Đề cương Cuối học kì I Lịch sử 10 (năm học 2026 – 2027), trừ Phần III Tự luận (3,0 điểm). Câu Đúng–Sai tính <strong>0,25đ/ý</strong>.
+      </p>
+      <div style="overflow-x: auto;">
+        <table class="matrix-table">
+          <thead>
+            <tr>
+              <th rowspan="2">Chủ đề / Bài</th>
+              <th colspan="3">Phần I: Nhiều lựa chọn (0,25đ/câu)</th>
+              <th colspan="3">Phần II: Đúng – Sai (0,25đ/ý)</th>
+              <th rowspan="2">Tổng điểm</th>
+            </tr>
+            <tr>
+              <th>Biết</th><th>Hiểu</th><th>VD</th>
+              <th>Biết</th><th>Hiểu</th><th>VD</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="text-left"><strong>Bài 3:</strong> Vai trò của Sử học</td>
+              <td>4</td><td>0</td><td>0</td>
+              <td>0</td><td>0</td><td>0</td>
+              <td><strong>1,00đ</strong></td>
+            </tr>
+            <tr>
+              <td class="text-left"><strong>Bài 4:</strong> Khái niệm văn minh. Một số nền văn minh phương Đông thời cổ – trung đại</td>
+              <td>2</td><td>2</td><td>0</td>
+              <td>1</td><td>1</td><td>2</td>
+              <td><strong>2,00đ</strong></td>
+            </tr>
+            <tr>
+              <td class="text-left"><strong>Bài 5:</strong> Một số nền văn minh phương Tây thời cổ – trung đại</td>
+              <td>2</td><td>2</td><td>0</td>
+              <td>3</td><td>3</td><td>6</td>
+              <td><strong>4,00đ</strong></td>
+            </tr>
+            <tr style="background: var(--bg-subtle); font-weight: 700;">
+              <td class="text-left">TỔNG CỘNG (Trắc nghiệm)</td>
+              <td>8 câu</td><td>4 câu</td><td>0</td>
+              <td>4 ý</td><td>4 ý</td><td>8 ý</td>
+              <td><strong>7,00đ</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary" data-close-modal="matrix-modal">Đã hiểu</button>
+      </div>
+    </div>
+  </div>
+
+  <script id="app-meta" type="application/json">
+{"subjectId":"lich-su-10","subjectName":"Lịch sử 10","storageKey":"ls10_kntt_hk1_exams_v2","durationSeconds":1800,"exams":[{"id":"de-1","number":1,"title":"Đề kiểm tra số 1","file":"de-1.html"},{"id":"de-2","number":2,"title":"Đề kiểm tra số 2","file":"de-2.html"},{"id":"de-3","number":3,"title":"Đề kiểm tra số 3","file":"de-3.html"},{"id":"de-4","number":4,"title":"Đề kiểm tra số 4","file":"de-4.html"},{"id":"de-5","number":5,"title":"Đề kiểm tra số 5","file":"de-5.html"}],"matrix":[{"lesson":"Bài 3","title":"Vai trò của Sử học","short":"Vai trò của Sử học","mcq":{"biet":4,"hieu":0,"vd":0},"tf":{"biet":0,"hieu":0,"vd":0},"essay":{"biet":0,"hieu":0,"vd":0},"maxScore":1},{"lesson":"Bài 4","title":"Khái niệm văn minh. Một số nền văn minh phương Đông thời cổ – trung đại","short":"Văn minh phương Đông","mcq":{"biet":2,"hieu":2,"vd":0},"tf":{"biet":1,"hieu":1,"vd":2},"essay":{"biet":0,"hieu":0,"vd":0},"maxScore":2},{"lesson":"Bài 5","title":"Một số nền văn minh phương Tây thời cổ – trung đại","short":"Văn minh phương Tây","mcq":{"biet":2,"hieu":2,"vd":0},"tf":{"biet":3,"hieu":3,"vd":6},"essay":{"biet":0,"hieu":0,"vd":0},"maxScore":4}]}
+  </script>
+  <script id="exam-data" type="application/json">
+{"id":"de-5","subjectId":"lich-su-10","number":5,"title":"Đề kiểm tra số 5","file":"de-5.html","focus":"Toán học & Vật lí ứng dụng Hy Lạp; Hạ tầng đô thị La Mã; Khoa học thực nghiệm Ga-li-lê; Tư tưởng giáo dục Nho gia","mcq":[{"id":"5-mcq-1","lesson":"Bài 3","level":"Biết","question":"Đối tượng của công tác bảo tồn di sản hiện nay bao gồm những nhóm di sản chủ yếu nào sau đây?","options":["Chỉ bao gồm các công trình cung điện xây dựng từ thế kỉ XX trở lại đây.","Di sản văn hóa vật thể, di sản văn hóa phi vật thể và di sản thiên nhiên.","Chỉ bao gồm các tài liệu giấy lưu trữ trong các trường đại học.","Chỉ bao gồm các công trình giao thông hiện đại và khu công nghiệp."],"answer":1,"explanation":"Theo Bài 3 (SGK Lịch sử 10 – Kết nối tri thức), di sản cần được bảo tồn gồm di sản văn hóa (vật thể và phi vật thể) và di sản thiên nhiên."},{"id":"5-mcq-2","lesson":"Bài 3","level":"Biết","question":"Kết quả nghiên cứu của ngành Sử học có vai trò trực tiếp nào sau đây đối với việc xếp hạng và ghi danh di sản văn hóa?","options":["Quyết định mức thuế xuất nhập khẩu của địa phương có di sản.","Tự động tạo ra các công trình kiến trúc cổ mới cho ngành du lịch.","Thay thế hoàn toàn các quy định pháp luật về xây dựng đô thị.","Cung cấp căn cứ khoa học xác đáng để lập hồ sơ xếp hạng di sản quốc gia và quốc tế."],"answer":3,"explanation":"Sử học nghiên cứu, giám định và khẳng định giá trị lịch sử – văn hóa của di sản, cung cấp luận cứ khoa học để lập hồ sơ công nhận di sản cấp quốc gia hoặc UNESCO."},{"id":"5-mcq-3","lesson":"Bài 3","level":"Biết","question":"Mối quan hệ giữa Sử học và ngành Du lịch trong đời sống xã hội hiện đại là mối quan hệ như thế nào?","options":["Tương tác hai chiều, hỗ trợ và thúc đẩy lẫn nhau cùng phát triển bền vững.","Đối lập trực tiếp vì phát triển du lịch luôn phá hủy mọi nguồn sử liệu.","Hoàn toàn tách rời, không có bất kì sự liên kết hay tác động qua lại nào.","Một chiều khi Sử học hoàn toàn phụ thuộc vào quảng cáo thương mại."],"answer":0,"explanation":"Sử học và Du lịch có mối quan hệ gắn bó, tác động qua lại: Sử học cung cấp tri thức xây dựng sản phẩm du lịch; Du lịch quảng bá lịch sử và tạo nguồn lực cho nghiên cứu, bảo tồn."},{"id":"5-mcq-4","lesson":"Bài 3","level":"Biết","question":"Công tác bảo tồn và phát huy giá trị di sản văn hóa là trách nhiệm của chủ thể nào sau đây?","options":["Chỉ riêng đội ngũ các nhà khảo cổ học làm việc tại bảo tàng trung ương.","Chỉ riêng các doanh nghiệp kinh doanh dịch vụ lữ hành quốc tế.","Của nhà nước, các nhà khoa học cùng toàn thể cộng đồng, người dân và thế hệ trẻ.","Chỉ riêng chính quyền địa phương nơi có di tích được UNESCO công nhận."],"answer":2,"explanation":"Bảo tồn và phát huy giá trị di sản là trách nhiệm chung của toàn xã hội, bao gồm cơ quan quản lí nhà nước, giới chuyên môn, cộng đồng địa phương, du khách và học sinh."},{"id":"5-mcq-5","lesson":"Bài 4","level":"Biết","question":"Công trình kiến trúc phòng thủ đồ sộ bậc nhất của nền văn minh Trung Hoa cổ – trung đại được xây dựng qua nhiều triều đại ở biên giới phía Bắc là","options":["Đền tháp Bô-rô-bu-đua.","Khu đền Ăng-co Vát.","Vườn treo Ba-bi-lon.","Vạn Lí Trường Thành."],"answer":3,"explanation":"Vạn Lí Trường Thành là công trình kiến trúc quân sự phòng thủ vĩ đại dài hàng nghìn ki-lô-mét của nền văn minh Trung Hoa cổ – trung đại."},{"id":"5-mcq-6","lesson":"Bài 4","level":"Biết","question":"Hai hệ thống chữ viết cổ tiêu biểu của nền văn minh Ấn Độ thời cổ đại là","options":["Chữ Bra-mi và chữ Phạn (San-xkrít).","Chữ Giáp cốt và chữ Kim văn.","Chữ tượng hình trên pa-pi-rút và chữ La-tinh.","Chữ hình nêm và bảng chữ cái Phê-ni-xi."],"answer":0,"explanation":"Cư dân Ấn Độ cổ đại sáng tạo ra chữ viết sớm như chữ Bra-mi và hoàn thiện chữ Phạn (San-xkrít), trở thành nền tảng cho nhiều hệ chữ viết ở Ấn Độ và Đông Nam Á."},{"id":"5-mcq-7","lesson":"Bài 4","level":"Hiểu","question":"Vì sao các nền văn minh phương Đông cổ đại (Ai Cập, Ấn Độ, Trung Hoa) đều sớm đạt được nhiều thành tựu về thiên văn học và lịch pháp?","options":["Do yêu cầu định vị cho các đội tàu buôn vượt Đại Tây Dương sang châu Mĩ.","Do các nhà nước cổ đại sớm chế tạo được kính thiên văn phóng đại cỡ lớn.","Do nhu cầu thực tiễn của sản xuất nông nghiệp ven sông cần nắm vững quy luật mùa vụ và mực nước.","Do cư dân phương Đông không làm nông nghiệp mà chỉ tập trung nghiên cứu vũ trụ."],"answer":2,"explanation":"Kinh tế chủ đạo của các nền văn minh phương Đông cổ đại là nông nghiệp ven các dòng sông lớn, đòi hỏi phải quan sát bầu trời, tính toán thời tiết, mùa vụ và chu kì nước lũ."},{"id":"5-mcq-8","lesson":"Bài 4","level":"Hiểu","question":"Giá trị nhân văn tiến bộ nổi bật của Phật giáo thời kì đầu khi mới ra đời ở Ấn Độ cổ đại là gì?","options":["Ủng hộ tuyệt đối sự phân biệt khắt khe giữa các đẳng cấp trong xã hội.","Phản đối chế độ đẳng cấp khắc nghiệt, đề cao sự bình đẳng và lòng từ bi giữa con người.","Chỉ cho phép tầng lớp tăng lữ quý tộc được tiếp cận tri thức và tu hành.","Khuyến khích các vương quốc tiến hành chiến tranh mở rộng lãnh thổ."],"answer":1,"explanation":"Ra đời vào khoảng thế kỉ VI TCN ở Ấn Độ, Phật giáo phản đối chế độ đẳng cấp Vác-na bất công, chủ trương mọi người đều bình đẳng, khuyên con người sống từ bi, hướng thiện."},{"id":"5-mcq-9","lesson":"Bài 5","level":"Biết","question":"Định lí nổi tiếng về mối quan hệ giữa độ dài ba cạnh của một tam giác vuông trong toán học Hy Lạp cổ đại gắn liền với nhà bác học nào sau đây?","options":["Hi-pô-crát.","Hê-rô-đốt.","Pi-ta-go.","Sô-phô-clơ."],"answer":2,"explanation":"Pi-ta-go (Pythagoras, thế kỉ VI TCN) là nhà toán học, triết học nổi tiếng của Hy Lạp cổ đại, gắn liền với định lí Pi-ta-go trong hình học phẳng."},{"id":"5-mcq-10","lesson":"Bài 5","level":"Biết","question":"Tiểu thuyết Đôn Ki-hô-tê châm biếm sâu sắc tầng lớp hiệp sĩ phong kiến lỗi thời trong phong trào Văn hóa Phục hưng là tác phẩm của nhà văn nào?","options":["Mi-ghen đơ Xéc-van-tét.","Đan-tê A-li-ghi-ê-ri.","Uy-li-am Sếch-xpia.","Lê-ô-na đờ Vanh-xi."],"answer":0,"explanation":"Mi-ghen đơ Xéc-van-tét (Miguel de Cervantes) là nhà văn kiệt xuất người Tây Ban Nha thời Phục hưng, tác giả tiểu thuyết bất hủ Đôn Ki-hô-tê."},{"id":"5-mcq-11","lesson":"Bài 5","level":"Hiểu","question":"Điều kiện tự nhiên nào đã tạo thuận lợi nổi bật giúp văn minh Hy Lạp – La Mã cổ đại sớm phát triển mạnh thương mại hàng hải và giao lưu văn hóa?","options":["Địa hình hoàn toàn là đồng bằng phù sa rộng lớn khép kín sâu trong lục địa.","Vị trí nằm ven Địa Trung Hải với đường bờ biển dài, nhiều vũng vịnh và hải cảng tự nhiên.","Nằm cách biệt giữa sa mạc khô cằn, không tiếp giáp với bất kì vùng biển nào.","Sở hữu mạng lưới sông băng dày đặc thuận lợi cho chăn nuôi du mục quanh năm."],"answer":1,"explanation":"Địa hình ven Địa Trung Hải với nhiều đảo, vũng vịnh và hải cảng tự nhiên đã thúc đẩy cư dân Hy Lạp – La Mã sớm phát triển hàng hải, thương mại biển và tiếp thu tinh hoa văn minh phương Đông."},{"id":"5-mcq-12","lesson":"Bài 5","level":"Hiểu","question":"Ý nghĩa lịch sử sâu sắc nhất của phong trào Văn hóa Phục hưng (thế kỉ XIV – XVII) đối với tiến trình phát triển của văn minh nhân loại là gì?","options":["Khôi phục hoàn toàn quyền lực chính trị tuyệt đối của các thành bang cổ đại.","Chấm dứt mọi hoạt động sáng tác nghệ thuật và nghiên cứu triết học ở châu Âu.","Củng cố địa vị độc tôn của hệ tư tưởng thần học trung cổ thêm nhiều thế kỉ.","Giải phóng tư tưởng con người khỏi sự kìm hãm phong kiến, mở đường cho khoa học và văn hóa cận đại."],"answer":3,"explanation":"Phong trào Văn hóa Phục hưng đã giáng đòn mạnh vào hệ tư tưởng phong kiến và thần học giáo điều, giải phóng trí tuệ con người và mở đường cho sự phát triển rực rỡ của văn minh Tây Âu cận đại."}],"tf":[{"id":"5-tf-1","lesson":"Bài 5","quote":"“Vào khoảng năm 300 TCN, Ơ-clít đã biên soạn bộ sách Cơ sở gồm 13 quyển, hệ thống hóa toàn bộ tri thức hình học thành các tiên đề và định lí chứng minh chặt chẽ. Tiếp nối truyền thống đó, Ác-si-mét xứ Xi-ra-cu-dơ không chỉ tìm ra nguyên lí lực đẩy chất lỏng và tính gần đúng số Pi mà còn nổi tiếng với câu nói: Hãy cho tôi một điểm tựa, tôi sẽ nhấc bổng Trái Đất lên, đồng thời chế tạo nhiều thiết bị cơ học giúp bảo vệ quê hương.”","source":"(Lược trích theo Plu-tác [Plutarch], Tiểu sử các danh nhân [Parallel Lives], thế kỉ I – II và Vũ Dương Ninh [Chủ biên], Lịch sử văn minh thế giới)","statements":[{"key":"a","level":"Biết","text":"Bộ sách Cơ sở (Elements) gồm 13 quyển của Ơ-clít là công trình đặt nền tảng hệ thống cho môn hình học thời Hy Lạp cổ đại.","answer":true,"explanation":"Đúng. Đoạn tư liệu nêu rõ Ơ-clít biên soạn bộ Cơ sở gồm 13 quyển vào khoảng năm 300 TCN, hệ thống hóa hình học thành các tiên đề và định lí chặt chẽ."},{"key":"b","level":"Hiểu","text":"Thành tựu của Ác-si-mét cho thấy khoa học Hy Lạp cổ đại đã biết kết hợp nghiên cứu lí thuyết toán – vật lí với chế tạo thiết bị ứng dụng vào thực tiễn.","answer":true,"explanation":"Đúng. Ác-si-mét vừa nghiên cứu lí thuyết (nguyên lí lực đẩy, số Pi, đòn bẩy) vừa sáng chế máy móc cơ học phục vụ sản xuất và phòng thủ thành Xi-ra-cu-dơ."},{"key":"c","level":"Vận dụng","text":"Hệ thống hình học do Ơ-clít biên soạn cách đây hơn hai nghìn năm đã bị bác bỏ hoàn toàn và không còn xuất hiện trong chương trình toán phổ thông hiện nay.","answer":false,"explanation":"Sai. Hình học Ơ-clít (hình học phẳng và không gian cơ bản) vẫn là nền tảng cốt lõi được giảng dạy rộng rãi trong chương trình toán phổ thông trên toàn thế giới."},{"key":"d","level":"Vận dụng","text":"Nguyên lí đòn bẩy và lực đẩy chất lỏng do Ác-si-mét phát hiện vẫn là cơ sở khoa học quen thuộc trong kĩ thuật cơ khí, đóng tàu và đời sống hằng ngày hiện đại.","answer":true,"explanation":"Đúng. Các định luật về lực đẩy Ác-si-mét và đòn bẩy vẫn được ứng dụng trực tiếp trong thiết kế tàu thủy, tàu ngầm, cần cẩu và nhiều công cụ cơ khí ngày nay."}]},{"id":"5-tf-2","lesson":"Bài 5","quote":"“Với những công trình vĩ đại và thiết thực như hệ thống cầu dẫn nước cung cấp nước sạch mỗi ngày cho hàng chục vạn cư dân thành Rô-ma, bạn hãy thử so sánh chúng với những kim tự tháp đồ sộ nhưng chỉ dùng làm lăng mộ. Cùng với mạng lưới đường lát đá bền vững dài hàng vạn ki-lô-mét nối liền các tỉnh, hệ thống hạ tầng ấy đã làm nên sức mạnh quản lí và câu ngạn ngữ nổi tiếng: Mọi con đường đều dẫn tới thành Rô-ma.”","source":"(Lược trích Xếch-tút Giu-li-út Phrôn-ti-nút [Frontinus], Bàn về hệ thống dẫn nước thành Rô-ma [De Aquaeductu], thế kỉ I)","statements":[{"key":"a","level":"Biết","text":"Người La Mã cổ đại nổi tiếng với việc xây dựng hệ thống cầu dẫn nước phục vụ đô thị và mạng lưới đường lát đá nối liền các tỉnh của đế chế.","answer":true,"explanation":"Đúng. Đoạn tư liệu của Phrôn-ti-nút nhấn mạnh hai thành tựu hạ tầng tiêu biểu của La Mã cổ đại là hệ thống cầu dẫn nước (aqueduct) và mạng lưới đường lát đá rộng khắp."},{"key":"b","level":"Hiểu","text":"Quan điểm của Phrôn-ti-nút phản ánh đặc trưng nổi bật của kiến trúc – kĩ thuật La Mã cổ đại là đề cao tính thực dụng và phục vụ đời sống công cộng.","answer":true,"explanation":"Đúng. Phrôn-ti-nút tự hào nhấn mạnh tính thiết thực của cầu dẫn nước phục vụ hàng chục vạn cư dân so với những công trình chỉ mang ý nghĩa lăng mộ."},{"key":"c","level":"Vận dụng","text":"Mạng lưới đường lát đá rộng khắp của La Mã cổ đại chỉ có tác dụng quân sự chứ không góp phần thúc đẩy giao lưu thương mại và văn hóa giữa các vùng trong đế chế.","answer":false,"explanation":"Sai. Tuy ban đầu phục vụ hành quân và quản lí hành chính, mạng lưới đường La Mã đã trở thành huyết mạch giao thương, truyền bá ngôn ngữ La-tinh, luật pháp và văn hóa khắp Địa Trung Hải."},{"key":"d","level":"Vận dụng","text":"Kinh nghiệm xây dựng hệ thống cấp nước sạch và giao thông đồng bộ của người La Mã cổ đại gợi ra bài học quan trọng về vai trò của hạ tầng công cộng trong quy hoạch đô thị bền vững ngày nay.","answer":true,"explanation":"Đúng. Việc chú trọng cấp nước, vệ sinh đô thị và kết nối giao thông đồng bộ của người La Mã cổ đại vẫn là bài học nền tảng cho quản trị và quy hoạch đô thị hiện đại."}]},{"id":"5-tf-3","lesson":"Bài 5","quote":"“Nhờ chiếc kính thiên văn do chính tay tôi mài thấu kính và lắp ráp, hướng lên bầu trời đêm năm 1609, tôi đã tận mắt thấy bề mặt Mặt Trăng không hề nhẵn bóng hoàn hảo như quan niệm cổ xưa mà gồ ghề núi non và thung lũng giống như Trái Đất. Quan trọng hơn, tôi phát hiện bốn ngôi sao nhỏ chuyển động đều đặn quanh Sao Mộc, chứng tỏ không phải mọi thiên thể trong vũ trụ đều quay quanh Trái Đất.”","source":"(Lược trích Ga-li-lê-ô Ga-li-lê [Galileo Galilei], Sứ giả của các vì sao [Sidereus Nuncius], xuất bản tại Vơ-ni-dơ năm 1610)","statements":[{"key":"a","level":"Biết","text":"Trong tác phẩm Sứ giả của các vì sao (1610), Ga-li-lê khẳng định bề mặt Mặt Trăng hoàn toàn nhẵn bóng đúng như quan niệm cổ xưa của Giáo hội.","answer":false,"explanation":"Sai. Ga-li-lê ghi nhận trực tiếp rằng bề mặt Mặt Trăng gồ ghề núi non và thung lũng giống như Trái Đất, bác bỏ quan niệm cổ xưa cho rằng các thiên thể nhẵn bóng hoàn hảo."},{"key":"b","level":"Hiểu","text":"Phát hiện bốn vệ tinh quay quanh Sao Mộc của Ga-li-lê đã cung cấp bằng chứng thực nghiệm bác bỏ quan niệm mọi thiên thể đều quay quanh Trái Đất.","answer":true,"explanation":"Đúng. Quan sát thực tế bốn vệ tinh quay quanh Sao Mộc là đòn giáng mạnh vào thuyết Địa tâm và củng cố trực tiếp thuyết Nhật tâm của Cô-péc-ních."},{"key":"c","level":"Vận dụng","text":"Việc Ga-li-lê tự chế tạo công cụ quan sát và kiểm chứng giả thuyết bằng thực nghiệm đánh dấu bước ngoặt mở đầu cho phương pháp khoa học thực nghiệm hiện đại.","answer":true,"explanation":"Đúng. Ga-li-lê được tôn vinh là người đặt nền móng cho khoa học thực nghiệm hiện đại nhờ kết hợp quan sát bằng thiết bị đo đạc, thí nghiệm và phân tích toán học."},{"key":"d","level":"Vận dụng","text":"Ngay sau khi công bố cuốn Sứ giả của các vì sao năm 1610, thuyết Nhật tâm của Ga-li-lê đã lập tức được Tòa án Dị giáo chấp thuận hoàn toàn mà không gặp bất kì sự cản trở nào.","answer":false,"explanation":"Sai. Ngược lại, năm 1633 Ga-li-lê bị Tòa án Dị giáo xét xử, buộc phải rút lại quan điểm và chịu quản thúc tại gia đến cuối đời vì dám bảo vệ chân lí khoa học."}]},{"id":"5-tf-4","lesson":"Bài 4","quote":"“Học mà thường xuyên ôn tập thì chẳng vui lắm sao!... Dạy học không phân biệt sang hèn, giàu nghèo (Hữu giáo vô loại)... Học mà không suy nghĩ thì mờ tối, suy nghĩ mà không học thì nguy hiểm... Biết thì nói là biết, không biết thì nói là không biết, ấy mới thực là người hiểu biết.”","source":"(Trích Luận ngữ [Analects] – ghi chép lời dạy của Khổng Tử, thế kỉ VI – V TCN, nền văn minh Trung Hoa cổ đại)","statements":[{"key":"a","level":"Biết","text":"Những lời dạy trong đoạn trích thuộc tác phẩm Luận ngữ, phản ánh tư tưởng giáo dục của Khổng Tử thời Trung Hoa cổ đại.","answer":true,"explanation":"Đúng. Luận ngữ là bộ sách kinh điển do học trò của Khổng Tử biên soạn, ghi lại những tư tưởng cốt lõi của Nho gia về đạo đức, xã hội và giáo dục."},{"key":"b","level":"Hiểu","text":"Tư tưởng “Hữu giáo vô loại” trong đoạn trích chủ trương chỉ dạy học cho tầng lớp quý tộc mà không cho phép người bình dân đi học.","answer":false,"explanation":"Sai. “Hữu giáo vô loại” nghĩa là việc giáo dục không phân biệt giai cấp, sang hèn hay giàu nghèo — đây là quan điểm giáo dục tiến bộ của Khổng Tử thời cổ đại."},{"key":"c","level":"Vận dụng","text":"Lời dạy “Học mà không suy nghĩ thì mờ tối, suy nghĩ mà không học thì nguy hiểm” nhấn mạnh sự kết hợp hài hòa giữa tiếp thu tri thức với tư duy độc lập, vẫn rất hữu ích với học sinh ngày nay.","answer":true,"explanation":"Đúng. Trong học tập hiện đại, nếu chỉ học thuộc lòng mà không tư duy sẽ không hiểu bản chất, còn nếu suy đoán thiếu kiến thức nền tảng sẽ dễ sai lệch."},{"key":"d","level":"Vận dụng","text":"Những giá trị tích cực trong tư tưởng giáo dục Nho gia như tinh thần hiếu học, tôn sư trọng đạo đã góp phần bồi đắp truyền thống văn hóa giáo dục lâu đời ở Việt Nam và khu vực Đông Á.","answer":true,"explanation":"Đúng. Bên cạnh những hạn chế lịch sử của lễ giáo phong kiến, tinh thần hiếu học, trọng hiền tài và tôn sư trọng đạo của Nho gia đã để lại ảnh hưởng tích cực bền vững tại Việt Nam và Đông Á."}]}]}
+  </script>
+  <script src="assets/exam.js" defer></script>
+</body>
+</html>

@@ -1,85 +1,461 @@
 {
-  "schemaVersion": "1.0",
-  "appId": "ls10-kntt-hk1",
-  "title": "Bộ 3 Đề Kiểm Tra Cuối Học Kì I – Lịch Sử 10",
-  "subtitle": "SGK Kết nối tri thức với cuộc sống · Phần Trắc nghiệm (7,0 điểm – không gồm tự luận)",
+  "schemaVersion": "2.0",
+  "appId": "on-tap-lop-10-kntt",
+  "title": "Cổng ôn tập lớp 10 – Kết nối tri thức",
+  "subtitle": "Lịch sử 10 (Cuối học kì I) · Tin học 10 (Giữa học kì I) · Thi thử có đồng hồ, chấm điểm tức thì",
   "academicYear": "2026 – 2027",
   "mode": "mock-exam-only",
-  "durationSeconds": 1800,
-  "scoring": {
-    "maxScore": 7.0,
-    "referenceScale": 10.0,
-    "part1": {
-      "count": 12,
-      "pointsPerQuestion": 0.25,
-      "maxScore": 3.0
+  "defaultSubject": "lich-su-10",
+  "subjects": [
+    {
+      "id": "lich-su-10",
+      "name": "Lịch sử 10",
+      "shortName": "Lịch sử",
+      "icon": "landmark",
+      "examType": "Cuối học kì I",
+      "title": "Bộ 5 Đề Kiểm Tra Cuối Học Kì I – Lịch Sử 10",
+      "subtitle": "SGK Kết nối tri thức với cuộc sống · Phần Trắc nghiệm (7,0 điểm – không gồm tự luận)",
+      "storageKey": "ls10_kntt_hk1_exams_v2",
+      "durationSeconds": 1800,
+      "hasEssay": false,
+      "highlights": [
+        {
+          "icon": "clock",
+          "strong": "30 phút",
+          "text": "/ đề · Đồng hồ luôn bám màn hình khi cuộn"
+        },
+        {
+          "icon": "file",
+          "strong": "12 câu MCQ (3,0đ) + 4 câu Đúng–Sai",
+          "text": "tư liệu ngoài SGK (4,0đ)"
+        },
+        {
+          "icon": "check",
+          "strong": "Chấm điểm tức thì 0,25đ/ý",
+          "text": "· Đáp án & giải thích chi tiết"
+        }
+      ],
+      "scoring": {
+        "maxScore": 7,
+        "objectiveMaxScore": 7,
+        "referenceScale": 10,
+        "part1": {
+          "count": 12,
+          "pointsPerQuestion": 0.25,
+          "maxScore": 3
+        },
+        "part2": {
+          "count": 4,
+          "statementsPerQuestion": 4,
+          "pointsPerStatement": 0.25,
+          "maxScore": 4
+        }
+      },
+      "matrixTitle": "Ma trận đề kiểm tra chuẩn (Phần Trắc nghiệm – 7,00 điểm)",
+      "matrixNote": "Cả 5 đề đều bám sát ma trận Đề cương Cuối học kì I Lịch sử 10 (trừ Phần III Tự luận 3,0đ). Toàn bộ 20 đoạn tư liệu Phần II Đúng – Sai sử dụng sử liệu, chuyên khảo và văn kiện lịch sử ngoài SGK; mỗi ý đúng tính 0,25 điểm.",
+      "matrix": [
+        {
+          "lesson": "Bài 3",
+          "title": "Vai trò của Sử học",
+          "short": "Vai trò của Sử học",
+          "mcq": {
+            "biet": 4,
+            "hieu": 0,
+            "vd": 0
+          },
+          "tf": {
+            "biet": 0,
+            "hieu": 0,
+            "vd": 0
+          },
+          "essay": {
+            "biet": 0,
+            "hieu": 0,
+            "vd": 0
+          },
+          "maxScore": 1
+        },
+        {
+          "lesson": "Bài 4",
+          "title": "Khái niệm văn minh. Một số nền văn minh phương Đông thời cổ – trung đại",
+          "short": "Văn minh phương Đông",
+          "mcq": {
+            "biet": 2,
+            "hieu": 2,
+            "vd": 0
+          },
+          "tf": {
+            "biet": 1,
+            "hieu": 1,
+            "vd": 2
+          },
+          "essay": {
+            "biet": 0,
+            "hieu": 0,
+            "vd": 0
+          },
+          "maxScore": 2
+        },
+        {
+          "lesson": "Bài 5",
+          "title": "Một số nền văn minh phương Tây thời cổ – trung đại",
+          "short": "Văn minh phương Tây",
+          "mcq": {
+            "biet": 2,
+            "hieu": 2,
+            "vd": 0
+          },
+          "tf": {
+            "biet": 3,
+            "hieu": 3,
+            "vd": 6
+          },
+          "essay": {
+            "biet": 0,
+            "hieu": 0,
+            "vd": 0
+          },
+          "maxScore": 4
+        }
+      ],
+      "exams": [
+        {
+          "id": "de-1",
+          "number": 1,
+          "title": "Đề kiểm tra số 1",
+          "file": "de-1.html",
+          "focus": "Chữ viết & Lịch pháp, Y học Hy Lạp – La Mã; Tư tưởng Phục hưng; Văn minh Ai Cập cổ đại",
+          "mcqCount": 12,
+          "tfCount": 4,
+          "essayCount": 0,
+          "statementCount": 28,
+          "maxScore": 7,
+          "outsideTextbookSources": true
+        },
+        {
+          "id": "de-2",
+          "number": 2,
+          "title": "Đề kiểm tra số 2",
+          "file": "de-2.html",
+          "focus": "Luật pháp & Kiến trúc La Mã; Cách mạng thiên văn Phục hưng; Văn minh Ấn Độ cổ – trung đại",
+          "mcqCount": 12,
+          "tfCount": 4,
+          "essayCount": 0,
+          "statementCount": 28,
+          "maxScore": 7,
+          "outsideTextbookSources": true
+        },
+        {
+          "id": "de-3",
+          "number": 3,
+          "title": "Đề kiểm tra số 3",
+          "file": "de-3.html",
+          "focus": "Sử học duy lí & Đại hội Ô-lim-píc Hy Lạp; Nghệ thuật Phục hưng; Tứ đại phát minh Trung Hoa",
+          "mcqCount": 12,
+          "tfCount": 4,
+          "essayCount": 0,
+          "statementCount": 28,
+          "maxScore": 7,
+          "outsideTextbookSources": true
+        },
+        {
+          "id": "de-4",
+          "number": 4,
+          "title": "Đề kiểm tra số 4",
+          "file": "de-4.html",
+          "focus": "Triết học duy lí & Kịch nghệ Hy Lạp; Văn học nhân văn Phục hưng; Giao lưu văn minh Ấn Độ – Đông Nam Á",
+          "mcqCount": 12,
+          "tfCount": 4,
+          "essayCount": 0,
+          "statementCount": 28,
+          "maxScore": 7,
+          "outsideTextbookSources": true
+        },
+        {
+          "id": "de-5",
+          "number": 5,
+          "title": "Đề kiểm tra số 5",
+          "file": "de-5.html",
+          "focus": "Toán học & Vật lí ứng dụng Hy Lạp; Hạ tầng đô thị La Mã; Khoa học thực nghiệm Ga-li-lê; Tư tưởng giáo dục Nho gia",
+          "mcqCount": 12,
+          "tfCount": 4,
+          "essayCount": 0,
+          "statementCount": 28,
+          "maxScore": 7,
+          "outsideTextbookSources": true
+        }
+      ]
     },
-    "part2": {
-      "count": 4,
-      "statementsPerQuestion": 4,
-      "pointsPerStatement": 0.25,
-      "maxScore": 4.0
-    }
-  },
-  "matrix": [
     {
-      "lesson": "Bài 3",
-      "title": "Vai trò của Sử học",
-      "mcq": { "biet": 4, "hieu": 0, "vd": 0 },
-      "tf": { "biet": 0, "hieu": 0, "vd": 0 },
-      "maxScore": 1.0
-    },
-    {
-      "lesson": "Bài 4",
-      "title": "Khái niệm văn minh. Một số nền văn minh phương Đông thời cổ – trung đại",
-      "mcq": { "biet": 2, "hieu": 2, "vd": 0 },
-      "tf": { "biet": 1, "hieu": 1, "vd": 2 },
-      "maxScore": 2.0
-    },
-    {
-      "lesson": "Bài 5",
-      "title": "Một số nền văn minh phương Tây thời cổ – trung đại",
-      "mcq": { "biet": 2, "hieu": 2, "vd": 0 },
-      "tf": { "biet": 3, "hieu": 3, "vd": 6 },
-      "maxScore": 4.0
-    }
-  ],
-  "exams": [
-    {
-      "id": "de-1",
-      "number": 1,
-      "title": "Đề kiểm tra số 1",
-      "file": "de-1.html",
-      "focus": "Chữ viết & Lịch pháp, Y học Hy Lạp – La Mã; Tư tưởng Phục hưng; Văn minh Ai Cập cổ đại",
-      "mcqCount": 12,
-      "tfCount": 4,
-      "statementCount": 28,
-      "maxScore": 7.0,
-      "outsideTextbookSources": true
-    },
-    {
-      "id": "de-2",
-      "number": 2,
-      "title": "Đề kiểm tra số 2",
-      "file": "de-2.html",
-      "focus": "Luật pháp & Kiến trúc La Mã; Cách mạng thiên văn Phục hưng; Văn minh Ấn Độ cổ – trung đại",
-      "mcqCount": 12,
-      "tfCount": 4,
-      "statementCount": 28,
-      "maxScore": 7.0,
-      "outsideTextbookSources": true
-    },
-    {
-      "id": "de-3",
-      "number": 3,
-      "title": "Đề kiểm tra số 3",
-      "file": "de-3.html",
-      "focus": "Sử học duy lí & Đại hội Ô-lim-píc Hy Lạp; Nghệ thuật Phục hưng; Tứ đại phát minh Trung Hoa",
-      "mcqCount": 12,
-      "tfCount": 4,
-      "statementCount": 28,
-      "maxScore": 7.0,
-      "outsideTextbookSources": true
+      "id": "tin-hoc-10",
+      "name": "Tin học 10",
+      "shortName": "Tin học",
+      "icon": "monitor",
+      "examType": "Giữa học kì I",
+      "title": "Bộ 5 Đề Kiểm Tra Giữa Học Kì I – Tin Học 10",
+      "subtitle": "SGK Kết nối tri thức với cuộc sống · Trắc nghiệm 7,0 điểm + Tự luận 3,0 điểm (thang 10)",
+      "storageKey": "tin10_kntt_gk1_exams_v1",
+      "durationSeconds": 2700,
+      "hasEssay": true,
+      "highlights": [
+        {
+          "icon": "clock",
+          "strong": "45 phút",
+          "text": "/ đề · Đồng hồ luôn bám màn hình khi cuộn"
+        },
+        {
+          "icon": "file",
+          "strong": "12 MCQ (3,0đ) + 4 Đúng–Sai (4,0đ) + 3 Tự luận (3,0đ)",
+          "text": "· thang 10 điểm"
+        },
+        {
+          "icon": "pen",
+          "strong": "Tự luận có khung làm bài",
+          "text": "· Đáp án mẫu & biểu điểm 4 ý × 0,25đ để tự chấm"
+        }
+      ],
+      "scoring": {
+        "maxScore": 10,
+        "objectiveMaxScore": 7,
+        "referenceScale": 10,
+        "part1": {
+          "count": 12,
+          "pointsPerQuestion": 0.25,
+          "maxScore": 3
+        },
+        "part2": {
+          "count": 4,
+          "statementsPerQuestion": 4,
+          "pointsPerStatement": 0.25,
+          "maxScore": 4
+        },
+        "part3": {
+          "count": 3,
+          "pointsPerQuestion": 1,
+          "rubricItemsPerQuestion": 4,
+          "pointsPerRubricItem": 0.25,
+          "maxScore": 3,
+          "grading": "self-assessed-rubric"
+        }
+      },
+      "matrixTitle": "Ma trận đề Kiểm tra Giữa kì I Tin học 10 (10,00 điểm)",
+      "matrixNote": "Cả 5 đề bám sát Ma trận & Bản đặc tả Kiểm tra Giữa học kì I Tin học 10 (THPT Chuyên Bình Long, năm học 2026 – 2027): Phần I 12 câu (4 Biết – 4 Hiểu – 4 Vận dụng), Phần II 4 câu × 4 ý (mỗi câu 2 Biết – 1 Hiểu – 1 Vận dụng), Phần III 3 câu Tự luận × 1,0 điểm.",
+      "matrix": [
+        {
+          "lesson": "Bài 1",
+          "title": "Thông tin và xử lí thông tin",
+          "short": "Thông tin và xử lí thông tin",
+          "mcq": {
+            "biet": 1,
+            "hieu": 0,
+            "vd": 1
+          },
+          "tf": {
+            "biet": 2,
+            "hieu": 1,
+            "vd": 1
+          },
+          "essay": {
+            "biet": 0,
+            "hieu": 0,
+            "vd": 0
+          },
+          "maxScore": 1.5
+        },
+        {
+          "lesson": "Bài 2",
+          "title": "Vai trò của thiết bị thông minh và tin học đối với xã hội",
+          "short": "Thiết bị thông minh & tin học",
+          "mcq": {
+            "biet": 1,
+            "hieu": 0,
+            "vd": 1
+          },
+          "tf": {
+            "biet": 0,
+            "hieu": 0,
+            "vd": 0
+          },
+          "essay": {
+            "biet": 0,
+            "hieu": 1,
+            "vd": 0
+          },
+          "maxScore": 1.5
+        },
+        {
+          "lesson": "Bài 7",
+          "title": "Thực hành sử dụng thiết bị số thông dụng",
+          "short": "Thiết bị số thông dụng",
+          "mcq": {
+            "biet": 1,
+            "hieu": 1,
+            "vd": 1
+          },
+          "tf": {
+            "biet": 0,
+            "hieu": 0,
+            "vd": 0
+          },
+          "essay": {
+            "biet": 0,
+            "hieu": 0,
+            "vd": 0
+          },
+          "maxScore": 0.75
+        },
+        {
+          "lesson": "Bài 8",
+          "title": "Mạng máy tính trong cuộc sống hiện đại",
+          "short": "Mạng máy tính",
+          "mcq": {
+            "biet": 0,
+            "hieu": 1,
+            "vd": 0
+          },
+          "tf": {
+            "biet": 2,
+            "hieu": 1,
+            "vd": 1
+          },
+          "essay": {
+            "biet": 1,
+            "hieu": 0,
+            "vd": 0
+          },
+          "maxScore": 2.25
+        },
+        {
+          "lesson": "Bài 9",
+          "title": "An toàn trên không gian mạng",
+          "short": "An toàn trên không gian mạng",
+          "mcq": {
+            "biet": 1,
+            "hieu": 1,
+            "vd": 0
+          },
+          "tf": {
+            "biet": 2,
+            "hieu": 1,
+            "vd": 1
+          },
+          "essay": {
+            "biet": 0,
+            "hieu": 0,
+            "vd": 1
+          },
+          "maxScore": 2.5
+        },
+        {
+          "lesson": "Bài 10",
+          "title": "Thực hành khai thác tài nguyên trên Internet",
+          "short": "Khai thác tài nguyên Internet",
+          "mcq": {
+            "biet": 0,
+            "hieu": 1,
+            "vd": 1
+          },
+          "tf": {
+            "biet": 0,
+            "hieu": 0,
+            "vd": 0
+          },
+          "essay": {
+            "biet": 0,
+            "hieu": 0,
+            "vd": 0
+          },
+          "maxScore": 0.5
+        },
+        {
+          "lesson": "Bài 11",
+          "title": "Ứng xử trên môi trường số. Nghĩa vụ tôn trọng bản quyền",
+          "short": "Ứng xử trên môi trường số",
+          "mcq": {
+            "biet": 0,
+            "hieu": 0,
+            "vd": 0
+          },
+          "tf": {
+            "biet": 2,
+            "hieu": 1,
+            "vd": 1
+          },
+          "essay": {
+            "biet": 0,
+            "hieu": 0,
+            "vd": 0
+          },
+          "maxScore": 1
+        }
+      ],
+      "exams": [
+        {
+          "id": "tin-de-1",
+          "number": 1,
+          "title": "Đề kiểm tra số 1",
+          "file": "tin-de-1.html",
+          "focus": "Đơn vị đo dữ liệu & Byte; Thiết bị thông minh & PDA; LAN vs Internet, Cloud SaaS/IaaS; An toàn mạng & Bản quyền",
+          "mcqCount": 12,
+          "tfCount": 4,
+          "essayCount": 3,
+          "statementCount": 31,
+          "maxScore": 10,
+          "outsideTextbookSources": false
+        },
+        {
+          "id": "tin-de-2",
+          "number": 2,
+          "title": "Đề kiểm tra số 2",
+          "file": "tin-de-2.html",
+          "focus": "Quy đổi KB–MB–TB; Thiết bị thông minh & Sao lưu di động; Mô hình Cloud (SaaS/PaaS/IaaS); Phòng chống Trojan & Quyền tác giả",
+          "mcqCount": 12,
+          "tfCount": 4,
+          "essayCount": 3,
+          "statementCount": 31,
+          "maxScore": 10,
+          "outsideTextbookSources": false
+        },
+        {
+          "id": "tin-de-3",
+          "number": 3,
+          "title": "Đề kiểm tra số 3",
+          "file": "tin-de-3.html",
+          "focus": "Tính toán lưu trữ MB–GB; Thiết bị thông minh & Quản lí tệp di động; Ứng dụng IoT nhà thông minh; An toàn Wi-Fi & Bản quyền",
+          "mcqCount": 12,
+          "tfCount": 4,
+          "essayCount": 3,
+          "statementCount": 31,
+          "maxScore": 10,
+          "outsideTextbookSources": false
+        },
+        {
+          "id": "tin-de-4",
+          "number": 4,
+          "title": "Đề kiểm tra số 4",
+          "file": "tin-de-4.html",
+          "focus": "Quy đổi TB–MB–KB; Thiết bị thông minh trong CMCN 4.0; Ứng dụng SaaS & Cloud; Chống bắt nạt mạng & Bản quyền phần mềm",
+          "mcqCount": 12,
+          "tfCount": 4,
+          "essayCount": 3,
+          "statementCount": 31,
+          "maxScore": 10,
+          "outsideTextbookSources": false
+        },
+        {
+          "id": "tin-de-5",
+          "number": 5,
+          "title": "Đề kiểm tra số 5",
+          "file": "tin-de-5.html",
+          "focus": "Tính toán lưu trữ ảnh & video; Thiết bị thông minh IoT; Quản lí tệp & Google Translate; Phòng chống phần mềm lậu & Mã độc",
+          "mcqCount": 12,
+          "tfCount": 4,
+          "essayCount": 3,
+          "statementCount": 31,
+          "maxScore": 10,
+          "outsideTextbookSources": false
+        }
+      ]
     }
   ]
 }
